@@ -42,6 +42,28 @@ export async function verifyLicense(req: Request): Promise<Response> {
   }
 
   try {
+    let license_key: unknown;
+    try {
+      ({ license_key } = await req.json());
+    } catch {
+      license_key = undefined;
+    }
+
+    if (!license_key || typeof license_key !== "string" || license_key.trim().length === 0) {
+      return new Response(
+        JSON.stringify({ valid: false, error: "License key is required" }),
+        { status: 400, headers: { ...corsHeaders, "Content-Type": "application/json" } }
+      );
+    }
+
+    const trimmed = (license_key as string).trim();
+    if (trimmed.length > 200) {
+      return new Response(
+        JSON.stringify({ valid: false, error: "License key is too long" }),
+        { status: 400, headers: { ...corsHeaders, "Content-Type": "application/json" } }
+      );
+    }
+
     // Per-IP rate limiting (max 10 attempts/minute) to deter brute force.
     // Use proxy-set values only. The first x-forwarded-for entry is caller-controlled,
     // so we take cf-connecting-ip, or the LAST x-forwarded-for hop (appended by the edge proxy).
@@ -71,26 +93,11 @@ export async function verifyLicense(req: Request): Promise<Response> {
           );
         }
         await sb.from("tts_ip_hits").insert({ ip: `verify:${ip}` });
+        // Keep the table small: rate-limit records older than 10 minutes are no longer needed.
+        await sb.from("tts_ip_hits").delete().lt("hit_at", new Date(Date.now() - 600_000).toISOString());
       }
     } catch (e) {
       console.error("rate limit check failed:", e);
-    }
-
-    const { license_key } = await req.json();
-
-    if (!license_key || typeof license_key !== "string" || license_key.trim().length === 0) {
-      return new Response(
-        JSON.stringify({ valid: false, error: "License key is required" }),
-        { status: 400, headers: { ...corsHeaders, "Content-Type": "application/json" } }
-      );
-    }
-
-    const trimmed = license_key.trim();
-    if (trimmed.length > 200) {
-      return new Response(
-        JSON.stringify({ valid: false, error: "License key is too long" }),
-        { status: 400, headers: { ...corsHeaders, "Content-Type": "application/json" } }
-      );
     }
 
     // Server-side beta tester bypass codes (comma-separated in BETA_CODES secret).
