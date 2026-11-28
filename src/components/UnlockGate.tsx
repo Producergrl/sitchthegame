@@ -7,6 +7,8 @@ import { safeGetItem, safeSetItem, safeRemoveItem } from '@/lib/safeStorage';
 import { supabase } from '@/integrations/supabase/client';
 import { gumroadCheckoutUrl } from '@/config/gumroad';
 import { trackCheckoutEvent } from '@/lib/checkoutAnalytics';
+import { loadVerifiedContent } from '@/lib/verifiedContent';
+import { clearVerifiedCards } from '@/data/seedData';
 
 
 const LICENSE_KEY = 'sitch_license_key';
@@ -58,6 +60,8 @@ const UnlockGate = ({ children }: UnlockGateProps) => {
         });
         if (cancelled) return;
         if (!fnError && data?.valid === true) {
+          await loadVerifiedContent(storedKey);
+          if (cancelled) return;
           setStatus('unlocked');
         } else if (fnError || typeof data?.valid !== 'boolean') {
           setCode(storedKey);
@@ -78,6 +82,63 @@ const UnlockGate = ({ children }: UnlockGateProps) => {
     })();
     return () => { cancelled = true; };
   }, []);
+
+  // Recheck an open game so a refunded purchase cannot stay unlocked forever.
+  useEffect(() => {
+    if (status !== 'unlocked') return;
+    let cancelled = false;
+    let checking = false;
+    let checkedAt = Date.now();
+    const recheck = async () => {
+      if (checking || Date.now() - checkedAt < 60_000) return;
+      checking = true;
+      checkedAt = Date.now();
+      const storedKey = safeGetItem(LICENSE_KEY);
+      if (!storedKey) {
+        setStatus('locked');
+        return;
+      }
+      try {
+        const { data, error: fnError } = await supabase.functions.invoke('verify-license', {
+          body: { license_key: storedKey },
+        });
+        if (cancelled) return;
+        if (!fnError && data?.valid === true) return;
+        if (!fnError && data?.valid === false) {
+          safeRemoveItem(LICENSE_KEY);
+          setCode('');
+          setError('This key is no longer active. Please check your purchase or contact Sitch support.');
+        } else {
+          setCode(storedKey);
+          setError("We couldn't check your saved key. Check your connection and tap Unlock to retry.");
+        }
+        setStatus('locked');
+      } catch {
+        if (!cancelled) {
+          setCode(storedKey);
+          setError("We couldn't check your saved key. Check your connection and tap Unlock to retry.");
+          setStatus('locked');
+        }
+      } finally {
+        checking = false;
+      }
+    };
+    const onVisible = () => { if (document.visibilityState === 'visible') void recheck(); };
+    const timer = window.setInterval(() => void recheck(), 5 * 60_000);
+    window.addEventListener('focus', recheck);
+    document.addEventListener('visibilitychange', onVisible);
+    return () => {
+      cancelled = true;
+      window.clearInterval(timer);
+      window.removeEventListener('focus', recheck);
+      document.removeEventListener('visibilitychange', onVisible);
+    };
+  }, [status]);
+
+  useEffect(() => {
+    if (status !== 'unlocked') clearVerifiedCards();
+  }, [status]);
+  useEffect(() => () => { clearVerifiedCards(); }, []);
 
   if (status === 'checking') {
     return (
@@ -105,6 +166,7 @@ const UnlockGate = ({ children }: UnlockGateProps) => {
       if (fnError) throw fnError;
 
       if (data?.valid === true) {
+        await loadVerifiedContent(trimmed);
         safeSetItem(LICENSE_KEY, trimmed);
         trackCheckoutEvent('license_verified', 'unlock_gate');
         setStatus('unlocked');

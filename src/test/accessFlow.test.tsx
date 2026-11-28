@@ -1,14 +1,15 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { act, cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { HelmetProvider } from 'react-helmet-async';
 import App from '../App';
 import UnlockGate from '../components/UnlockGate';
 
 const { invoke } = vi.hoisted(() => ({ invoke: vi.fn() }));
 vi.mock('@/integrations/supabase/client', () => ({ supabase: { functions: { invoke } } }));
+vi.mock('@/lib/verifiedContent', () => ({ loadVerifiedContent: vi.fn().mockResolvedValue(undefined) }));
 
 beforeEach(() => { localStorage.clear(); invoke.mockReset(); });
-afterEach(cleanup);
+afterEach(() => { cleanup(); vi.useRealTimers(); vi.restoreAllMocks(); });
 
 describe('public information and paid routes', () => {
   it.each(['/legal', '/privacy', '/terms'])('opens %s without a purchase', path => {
@@ -37,6 +38,18 @@ describe('public information and paid routes', () => {
 });
 
 describe('saved key recovery', () => {
+  it('rechecks an open game after five minutes and locks a revoked key', async () => {
+    vi.useFakeTimers({ toFake: ['setInterval', 'clearInterval', 'Date'] });
+    localStorage.setItem('sitch_license_key', 'test-key');
+    invoke.mockResolvedValueOnce({ data: { valid: true }, error: null });
+    render(<UnlockGate><p>Protected game</p></UnlockGate>);
+    expect(await screen.findByText('Protected game')).toBeInTheDocument();
+    invoke.mockResolvedValueOnce({ data: { valid: false }, error: null });
+    await act(async () => { await vi.advanceTimersByTimeAsync(5 * 60_000); });
+    expect(invoke).toHaveBeenCalledTimes(2);
+    expect(screen.queryByText('Protected game')).not.toBeInTheDocument();
+    expect(localStorage.getItem('sitch_license_key')).toBeNull();
+  });
   it('preserves a key during an outage and unlocks only after a successful retry', async () => {
     localStorage.setItem('sitch_license_key', 'test-key');
     invoke.mockResolvedValueOnce({ data: null, error: new Error('Unavailable') });

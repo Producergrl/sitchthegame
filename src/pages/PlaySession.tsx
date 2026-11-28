@@ -835,7 +835,7 @@ const PlaySession = () => {
           </div>
 
           <div className="flex flex-col gap-2">
-            <Link to="/play">
+            <Link to="/play?decks=__compilation__&age=7-9&mode=quiz">
               <Button className="w-full gap-2 font-bold"><RotateCcw className="h-4 w-4" /> Play Again</Button>
             </Link>
             <Link to="/decks">

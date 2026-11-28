@@ -9,7 +9,7 @@ import Index from "./pages/Index";
 import BrowseDecks from "./pages/BrowseDecks";
 import DeckDetail from "./pages/DeckDetail";
 import SessionSetup from "./pages/SessionSetup";
-import PlaySession from "./pages/PlaySession";
+import PlaySessionRoute from "./components/PlaySessionRoute";
 import Resources from "./pages/Resources";
 import AdminPage from "./pages/AdminPage";
 import StickerCollection from "./pages/StickerCollection";
@@ -40,7 +40,7 @@ const App = () => (
               <Route path="/decks" element={<BrowseDecks />} />
               <Route path="/decks/:deckId" element={<DeckDetail />} />
               <Route path="/session/setup" element={<SessionSetup />} />
-              <Route path="/play" element={<PlaySession />} />
+              <Route path="/play" element={<PlaySessionRoute />} />
               <Route path="/resources" element={<Resources />} />
               <Route path="/stickers" element={<StickerCollection />} />
               <Route path="/how-to-play" element={<HowToPlay />} />

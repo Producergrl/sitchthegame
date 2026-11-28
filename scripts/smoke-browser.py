@@ -73,7 +73,7 @@ async def run() -> list[str]:
             await code_input.fill(LICENSE_KEY)
             await page.keyboard.press("Enter")
             try:
-                await page.get_by_role("link", name="Play Now").wait_for(timeout=30000)
+                await page.get_by_role("link", name="Play Now", exact=False).wait_for(timeout=30000)
             except Exception:
                 problems.append("Unlock gate did not open with the provided license key")
                 await page.screenshot(path=str(SHOTS / "2_gate_failed.png"))
@@ -81,7 +81,7 @@ async def run() -> list[str]:
                 return problems
 
         # 3. Home screen renders its primary CTA
-        play_now = page.get_by_role("link", name="Play Now")
+        play_now = page.get_by_role("link", name="Play Now", exact=False)
         if not await play_now.count():
             problems.append("Home screen is missing the 'Play Now' button")
             await page.screenshot(path=str(SHOTS / "2_home_no_cta.png"))
@@ -133,6 +133,10 @@ async def run() -> list[str]:
         next_option = page.locator("button").filter(has_text="None of the above").first
         if await next_option.count():
             await next_option.click()
+            await page.locator("textarea").fill("I would pause and choose a safer way.")
+            await page.get_by_role("button", name="Submit My Answer").click()
+            await page.get_by_role("button", name="Go to next card", exact=True).click()
+            await page.get_by_text("Card 2 of", exact=False).wait_for(timeout=15000)
             await page.wait_for_timeout(1200)
             await page.screenshot(path=str(SHOTS / "4_after_choice.png"))
 

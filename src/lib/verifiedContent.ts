@@ -1,0 +1,13 @@
+import { supabase } from '@/integrations/supabase/client';
+import { setVerifiedCards } from '@/data/seedData';
+import type { Card } from '@/types/game';
+
+export async function loadVerifiedContent(licenseKey: string): Promise<void> {
+  const { data, error } = await supabase.functions.invoke('game-content', {
+    body: { license_key: licenseKey },
+  });
+  if (error || !Array.isArray(data?.cards) || data.cards.length === 0) {
+    throw new Error('Game content could not be verified');
+  }
+  setVerifiedCards(data.cards as Card[]);
+}
