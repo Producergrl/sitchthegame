@@ -46,7 +46,7 @@ const DeckDetail = () => {
       <main className="mx-auto max-w-2xl px-4 py-8">
         <p className="mb-6 text-foreground/80">{deck.description}</p>
 
-        <Link to={`/play?decks=${deck.slug}&mode=discussion&age=${deck.age_band}`}>
+        <Link to={`/play?decks=${deck.slug}&mode=discussion&age=${encodeURIComponent(deck.age_band)}`}>
           <Button className="mb-8 w-full gap-2 text-lg font-bold cta-glow bg-secondary text-secondary-foreground hover:bg-secondary/90 active:animate-btn-press transition-all duration-200 hover:scale-[1.02]" size="lg">
             <Play className="h-5 w-5" /> Play This Deck
           </Button>

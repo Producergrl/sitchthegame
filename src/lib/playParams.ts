@@ -67,3 +67,9 @@ export function buildPlayUrl(params: PlayParams, origin: string): string {
   });
   return `${origin}/play?${sp.toString()}`;
 }
+
+/** Path for "Play Again": the same decks, age and mode the family just played. */
+export function buildReplayPath(params: PlayParams): string {
+  const deckIds = params.deckIds.length > 0 ? params.deckIds : [COMPILATION_DECK_ID];
+  return `/play?decks=${deckIds.map(encodeURIComponent).join(',')}&age=${encodeURIComponent(params.age)}&mode=${params.mode}`;
+}

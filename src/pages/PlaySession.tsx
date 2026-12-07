@@ -6,7 +6,7 @@ import { ArrowLeft, ChevronRight, Eye, CheckCircle2, Flag, RotateCcw, Share2, Lo
 import { Button } from '@/components/ui/button';
 import { cards as allCards, decks, COMPILATION_DECK_ID, getCompilationCards } from '@/data/seedData';
 import type { AgeBand, PlayStyle } from '@/types/game';
-import { parsePlayParams, buildPlayUrl } from '@/lib/playParams';
+import { parsePlayParams, buildPlayUrl, buildReplayPath } from '@/lib/playParams';
 import { toast } from '@/hooks/use-toast';
 import ThemeToggle from '@/components/ThemeToggle';
 import { playCorrectChime, playWrongBuzzer, playWowFanfare, playWowRing } from '@/lib/sounds';
@@ -803,7 +803,7 @@ const PlaySession = () => {
                   </div>
                 )}
                 {nextDeck && (
-                  <Link to={`/play?decks=${nextDeck.id}&age=${activeAge}&mode=${activeMode}`} className="block">
+                  <Link to={`/play?decks=${nextDeck.id}&age=${encodeURIComponent(activeAge)}&mode=${activeMode}`} className="block">
                     <Button className="w-full min-h-[44px] justify-start gap-2 font-bold">
                       {nextDeck.icon} Nice work. Try {nextDeck.name} next
                     </Button>
@@ -816,7 +816,7 @@ const PlaySession = () => {
           <div className="rounded-2xl border-2 border-primary/30 bg-primary/5 p-4 text-left">
             <p className="mb-2 text-sm font-black text-primary">🎯 Try this next</p>
             <div className="grid gap-2">
-              <Link to={`/play?decks=__compilation__&age=${activeAge}&mode=${activeMode === 'quiz' ? 'discussion' : 'quiz'}`}>
+              <Link to={`/play?decks=__compilation__&age=${encodeURIComponent(activeAge)}&mode=${activeMode === 'quiz' ? 'discussion' : 'quiz'}`}>
                 <Button variant="outline" className="w-full justify-start font-bold">
                   {activeMode === 'quiz' ? '💬 Switch to Discussion mode' : '🎯 Try Quiz mode for points'}
                 </Button>
@@ -835,7 +835,7 @@ const PlaySession = () => {
           </div>
 
           <div className="flex flex-col gap-2">
-            <Link to="/play?decks=__compilation__&age=7-9&mode=quiz">
+            <Link to={buildReplayPath({ deckIds: activeDeckIds, age: activeAge, mode: activeMode })}>
               <Button className="w-full gap-2 font-bold"><RotateCcw className="h-4 w-4" /> Play Again</Button>
             </Link>
             <Link to="/decks">

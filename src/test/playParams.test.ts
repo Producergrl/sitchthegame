@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { parsePlayParams, buildPlayUrl } from '@/lib/playParams';
+import { parsePlayParams, buildPlayUrl, buildReplayPath } from '@/lib/playParams';
 
 describe('parsePlayParams', () => {
   it('returns isValid=true when all params are valid', () => {
@@ -82,5 +82,24 @@ describe('smoke: /play?decks=emergencies&age=10+&mode=discussion', () => {
       age: '10+',
       mode: 'discussion',
     });
+  });
+});
+
+describe('buildReplayPath', () => {
+  const roundTrip = (path: string) => {
+    const q = new URLSearchParams(path.split('?')[1]);
+    return parsePlayParams({ decks: q.get('decks'), age: q.get('age'), mode: q.get('mode') });
+  };
+
+  it('Play Again keeps the age and mode the family just played', () => {
+    const result = roundTrip(buildReplayPath({ deckIds: ['__compilation__'], age: '4-6', mode: 'discussion' }));
+    expect(result.isValid).toBe(true);
+    expect(result.params).toEqual({ deckIds: ['__compilation__'], age: '4-6', mode: 'discussion' });
+  });
+
+  it('Play Again keeps the chosen deck and the 10+ age group', () => {
+    const result = roundTrip(buildReplayPath({ deckIds: ['emergencies'], age: '10+', mode: 'roleplay' }));
+    expect(result.isValid).toBe(true);
+    expect(result.params).toEqual({ deckIds: ['emergencies'], age: '10+', mode: 'roleplay' });
   });
 });

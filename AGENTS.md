@@ -3,4 +3,4 @@
 - Mount play sessions with the router location key so replay, setup, and next-session navigation cannot retain completed-game state.
 - Paid cards live only in the game-content Cloud function; public modules contain deck metadata and an empty in-memory collection populated after server purchase verification, never persisted.
 - Keep the original card sources in supabase/_content-source and preserve the function's generated cards.json when updating content so wording and card identifiers stay stable.
-- Both Cloud license endpoints use the shared verifier with the original request so content access retains the same purchase checks and per-visitor rate limits.
+- Both Cloud license endpoints use the shared verifier with the original request so content access retains the same purchase checks and per-visitor rate limits.- Build in-app play links from the active session's decks, age and mode with URL-encoded values, never fixed ones, so replay keeps the family's choices and the "10+" age survives the query string.
