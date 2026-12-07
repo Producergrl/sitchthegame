@@ -5,11 +5,16 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { safeGetItem, safeSetItem, safeRemoveItem } from '@/lib/safeStorage';
 import { supabase } from '@/integrations/supabase/client';
-import { gumroadCheckoutUrl } from '@/config/gumroad';
+import { gumroadCheckoutUrl, SITCH_PRICE } from '@/config/gumroad';
+import sitchThumbnail from '@/assets/sitch-family-edition.png.asset.json';
 import { trackCheckoutEvent } from '@/lib/checkoutAnalytics';
 import { loadVerifiedContent } from '@/lib/verifiedContent';
 import { clearVerifiedCards } from '@/data/seedData';
 
+
+/** An owner-approved question that is already public on the holiday page. Never a paid card. */
+const SAMPLE_CARD =
+  "A grown-up you don't know says Mom sent them to pick you up, and they know your name. What do you do?";
 
 const LICENSE_KEY = 'sitch_license_key';
 const SESSION_TOKEN_KEY = 'sitch_session_token'; // legacy — cleared on load
@@ -183,27 +188,87 @@ const UnlockGate = ({ children }: UnlockGateProps) => {
   };
 
   return (
-    <div className="flex min-h-screen items-center justify-center p-4" style={{ background: 'linear-gradient(180deg, #FEF3D0 0%, #FFF8E7 100%)' }}>
+    <div
+      className="min-h-screen px-4 pb-10 pt-8"
+      style={{ background: 'linear-gradient(180deg, #8B1A0E 0%, #B8261A 22%, #E87A4A 40%, #FEF3D0 62%, #FFF8E7 100%)' }}
+    >
+      {/* What the game is, before anything is asked of the visitor */}
+      <motion.section
+        initial={{ opacity: 0, y: 12 }}
+        animate={{ opacity: 1, y: 0 }}
+        className="mx-auto flex w-full max-w-sm flex-col items-center text-center"
+        aria-labelledby="gate-title"
+      >
+        <img
+          src={sitchThumbnail.url}
+          alt="Sitch, Family Edition. A game of choice and consequence."
+          className="w-[min(220px,52vw)] rounded-3xl object-contain"
+          style={{ border: '2px solid #FDB913', boxShadow: '0 16px 40px hsl(15 75% 15% / 0.5)' }}
+        />
+        <h1
+          id="gate-title"
+          className="mt-5 text-2xl font-black leading-tight text-[#F2B80C]"
+          style={{ textShadow: '0 2px 8px hsl(10 70% 12% / 0.55)' }}
+        >
+          Are You Smart Under Pressure?
+        </h1>
+        <p
+          className="mt-2 text-base font-bold leading-snug text-[#FEF3D0]"
+          style={{ textShadow: '0 2px 8px hsl(10 70% 12% / 0.55)' }}
+        >
+          Play together as a family. Build the safety instincts that matter most.
+        </p>
+        <p className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-[#F2B80C] px-3 py-1 text-[11px] font-black uppercase tracking-wider text-[#142851]">
+          <span aria-hidden="true">👨‍👩‍👧</span> Play together · Ages 4 to teens · 10 minutes
+        </p>
+
+        <div
+          className="mt-6 w-full rounded-2xl bg-white px-5 py-5 text-left"
+          style={{ border: '2px solid #FDB913', boxShadow: '0 8px 24px hsl(15 40% 20% / 0.18)' }}
+        >
+          <p className="text-xs font-black uppercase tracking-wider text-[#C8311B]">A card from the game</p>
+          <p className="mt-2 text-base font-bold leading-relaxed text-[#142851]">{SAMPLE_CARD}</p>
+          <p className="mt-3 text-sm leading-relaxed text-[#142851]/80">
+            Everyone picks an answer, then you talk it through together. Hundreds of cards across four age groups.
+          </p>
+        </div>
+
+        <a
+          href={gumroadCheckoutUrl('unlock_gate')}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => trackCheckoutEvent('checkout_click', 'unlock_gate')}
+          className="mt-6 flex min-h-[56px] w-full items-center justify-center gap-2 rounded-xl px-4 py-4 text-base font-black uppercase tracking-wide text-[#FEF3D0] transition-transform hover:scale-[1.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#142851] focus-visible:ring-offset-2"
+          style={{
+            background: 'linear-gradient(180deg, #E63329 0%, #B81E16 100%)',
+            boxShadow: '0 4px 0 #7A1108, 0 8px 16px hsl(15 70% 20% / 0.25)',
+            border: '1.5px solid #FDB913',
+          }}
+          aria-label={`Get Sitch on Gumroad, ${SITCH_PRICE}`}
+        >
+          <ShoppingBag className="h-5 w-5" aria-hidden="true" />
+          Get Sitch, {SITCH_PRICE}
+        </a>
+        <p className="mt-3 text-xs font-bold text-[#142851]">
+          One time. Your license key arrives by email and you can play tonight.
+        </p>
+      </motion.section>
+
       <motion.div
         initial={{ opacity: 0, scale: 0.95 }}
         animate={{ opacity: 1, scale: 1 }}
-        className="mx-auto w-full max-w-sm rounded-2xl bg-white p-8 text-center"
+        className="mx-auto mt-8 w-full max-w-sm rounded-2xl bg-white p-8 text-center"
         style={{
           border: '1px solid hsl(215 50% 30% / 0.12)',
           boxShadow: '0 4px 24px hsl(215 30% 20% / 0.1)',
         }}
       >
-        <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full" style={{ background: 'hsl(215 50% 30% / 0.08)' }}>
-          <Shield className="h-8 w-8 text-[#1E3A5F]" />
+        <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-full" style={{ background: 'hsl(215 50% 30% / 0.08)' }}>
+          <Shield className="h-6 w-6 text-[#1E3A5F]" />
         </div>
 
-        <h1 className="text-xl font-black text-[#1E3A5F]">Welcome to Sitch: Family Edition</h1>
-        <p className="mt-2 text-sm text-[#2D5F8A]">Please enter your license key to play</p>
-        <p className="mt-1 text-[11px] text-[#2D5F8A]/70">
-          A fun family card game to hone your instincts and learn together. Not professional advice.
-        </p>
-
-
+        <h2 className="text-xl font-black text-[#1E3A5F]">Already have a license key?</h2>
+        <p className="mt-2 text-sm text-[#2D5F8A]">Enter it here to play.</p>
 
         <form onSubmit={handleSubmit} className="mt-6 space-y-3">
           <Input
@@ -220,7 +285,7 @@ const UnlockGate = ({ children }: UnlockGateProps) => {
               background: '#111111',
               color: '#FEF3D0',
             }}
-            autoFocus
+            autoFocus={Boolean(code)}
             disabled={loading}
           />
           <Button
@@ -252,28 +317,6 @@ const UnlockGate = ({ children }: UnlockGateProps) => {
           <a href="https://gumroad.com/license-key-lookup" target="_blank" rel="noopener noreferrer" className="font-bold underline">Find my license key</a>
           {' · '}<a href="/access-help" className="underline">Returning players & phone setup</a>
         </p>
-
-        <div className="mt-6 flex items-center gap-3">
-          <div className="h-px flex-1 bg-[#1E3A5F]/15" />
-          <span className="text-xs font-bold uppercase tracking-wider text-[#2D5F8A]">
-            No code yet?
-          </span>
-          <div className="h-px flex-1 bg-[#1E3A5F]/15" />
-        </div>
-
-        <a
-          href={gumroadCheckoutUrl('unlock_gate')}
-          target="_blank"
-          rel="noopener noreferrer"
-          onClick={() => trackCheckoutEvent('checkout_click', 'unlock_gate')}
-
-          className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl border-2 border-[#1E3A5F] bg-white py-4 px-4 font-bold uppercase tracking-wide text-[#1E3A5F] transition-transform hover:scale-[1.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E3A5F] focus-visible:ring-offset-2"
-          aria-label="Buy Sitch on Gumroad to get an unlock code"
-        >
-          <ShoppingBag className="h-4 w-4" />
-          Buy Sitch on Gumroad
-        </a>
-
 
         <p className="mt-3 text-xs text-[#2D5F8A]/80">
           Your unique license key is on your Gumroad receipt.

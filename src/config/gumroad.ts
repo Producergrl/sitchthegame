@@ -7,3 +7,6 @@ export const GUMROAD_PRODUCT_URL = 'https://kdcandfilms.gumroad.com/l/Sitch';
 
 export const gumroadCheckoutUrl = (source: string) =>
   `${GUMROAD_PRODUCT_URL}?utm_source=sitch_app&utm_medium=referral&utm_campaign=${encodeURIComponent(source)}`;
+
+/** Price shown to visitors before they buy. Keep in step with the Gumroad listing. */
+export const SITCH_PRICE = '$6.99';
