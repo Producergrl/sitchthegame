@@ -226,10 +226,10 @@ const UnlockGate = ({ children }: UnlockGateProps) => {
           className="mt-6 w-full rounded-2xl bg-white px-5 py-5 text-left"
           style={{ border: '2px solid #FDB913', boxShadow: '0 8px 24px hsl(15 40% 20% / 0.18)' }}
         >
-          <p className="text-xs font-black uppercase tracking-wider text-[#C8311B]">A card from the game</p>
+          <p className="text-xs font-black uppercase tracking-wider text-[#C8311B]">A situation from Sitch</p>
           <p className="mt-2 text-base font-bold leading-relaxed text-[#142851]">{SAMPLE_CARD}</p>
           <p className="mt-3 text-sm leading-relaxed text-[#142851]/80">
-            Everyone picks an answer, then you talk it through together. Hundreds of cards across four age groups.
+            Everyone picks an answer, then you talk it through together. Hundreds of situations across four age groups.
           </p>
         </div>
 
