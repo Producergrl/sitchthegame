@@ -38,14 +38,14 @@ describe('public information and paid routes', () => {
 });
 
 describe('saved key recovery', () => {
-  it('rechecks an open game after five minutes and locks a revoked key', async () => {
+  it('rechecks an open game after one minute and locks a revoked key', async () => {
     vi.useFakeTimers({ toFake: ['setInterval', 'clearInterval', 'Date'] });
     localStorage.setItem('sitch_license_key', 'test-key');
     invoke.mockResolvedValueOnce({ data: { valid: true }, error: null });
     render(<UnlockGate><p>Protected game</p></UnlockGate>);
     expect(await screen.findByText('Protected game')).toBeInTheDocument();
     invoke.mockResolvedValueOnce({ data: { valid: false }, error: null });
-    await act(async () => { await vi.advanceTimersByTimeAsync(5 * 60_000); });
+    await act(async () => { await vi.advanceTimersByTimeAsync(60_000); });
     expect(invoke).toHaveBeenCalledTimes(2);
     expect(screen.queryByText('Protected game')).not.toBeInTheDocument();
     expect(localStorage.getItem('sitch_license_key')).toBeNull();

@@ -95,7 +95,7 @@ const UnlockGate = ({ children }: UnlockGateProps) => {
     let checking = false;
     let checkedAt = Date.now();
     const recheck = async () => {
-      if (checking || Date.now() - checkedAt < 60_000) return;
+      if (checking || Date.now() - checkedAt < 50_000) return;
       checking = true;
       checkedAt = Date.now();
       const storedKey = safeGetItem(LICENSE_KEY);
@@ -129,7 +129,7 @@ const UnlockGate = ({ children }: UnlockGateProps) => {
       }
     };
     const onVisible = () => { if (document.visibilityState === 'visible') void recheck(); };
-    const timer = window.setInterval(() => void recheck(), 5 * 60_000);
+    const timer = window.setInterval(() => void recheck(), 60_000);
     window.addEventListener('focus', recheck);
     document.addEventListener('visibilitychange', onVisible);
     return () => {
