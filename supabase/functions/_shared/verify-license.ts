@@ -114,6 +114,16 @@ export async function verifyLicense(req: Request): Promise<Response> {
       );
     }
 
+    // Only keys shaped like a real purchase key are sent on to Gumroad, so this
+    // endpoint cannot be used to push arbitrary text at the purchase service.
+    if (!/^[A-Za-z0-9-]{20,64}$/.test(trimmed)) {
+      await new Promise((r) => setTimeout(r, 400));
+      return new Response(
+        JSON.stringify({ valid: false, error: "That license key was not recognised. Please check it and try again." }),
+        { status: 200, headers: { ...corsHeaders, "Content-Type": "application/json" } }
+      );
+    }
+
     // Try the configured product ID first, then any fallbacks. This handles
     // the case where the seller's Gumroad product ID was rotated/changed.
     const envProductId = Deno.env.get("GUMROAD_PRODUCT_ID");
