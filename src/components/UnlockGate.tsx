@@ -280,10 +280,11 @@ const UnlockGate = ({ children }: UnlockGateProps) => {
             placeholder="ENTER UNLOCK CODE"
             value={code}
             onChange={(e) => { setCode(e.target.value); setError(''); }}
-            className="text-center text-lg font-bold tracking-widest uppercase border-2 border-[#1E3A5F] placeholder:text-[#FEF3D0]/70"
+            className="border-2 border-[#F86D10] text-center text-lg font-bold uppercase tracking-widest text-[#142851] placeholder:text-[#142851]/60 focus-visible:ring-[#F2B80C]"
             style={{
-              background: '#111111',
-              color: '#FEF3D0',
+              background: '#FFF7E8',
+              color: '#142851',
+              boxShadow: '0 0 0 3px hsl(45 90% 50% / 0.2)',
             }}
             autoFocus={Boolean(code)}
             disabled={loading}
@@ -291,10 +292,11 @@ const UnlockGate = ({ children }: UnlockGateProps) => {
           <Button
             type="submit"
             disabled={loading || !code.trim()}
-            className="w-full gap-2 font-bold uppercase tracking-wide rounded-xl py-6"
+            className="w-full gap-2 rounded-xl border-2 border-[#F2B80C] py-6 text-base font-black uppercase tracking-wide text-[#142851] transition-transform hover:scale-[1.02] focus-visible:ring-[#142851] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-100"
             style={{
-              background: 'linear-gradient(135deg, #1E3A5F, #2D5F8A)',
-              color: '#FEF3D0',
+              background: 'linear-gradient(180deg, #FF8A2A 0%, #F86D10 100%)',
+              color: '#142851',
+              boxShadow: '0 4px 0 #C8311B, 0 8px 18px hsl(24 95% 52% / 0.28)',
             }}
           >
             {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : <Lock className="h-4 w-4" />}
