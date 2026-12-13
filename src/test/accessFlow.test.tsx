@@ -30,7 +30,7 @@ describe('public information and paid routes', () => {
     expect(screen.getByRole('heading', { name: "Would your kids make safe choices when you're not around?" })).toBeInTheDocument();
     expect(invoke).not.toHaveBeenCalled();
   });
-  it.each(['/', '/play', '/decks'])('keeps %s gated', async path => {
+  it.each(['/', '/play', '/decks', '/resources'])('keeps %s gated', async path => {
     window.history.replaceState({}, '', path);
     render(<HelmetProvider><App /></HelmetProvider>);
     expect(await screen.findByRole('textbox', { name: 'Gumroad license key' })).toBeInTheDocument();

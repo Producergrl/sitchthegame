@@ -9,6 +9,7 @@ import { gumroadCheckoutUrl, SITCH_PRICE } from '@/config/gumroad';
 import sitchThumbnail from '@/assets/sitch-family-edition.png.asset.json';
 import { trackCheckoutEvent } from '@/lib/checkoutAnalytics';
 import { loadVerifiedContent } from '@/lib/verifiedContent';
+import { clearVerifiedResources } from '@/lib/verifiedResources';
 import { clearVerifiedCards } from '@/data/seedData';
 
 
@@ -141,9 +142,15 @@ const UnlockGate = ({ children }: UnlockGateProps) => {
   }, [status]);
 
   useEffect(() => {
-    if (status !== 'unlocked') clearVerifiedCards();
+    if (status !== 'unlocked') {
+      clearVerifiedCards();
+      clearVerifiedResources();
+    }
   }, [status]);
-  useEffect(() => () => { clearVerifiedCards(); }, []);
+  useEffect(() => () => {
+    clearVerifiedCards();
+    clearVerifiedResources();
+  }, []);
 
   if (status === 'checking') {
     return (
