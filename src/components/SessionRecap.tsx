@@ -21,7 +21,7 @@ interface Props {
 
 const outcomeLabel: Record<RecapEntry['outcome'], string> = {
   safe: 'Safe choice',
-  risky: 'Risky choice, worth revisiting',
+  risky: 'An idea to talk through',
   'own-idea': 'Own idea (Wow-Me answer)',
   skipped: 'Skipped',
 };
@@ -48,7 +48,8 @@ const escapeHtml = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 const SessionRecap = (props: Props) => {
-  const { playerName, ageBand, mode, entries } = props;
+  const { playerName, ageBand, mode } = props;
+  const entries = props.entries.map(e => e.outcome === 'own-idea' ? { ...e, chosen: 'An idea shared during the round' } : e);
 
   const handlePrint = () => {
     const rows = entries
@@ -98,7 +99,7 @@ const SessionRecap = (props: Props) => {
 
   const handleEmail = () => {
     const subject = `Sitch session recap for ${playerName}`;
-    const body = buildPlainText(props);
+    const body = buildPlainText({ ...props, entries });
     const href = `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body.slice(0, 1800))}`;
     window.location.href = href;
   };

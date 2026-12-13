@@ -1,8 +1,9 @@
 /**
  * Stores "Wow-Me" custom answers per session so an adult facilitator
- * can review them later from the session recap.
+ * can discuss them in the current turn. New text is never persisted.
  */
-import { safeGetItem, safeSetItem } from './safeStorage';
+import { safeGetItem } from './safeStorage';
+const currentSessions: WowSession[] = [];
 
 const STORAGE_KEY = 'sitch_wow_responses_v1';
 const MAX_SESSIONS = 20;
@@ -34,17 +35,13 @@ function readAll(): WowSession[] {
   }
 }
 
-function writeAll(sessions: WowSession[]) {
-  const trimmed = sessions.slice(-MAX_SESSIONS);
-  safeSetItem(STORAGE_KEY, JSON.stringify(trimmed));
-}
 
 export function saveWowResponse(
   sessionId: string,
   meta: { ageBand: string; mode: string },
   response: WowResponse,
 ) {
-  const all = readAll();
+  const all = currentSessions;
   let session = all.find(s => s.sessionId === sessionId);
   if (!session) {
     session = {
@@ -59,11 +56,11 @@ export function saveWowResponse(
   // Replace any prior answer for the same card in this session
   session.responses = session.responses.filter(r => r.cardId !== response.cardId);
   session.responses.push(response);
-  writeAll(all);
+  // New responses are deliberately memory-only. Legacy saved data is not erased.
 }
 
 export function getSessionResponses(sessionId: string): WowResponse[] {
-  return readAll().find(s => s.sessionId === sessionId)?.responses ?? [];
+  return currentSessions.find(s => s.sessionId === sessionId)?.responses ?? [];
 }
 
 export function getAllWowSessions(): WowSession[] {

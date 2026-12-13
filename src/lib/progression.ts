@@ -5,6 +5,7 @@
 
 import { safeGetItem, safeSetItem, safeRemoveItem } from './safeStorage';
 import { profileKey } from './profiles';
+import { loadStickerProgress, checkNewStickers, awardStickers } from './stickers';
 
 export interface Badge {
   id: string;
@@ -149,4 +150,28 @@ export function completeMission(
   saveProgress(updated);
 
   return { progress: updated, newBadges, levelledUp, oldLevel };
+}
+
+/** One atomic progress write with an award ledger. Refresh/replay cannot award the same turn twice. */
+export function awardFamilyProgress(roundId: string, results: import('./familyRound').RoundResult[], mode: import('@/types/game').PlayStyle): PlayerProgress {
+  const current = loadProgress();
+  const recorded = new Set((current as PlayerProgress & { familyAwardIds?: string[] }).familyAwardIds ?? []);
+  const unrecorded = results.filter(r => r.status === 'played' && !recorded.has(`${roundId}:${r.cardId}`));
+  if (!unrecorded.length) return current;
+  unrecorded.forEach(r => recorded.add(`${roundId}:${r.cardId}`));
+  const missionsCompleted = current.missionsCompleted + unrecorded.length;
+  const newBadges = getNewBadges(missionsCompleted, current.badgesEarned);
+  const updated = {
+    ...current,
+    totalXP: current.totalXP + (mode === 'quiz' ? unrecorded.reduce((n, r) => n + Math.max(0, Math.min(r.points, r.wow ? 2 : 1)) * 10, 0) : 0),
+    missionsCompleted,
+    completedCardIds: [...current.completedCardIds, ...unrecorded.map(r => r.cardId)],
+    badgesEarned: [...current.badgesEarned, ...newBadges.map(b => b.id)],
+    familyAwardIds: [...recorded],
+  };
+  saveProgress(updated);
+  const stickers = loadStickerProgress();
+  const newStickers = checkNewStickers(stickers, updated.missionsCompleted, 0, getCurrentLevel(updated.totalXP).level).filter(s => s.unlockType !== 'streak');
+  if (newStickers.length) awardStickers(stickers, newStickers, 0);
+  return updated;
 }

@@ -133,7 +133,7 @@ const Index = () => {
           {/* Updated Sitch Family Edition tile — premium framed presentation */}
           <img
             src={sitchThumbnail.url}
-            alt="Sitch — Family Edition · Are You Smart Under Pressure? A Game of Choice & Consequence"
+            alt="Sitch — Family Edition · You think you know what your kids would do. Wait until you hear their answers. A Game of Choice & Consequence"
             className="mx-auto w-[min(300px,62vw)] max-h-[38dvh] object-contain rounded-3xl"
             style={{
               border: '2px solid #FDB913',
@@ -150,16 +150,16 @@ const Index = () => {
             style={{ textShadow: '0 2px 8px hsl(10 70% 12% / 0.55)' }}
           >
             <h2 className="text-xl sm:text-2xl font-black leading-tight text-[#F2B80C]">
-              Are You Smart Under Pressure?
+              You think you know what your kids would do. Wait until you hear their answers.
             </h2>
             <p className="mt-1 text-xs font-bold uppercase tracking-[0.14em] text-[#FEF3D0]/90">
               A game of choice and consequence
             </p>
             <p className="mt-3 text-sm sm:text-base font-bold leading-snug text-[#FEF3D0]">
-              Play together as a family. Build the safety instincts that matter most.
+              Find out what your kids notice. Let them surprise you with what you missed.
             </p>
             <p className="mt-3 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-black uppercase tracking-wider text-[#142851]" style={{ background: '#F2B80C', textShadow: 'none' }}>
-              <span aria-hidden="true">👨‍👩‍👧</span> Play together · Ages 4 to teens · 10 minutes
+              <span aria-hidden="true">👨‍👩‍👧</span> One phone · Ages 4 to teens · Five-situation rounds
             </p>
           </motion.div>
 
@@ -170,7 +170,7 @@ const Index = () => {
             transition={{ delay: 1.4, duration: 0.6 }}
             className="mt-6 flex flex-col items-center gap-2"
           >
-            <Link to="/play?decks=__compilation__&age=7-9&mode=quiz" className="flex w-full flex-col items-center sm:w-auto">
+            <Link to="/session/setup?family=1" className="flex w-full flex-col items-center sm:w-auto">
               <Button
                 size="lg"
                 className="group w-full gap-2.5 text-base font-black tracking-[0.08em] uppercase active:animate-btn-press transition-all duration-300 hover:scale-[1.04] px-10 py-7 rounded-xl border-0 sm:w-auto"
@@ -182,9 +182,9 @@ const Index = () => {
                 }}
               >
                 <Zap className="h-5 w-5 transition-transform group-hover:rotate-12 group-hover:scale-110" />
-                Play Now
+                Play a Family Round
               </Button>
-              <span className="mt-1.5 text-[11px] font-bold uppercase tracking-wider text-[#FEF3D0]/90">Jump straight in: 10 mixed cards, ages 7 to 9, with scoring</span>
+              <span className="mt-1.5 text-[11px] font-bold uppercase tracking-wider text-[#FEF3D0]/90">Choose an age. Five situations, everyone gets a turn.</span>
             </Link>
 
             <Link
@@ -193,9 +193,11 @@ const Index = () => {
               style={{ textShadow: '0 2px 8px hsl(10 70% 12% / 0.55)' }}
             >
               <Sparkles className="h-3.5 w-3.5" />
-              Custom game: choose your child's age, how to play, and topics
+              Customize Your Game
             </Link>
           </motion.div>
+
+          <Link to="/play?decks=family-pilot-7-9&age=7-9&mode=quiz&length=5" className="mt-5 inline-flex min-h-[56px] items-center rounded-xl border-2 border-[#F2B80C] bg-white px-5 py-3 font-black text-[#142851]">🎬 Try the five-situation family pilot</Link>
 
           {/* Secondary row — everything else, quiet and compact */}
           <motion.div

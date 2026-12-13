@@ -17,12 +17,12 @@ export const parentCoaching: Record<AgeBand, CoachingGuide> = {
   '4-6': {
     opener: 'Start warm: "Thanks for telling me what you would do. Can you show me with your voice?"',
     steps: [
-      'Let them act out the words once, standing up, using their big voice.',
-      'Name the feeling in simple words: "Sometimes our tummy feels funny. That feeling is helping us."',
-      'Finish with the plan: "Say no, go, and tell. Who would you tell?"',
+      'Invite them to say the words or show a gesture. They can also watch or pass.',
+      'Repeat what you heard. Ask: "Have I got that right?"',
+      'Practise a small next step using fictional characters, only if they want to.',
     ],
     ifRiskyChoice: 'Keep it light and never scold. Try: "That is what lots of kids would pick. Let us practise a different one together."',
-    closer: 'End with a hug and this: "You can always tell me anything, and you will never be in trouble for telling."',
+    closer: 'Ask: "Would you like a hug, a wave or some space?" Respect their choice.',
     toneNote: 'Short sentences, playful voice, practise rather than explain.',
   },
   '7-9': {

@@ -1,10 +1,11 @@
 import { supabase } from '@/integrations/supabase/client';
 import { setVerifiedCards } from '@/data/seedData';
 import { setVerifiedResources, type SafetyResource } from '@/lib/verifiedResources';
+import { isPreviewHost } from '@/lib/previewHost';
 import type { Card } from '@/types/game';
 
 export async function loadVerifiedContent(licenseKey: string): Promise<void> {
-  const { data, error } = await supabase.functions.invoke('game-content', {
+  const { data, error } = await supabase.functions.invoke(isPreviewHost(window.location.hostname) ? 'game-content-preview' : 'game-content', {
     body: { license_key: licenseKey },
   });
   if (

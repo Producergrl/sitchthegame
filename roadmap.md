@@ -1,11 +1,11 @@
-# Sitch audit
+# Release preview update
+Checkpoint before this update: commit 82bc160. Existing live game remains unchanged until owner publishes; do not deploy the updated game-content function to the live service.
 
-- [x] Play through a ten-card game and identify confirmed failures.
-- [x] Run basic security and production dependency scans.
-- [x] Fix replay navigation and add a regression check.
-- [x] Verify public pages, recovery, modes, age groups, and replay.
-- [x] Refresh compatible vulnerable dependencies and verify tests. Production dependency scan is clear.
-- [x] Read completed deep security review.
-- [x] Verify ongoing license checks for revoked purchases. Checks run every five minutes and when returning to the window after one minute. Immediate revocation remains a bounded limitation.
-- [x] Protect bundled paid questions in Lovable Cloud, approved by the user. Missing and invalid licenses return no cards; all 332 original cards match exactly.
-- [ ] Major publishing/testing tool upgrades: waiting for user approval. Full dependency audit still reports development-tool advisories; production scanner excludes these.
+- [ ] Phase 1: inventory all 332 original situations, editorial fixes and review holds by age; keep source and generated paid content consistent.
+- [ ] Phase 2: age-first five-situation family rounds, choices then reveal, voluntary turns, pause/pass, reliable resume.
+- [ ] Phase 3: memory-only Wow Me, manual shared score, constructive distinct modes, secondary rewards.
+- [ ] Phase 4: five-situation pilot, optional twists, Hot Seat and Director's Cut.
+- [ ] Phase 5: free narration, passenger Road Trip mode, recording script.
+- [ ] Phase 6: adult guide, separate public demo, welcome copy and storefront draft.
+- [ ] Phase 7: regression tests, desktop/phone play, boundary checks and results report.
+- [ ] Qualified human review: emergency/safeguarding drafts and unresolved editorial situations stay out of rotations.

@@ -8,6 +8,8 @@ export interface PlayParams {
   deckIds: string[];
   age: AgeBand;
   mode: PlayStyle;
+  length?: 5 | 10 | 'full';
+  roadTrip?: boolean;
 }
 
 export interface ParseResult {
@@ -65,11 +67,13 @@ export function buildPlayUrl(params: PlayParams, origin: string): string {
     age: params.age,
     mode: params.mode,
   });
+  if (params.length) sp.set('length', String(params.length));
+  if (params.roadTrip) sp.set('road', '1');
   return `${origin}/play?${sp.toString()}`;
 }
 
 /** Path for "Play Again": the same decks, age and mode the family just played. */
 export function buildReplayPath(params: PlayParams): string {
   const deckIds = params.deckIds.length > 0 ? params.deckIds : [COMPILATION_DECK_ID];
-  return `/play?decks=${deckIds.map(encodeURIComponent).join(',')}&age=${encodeURIComponent(params.age)}&mode=${params.mode}`;
+  return `/play?decks=${deckIds.map(encodeURIComponent).join(',')}&age=${encodeURIComponent(params.age)}&mode=${params.mode}${params.length ? `&length=${params.length}` : ""}${params.roadTrip ? "&road=1" : ""}`;
 }

@@ -37,7 +37,7 @@ describe('paid content loading', () => {
       error: null,
     });
     await loadVerifiedContent('test-key');
-    expect(invoke).toHaveBeenCalledWith('game-content', { body: { license_key: 'test-key' } });
+    expect(invoke).toHaveBeenCalledWith('game-content-preview', { body: { license_key: 'test-key' } });
     expect(cards).toEqual([{ id: 'verified-card' }]);
     expect(getVerifiedResources()).toEqual([verifiedResource]);
     clearVerifiedCards();

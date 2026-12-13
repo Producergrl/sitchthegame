@@ -1,5 +1,6 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 import { Shield, Lock, Loader2, ShoppingBag } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -12,10 +13,6 @@ import { loadVerifiedContent } from '@/lib/verifiedContent';
 import { clearVerifiedResources } from '@/lib/verifiedResources';
 import { clearVerifiedCards } from '@/data/seedData';
 
-
-/** An owner-approved question that is already public on the holiday page. Never a paid card. */
-const SAMPLE_CARD =
-  "A grown-up you don't know says Mom sent them to pick you up, and they know your name. What do you do?";
 
 const LICENSE_KEY = 'sitch_license_key';
 const SESSION_TOKEN_KEY = 'sitch_session_token'; // legacy — cleared on load
@@ -209,7 +206,7 @@ const UnlockGate = ({ children }: UnlockGateProps) => {
         <img
           src={sitchThumbnail.url}
           alt="Sitch, Family Edition. A game of choice and consequence."
-          className="w-[min(220px,52vw)] rounded-3xl object-contain"
+          className="w-[min(120px,30vw)] rounded-3xl object-contain"
           style={{ border: '2px solid #FDB913', boxShadow: '0 16px 40px hsl(15 75% 15% / 0.5)' }}
         />
         <h1
@@ -217,28 +214,26 @@ const UnlockGate = ({ children }: UnlockGateProps) => {
           className="mt-5 text-2xl font-black leading-tight text-[#F2B80C]"
           style={{ textShadow: '0 2px 8px hsl(10 70% 12% / 0.55)' }}
         >
-          Are You Smart Under Pressure?
+          You think you know what your kids would do. Wait until you hear their answers.
         </h1>
         <p
           className="mt-2 text-base font-bold leading-snug text-[#FEF3D0]"
           style={{ textShadow: '0 2px 8px hsl(10 70% 12% / 0.55)' }}
         >
-          Play together as a family. Build the safety instincts that matter most.
+          Find out what your kids notice. Let them surprise you with what you missed.
         </p>
         <p className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-[#F2B80C] px-3 py-1 text-[11px] font-black uppercase tracking-wider text-[#142851]">
-          <span aria-hidden="true">👨‍👩‍👧</span> Play together · Ages 4 to teens · 10 minutes
+          <span aria-hidden="true">👨‍👩‍👧</span> One phone · Ages 4 to teens · Five-situation rounds
         </p>
 
-        <div
-          className="mt-6 w-full rounded-2xl bg-white px-5 py-5 text-left"
-          style={{ border: '2px solid #FDB913', boxShadow: '0 8px 24px hsl(15 40% 20% / 0.18)' }}
-        >
-          <p className="text-xs font-black uppercase tracking-wider text-[#C8311B]">A situation from Sitch</p>
-          <p className="mt-2 text-base font-bold leading-relaxed text-[#142851]">{SAMPLE_CARD}</p>
-          <p className="mt-3 text-sm leading-relaxed text-[#142851]/80">
-            Everyone picks an answer, then you talk it through together. Hundreds of situations across four age groups.
-          </p>
-        </div>
+        <Link to="/demo" className="mt-5 flex min-h-[56px] w-full items-center justify-center rounded-xl border-2 border-[#F2B80C] bg-[#F86D10] px-4 py-4 text-lg font-black text-[#142851] focus-visible:ring-4 focus-visible:ring-white">Play 3 free cards</Link>
+        <p className="mt-2 text-sm font-bold text-[#142851]">Three free situations. No key, no account. Everyone gets a turn.</p>
+        <a href="#license-entry" className="inline-flex min-h-[44px] items-center font-bold text-[#142851] underline">Already bought Sitch? Enter your key</a>
+        <details className="mt-2 w-full rounded-2xl bg-white p-4 text-left text-[#142851]">
+          <summary className="min-h-[44px] cursor-pointer font-bold">Why Kerry made Sitch</summary>
+          <p>While making my documentary Open Secret, I kept hearing from parents who wanted to talk to their children about difficult situations without frightening them. Sitch gives them an opening.</p>
+          <a href="https://opensecretthefilm.com" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center underline">Explore Open Secret</a>
+        </details>
 
         <a
           href={gumroadCheckoutUrl('unlock_gate')}
@@ -264,6 +259,7 @@ const UnlockGate = ({ children }: UnlockGateProps) => {
       <motion.div
         initial={{ opacity: 0, scale: 0.95 }}
         animate={{ opacity: 1, scale: 1 }}
+        id="license-entry"
         className="mx-auto mt-8 w-full max-w-sm rounded-2xl bg-white p-8 text-center"
         style={{
           border: '1px solid hsl(215 50% 30% / 0.12)',

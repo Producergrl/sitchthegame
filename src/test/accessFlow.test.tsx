@@ -2,6 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { act, cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { HelmetProvider } from 'react-helmet-async';
 import App from '../App';
+import { MemoryRouter } from 'react-router-dom';
 import UnlockGate from '../components/UnlockGate';
 
 const { invoke } = vi.hoisted(() => ({ invoke: vi.fn() }));
@@ -42,7 +43,7 @@ describe('saved key recovery', () => {
     vi.useFakeTimers({ toFake: ['setInterval', 'clearInterval', 'Date'] });
     localStorage.setItem('sitch_license_key', 'test-key');
     invoke.mockResolvedValueOnce({ data: { valid: true }, error: null });
-    render(<UnlockGate><p>Protected game</p></UnlockGate>);
+    render(<MemoryRouter><UnlockGate><p>Protected game</p></UnlockGate></MemoryRouter>);
     expect(await screen.findByText('Protected game')).toBeInTheDocument();
     invoke.mockResolvedValueOnce({ data: { valid: false }, error: null });
     await act(async () => { await vi.advanceTimersByTimeAsync(60_000); });
@@ -53,7 +54,7 @@ describe('saved key recovery', () => {
   it('preserves a key during an outage and unlocks only after a successful retry', async () => {
     localStorage.setItem('sitch_license_key', 'test-key');
     invoke.mockResolvedValueOnce({ data: null, error: new Error('Unavailable') });
-    render(<UnlockGate><p>Protected game</p></UnlockGate>);
+    render(<MemoryRouter><UnlockGate><p>Protected game</p></UnlockGate></MemoryRouter>);
     expect(await screen.findByRole('alert')).toHaveTextContent('Check your connection');
     expect(localStorage.getItem('sitch_license_key')).toBe('test-key');
     expect(screen.queryByText('Protected game')).not.toBeInTheDocument();
@@ -64,7 +65,7 @@ describe('saved key recovery', () => {
   it('removes an explicitly rejected key and keeps the game locked', async () => {
     localStorage.setItem('sitch_license_key', 'revoked-key');
     invoke.mockResolvedValue({ data: { valid: false }, error: null });
-    render(<UnlockGate><p>Protected game</p></UnlockGate>);
+    render(<MemoryRouter><UnlockGate><p>Protected game</p></UnlockGate></MemoryRouter>);
     await waitFor(() => expect(localStorage.getItem('sitch_license_key')).toBeNull());
     expect(screen.queryByText('Protected game')).not.toBeInTheDocument();
   });

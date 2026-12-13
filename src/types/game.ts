@@ -16,6 +16,12 @@ export interface Card {
   scenario: string;
   options: CardOption[];
   correct_option?: string;
+  safe_options?: string[];
+  review_status?: 'reviewed' | 'held';
+  sensitive?: boolean;
+  twist?: string;
+  host_note?: string;
+  roleplay_prompts?: string[];
   worst_option?: string;
   guidance_text: string;
   why_text: string;

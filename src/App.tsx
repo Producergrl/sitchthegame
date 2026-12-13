@@ -18,6 +18,7 @@ import AccessHelp from "./pages/AccessHelp";
 import Legal from "./pages/Legal";
 import Holiday from "./pages/Holiday";
 
+import Demo from "./pages/Demo";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -30,6 +31,7 @@ const App = () => (
         <Sonner />
         <BrowserRouter>
           <Routes>
+            <Route path="/demo" element={<Demo />} />
             <Route path="/legal" element={<Legal />} />
             <Route path="/privacy" element={<Legal />} />
             <Route path="/terms" element={<Legal />} />
