@@ -61,6 +61,19 @@ describe('shared family rules', () => {
 });
 
 describe('pilot content', () => {
+  it('delivers all five authored pilot situations in the protected preview payload', async () => {
+    const { familyPilot } = await import('../../supabase/_content-source/familyPilot');
+    const { default: preview } = await import('../../supabase/functions/game-content-preview/cards.json');
+    const { default: live } = await import('../../supabase/functions/game-content/cards.json');
+    const { default: previewResources } = await import('../../supabase/functions/game-content-preview/resources.json');
+    const { default: liveResources } = await import('../../supabase/functions/game-content/resources.json');
+    const pool = eligibleCards(preview as Parameters<typeof eligibleCards>[0], '7-9', ['family-pilot-7-9']);
+    expect(pool).toEqual(familyPilot);
+    expect(chooseRound(pool, 5, []).map(c => c.id).sort()).toEqual(familyPilot.map(c => c.id).sort());
+    expect(preview.filter(c => c.deck_id !== 'family-pilot-7-9')).toEqual(live);
+    expect(new Set(preview.map(c => c.id)).size).toBe(preview.length);
+    expect(previewResources).toEqual(liveResources);
+  });
   it('has five separate ids and stable safe mappings', async () => {
     const { familyPilot } = await import('../../supabase/_content-source/familyPilot');
     expect(familyPilot).toHaveLength(5);
