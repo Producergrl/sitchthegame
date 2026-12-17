@@ -11,8 +11,10 @@ export interface RoundState {
   stage: 'thinking' | 'choices' | 'wow' | 'reveal'; results: RoundResult[];
   decision: number | null; skipped: boolean; discussed: boolean; done: boolean; savedAt: number;
 }
+/** The one rule for what families can see or play: published and not held for review. */
+export const isPlayable = (c: Card) => c.status === 'published' && c.review_status !== 'held';
 export function eligibleCards(cards: Card[], age: AgeBand, deckIds: string[]) {
-  return cards.filter(c => c.status === 'published' && c.review_status !== 'held' && c.age_band === age &&
+  return cards.filter(c => isPlayable(c) && c.age_band === age &&
     (deckIds.includes('__compilation__') || deckIds.includes(c.deck_id)));
 }
 export function shuffle<T>(items: T[], random = Math.random): T[] {

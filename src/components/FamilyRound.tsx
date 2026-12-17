@@ -5,6 +5,7 @@ import type { AgeBand, Card, PlayStyle } from '@/types/game';
 import { chooseRound, freshRound, loadRound, loadSeen, rememberSeen, roundReducer, saveRound, shuffle, writtenChoices, WOW_ID, WOW_LINE, type RoundLength } from '@/lib/familyRound';
 import { awardFamilyProgress } from '@/lib/progression';
 import ReadAloudButton from './ReadAloudButton';
+import { NARRATION_ENABLED } from '@/config/features';
 import { ParentCoaching } from './ParentCoaching';
 import { buildPlayUrl } from '@/lib/playParams';
 import { gumroadCheckoutUrl, SITCH_PRICE } from '@/config/gumroad';
@@ -57,9 +58,9 @@ export default function FamilyRound({ pool, age, mode, deckIds, length, demo = f
   return <main className={shell}>
     <header className="mx-auto max-w-2xl flex flex-wrap items-center justify-between gap-2 mb-4"><Link to={demo ? '/' : '/session/setup'} className="min-h-[44px] inline-flex items-center font-bold underline">{demo ? 'Back to Sitch' : 'Change game'}</Link><span className="font-black">Situation {s.index + 1} of {s.cardIds.length}</span></header>
     <section className="mx-auto max-w-2xl space-y-4 pb-28">
-      {roadTrip && <aside className="rounded-2xl bg-[#F2B80C] p-4 font-bold">Road Trip Mode. Passenger operates the phone. Driver does not read or tap.<label className="mt-2 flex min-h-[44px] items-center gap-2"><input type="checkbox" checked={autoVoice} onChange={e => setAutoVoice(e.target.checked)} />Automatic narration</label></aside>}
+      {NARRATION_ENABLED && roadTrip && <aside className="rounded-2xl bg-[#F2B80C] p-4 font-bold">Road Trip Mode. Passenger operates the phone. Driver does not read or tap.<label className="mt-2 flex min-h-[44px] items-center gap-2"><input type="checkbox" checked={autoVoice} onChange={e => setAutoVoice(e.target.checked)} />Automatic narration</label></aside>}
       <div className="h-2 bg-[#142851]/10 rounded-full overflow-hidden" role="progressbar" aria-label="Round progress" aria-valuenow={s.results.length} aria-valuemin={0} aria-valuemax={s.cardIds.length}><div className="h-full bg-[#C8311B]" style={{ width: `${s.results.length / s.cardIds.length * 100}%` }} /></div>
-      <article className="rounded-3xl bg-white border-2 border-[#F2B80C] p-5 sm:p-7 shadow-md"><p className="text-xs uppercase font-black text-[#C8311B]">{demo ? 'Free Sitch sample' : mode === 'quiz' ? 'Family Quiz' : mode === 'roleplay' ? 'Family Roleplay' : 'Family Discussion'}</p><h1 className="text-2xl font-black mt-2">{card.title}</h1><p className="text-lg mt-3 leading-relaxed">{card.scenario}</p><div className="mt-4"><ReadAloudButton text={narrated} resetKey={`${card.id}-${s.stage}-${paused}`} autoPlay={autoVoice} sensitive={card.sensitive} /></div></article>
+      <article className="rounded-3xl bg-white border-2 border-[#F2B80C] p-5 sm:p-7 shadow-md"><p className="text-xs uppercase font-black text-[#C8311B]">{demo ? 'Free Sitch sample' : mode === 'quiz' ? 'Family Quiz' : mode === 'roleplay' ? 'Family Roleplay' : 'Family Discussion'}</p><h1 className="text-2xl font-black mt-2">{card.title}</h1><p className="text-lg mt-3 leading-relaxed">{card.scenario}</p>{NARRATION_ENABLED && <div className="mt-4"><ReadAloudButton text={narrated} resetKey={`${card.id}-${s.stage}-${paused}`} autoPlay={autoVoice} sensitive={card.sensitive} /></div>}</article>
       {s.stage === 'thinking' && <section className="rounded-2xl bg-white p-5 space-y-3"><p>Everyone gets a moment to think. Anyone can sit this one out.</p><Button size="lg" onClick={() => send({ type: 'show' })}>Show choices</Button></section>}
       {(s.stage === 'choices' || s.stage === 'wow') && <>
         <section className="rounded-2xl bg-white p-4"><p className="font-black">Ready? One, two, three, show!</p><p className="text-sm mt-1">One, two or three fingers for A, B or C. A fist for Wow Me. Say your choice or ask the host to tap it instead. The host can mark several answers.</p></section>

@@ -1,11 +1,11 @@
-# Release preview update
-Checkpoint before this update: commit 82bc160. Existing live game remains unchanged until owner publishes; do not deploy the updated game-content function to the live service.
+# Release update (owner asked to finish, check and publish on 17 Dec)
+Checkpoint before this update: commit 82bc160.
 
-- [ ] Phase 1: inventory all 332 original situations, editorial fixes and review holds by age; keep source and generated paid content consistent.
-- [ ] Phase 2: age-first five-situation family rounds, choices then reveal, voluntary turns, pause/pass, reliable resume.
-- [ ] Phase 3: memory-only Wow Me, manual shared score, constructive distinct modes, secondary rewards.
-- [ ] Phase 4: five-situation pilot, optional twists, Hot Seat and Director's Cut.
-- [ ] Phase 5: free narration, passenger Road Trip mode, recording script.
-- [ ] Phase 6: adult guide, separate public demo, welcome copy and storefront draft.
-- [ ] Phase 7: regression tests, desktop/phone play, boundary checks and results report.
-- [ ] Qualified human review: emergency/safeguarding drafts and unresolved editorial situations stay out of rotations.
+- [x] Remove "Why Kerry made Sitch" from the welcome screen.
+- [x] Read-aloud and Road Trip Mode hidden for this release (owner: drop audio for now). Pending owner answer: hide vs keep untested.
+- [x] Family features tested in the browser: pilot, twists, Hot Seat, Director's Cut, Pass, Pause, resume, Wow Me privacy.
+- [ ] Editorial pass on all 332 original situations: drafts in /mnt/documents/sitch-editorial-review/output-*.json, copy to supabase/_content-source/editorial/, run build-cards.ts --live, produce review list and before/after report.
+- [ ] Deploy game-content-preview and game-content, final checks on phone and desktop, publish.
+- [ ] Waiting on owner: a real license key to confirm a buyer gets in.
+- Dropped for now by owner: release materials (recording script, Gumroad copy), narration checks.
+- Not done by anyone: qualified safeguarding review of held situations; real-family playtest.

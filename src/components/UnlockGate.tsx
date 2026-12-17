@@ -229,11 +229,6 @@ const UnlockGate = ({ children }: UnlockGateProps) => {
         <Link to="/demo" className="mt-5 flex min-h-[56px] w-full items-center justify-center rounded-xl border-2 border-[#F2B80C] bg-[#F86D10] px-4 py-4 text-lg font-black text-[#142851] focus-visible:ring-4 focus-visible:ring-white">Play 3 free cards</Link>
         <p className="mt-2 text-sm font-bold text-[#142851]">Three free situations. No key, no account. Everyone gets a turn.</p>
         <a href="#license-entry" className="inline-flex min-h-[44px] items-center font-bold text-[#142851] underline">Already bought Sitch? Enter your key</a>
-        <details className="mt-2 w-full rounded-2xl bg-white p-4 text-left text-[#142851]">
-          <summary className="min-h-[44px] cursor-pointer font-bold">Why Kerry made Sitch</summary>
-          <p>While making my documentary Open Secret, I kept hearing from parents who wanted to talk to their children about difficult situations without frightening them. Sitch gives them an opening.</p>
-          <a href="https://opensecretthefilm.com" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center underline">Explore Open Secret</a>
-        </details>
 
         <a
           href={gumroadCheckoutUrl('unlock_gate')}
