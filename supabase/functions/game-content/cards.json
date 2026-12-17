@@ -11282,49 +11282,6 @@
   "review_status": "reviewed"
  },
  {
-  "id": "TEENS-084",
-  "deck_id": "real-world-judgment-teens",
-  "title": "Your friend tells you they're so sad they've been…",
-  "scenario": "Your friend tells you they're so sad they've been thinking about ending their life.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Keep it secret because they asked you to."
-   },
-   {
-    "label": "B",
-    "text": "Stay with them and get help right now."
-   },
-   {
-    "label": "C",
-    "text": "Listen closely and promise to check in tomorrow."
-   },
-   {
-    "label": "D",
-    "text": "Tell them things will get better soon."
-   }
-  ],
-  "correct_option": "B",
-  "guidance_text": "Stay with them and tell a trusted adult right away. Call or text 988 together. If they might act now or have a way to hurt themselves, call 911.",
-  "why_text": "Suicidal thoughts need help from adults and professionals today, not tomorrow.",
-  "practice_phrase": "Thank you for telling me. I'm staying with you and we're getting help.",
-  "help_prompt": "Why is this one secret you should never keep?",
-  "reflection_prompts": [
-   "Why is this one secret you should never keep?"
-  ],
-  "difficulty": 1,
-  "age_band": "teens",
-  "tags": [
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
   "id": "TEENS-085",
   "deck_id": "real-world-judgment-teens",
   "title": "The school counsellor casually mentions another…",

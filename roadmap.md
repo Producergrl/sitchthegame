@@ -9,3 +9,7 @@ Checkpoint before this update: commit 82bc160.
 - [ ] Waiting on owner: a real license key to confirm a buyer gets in.
 - Dropped for now by owner: release materials (recording script, Gumroad copy), narration checks.
 - Not done by anyone: qualified safeguarding review of held situations; real-family playtest.
+
+## Waiting on the owner
+- Repeated themes: 53 suggested deletions listed in Files (sitch-repeated-themes.md). Delete only the ones she approves.
+- A working code or real purchase key, to check a buyer's unlock end to end.
