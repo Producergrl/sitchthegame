@@ -1,0 +1,1644 @@
+{
+ "TEENS-001": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Have one so they don't think you're uptight."
+   },
+   {
+    "label": "B",
+    "text": "Hold it so you don't come across as rude."
+   },
+   {
+    "label": "C",
+    "text": "Say, I'm good, thanks, and keep chatting with them."
+   },
+   {
+    "label": "D",
+    "text": "Say no thanks and stay with the friends you came with."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "C",
+   "D"
+  ],
+  "guidance_text": "Keep it light and repeat the same line if they offer again. If the pressure keeps up, text a parent for a ride home.",
+  "why_text": "A relaxed no lets you stay in the moment without drinking, and someone worth liking will accept it.",
+  "practice_phrase": "I'm good, thanks.",
+  "help_prompt": "What is your go to line when someone offers you a drink?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened C to a first move and moved the ride plan into guidance; credited D; replaced generic reveal and practice line."
+ },
+ "TEENS-002": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Screenshot the texts and show them to a parent."
+   },
+   {
+    "label": "B",
+    "text": "Reply briefly so things at practice don't get awkward."
+   },
+   {
+    "label": "C",
+    "text": "Delete the texts and act like it never happened."
+   },
+   {
+    "label": "D",
+    "text": "Stop replying and keep contact to the team group chat."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "D"
+  ],
+  "guidance_text": "Stop replying and keep the screenshots. A parent can take it to the athletic director so you never have to handle the coach yourself.",
+  "why_text": "Coaches should keep contact about the team and in group channels. Late personal texts cross that line, and adults need to deal with it.",
+  "practice_phrase": "My coach has been texting me personal stuff late at night. Can you look?",
+  "help_prompt": "Who at your school outranks a coach?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened A and evened lengths; replaced privacy reveal and generic practice line with coach-specific text; credited D."
+ },
+ "TEENS-003": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Promise to keep it just between the two of you."
+   },
+   {
+    "label": "B",
+    "text": "Believe them and help them tell a school counselor today."
+   },
+   {
+    "label": "C",
+    "text": "Stay out of it because family things are private."
+   },
+   {
+    "label": "D",
+    "text": "Check on them daily and write down what they tell you."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B"
+  ],
+  "guidance_text": "Go with them to a counselor today. If that adult does not act, keep telling other trusted adults until someone does.",
+  "why_text": "School counselors know how to get help for a student being hurt at home. Your part is helping your friend reach them, not fixing it alone.",
+  "practice_phrase": "I believe you. Let's go talk to the counselor together.",
+  "help_prompt": "What would you do if the first adult you told brushed it off?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Friend disclosing abuse at home; advice needs qualified review.",
+  "change_note": "Shortened B, moved follow-up into guidance; replaced generic reveal and practice line. Held: abuse disclosure."
+ },
+ "TEENS-004": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Send yours since they already sent theirs first."
+   },
+   {
+    "label": "B",
+    "text": "Say no, delete their photos, and end the chat."
+   },
+   {
+    "label": "C",
+    "text": "Save their photos in case you ever need proof."
+   },
+   {
+    "label": "D",
+    "text": "Say no thanks and change the subject."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "D"
+  ],
+  "guidance_text": "Do not save or forward their photos. Tell a trusted adult what happened, since nude images of anyone under 18 can cause serious trouble for everyone.",
+  "why_text": "Saying no protects you, and deleting their photos means nothing can spread from your phone.",
+  "practice_phrase": "Not doing that. I'm deleting these.",
+  "help_prompt": "Why can saving a photo be as serious as sending one?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Involves nude images between teens; legal and safety advice needs expert review.",
+  "change_note": "Evened choice lengths, credited D, replaced generic practice line. Held: nude image request."
+ },
+ "TEENS-005": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Say no and show the offer to a parent."
+   },
+   {
+    "label": "B",
+    "text": "Look them up online and decide from there."
+   },
+   {
+    "label": "C",
+    "text": "Bring a friend along and go check it out."
+   },
+   {
+    "label": "D",
+    "text": "Say you're not interested and block them."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "D"
+  ],
+  "guidance_text": "Screenshot the messages before you block, then report the account. Real agencies work through parents and never ask a teen to come alone to a private place.",
+  "why_text": "A private photo shoot with someone older and no parent involved is a common way people try to get teens alone.",
+  "practice_phrase": "Not interested. I'll be showing this to my parents.",
+  "help_prompt": "What would a legitimate offer look like instead?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened A to a first move; moved screenshot and report steps into guidance; credited D; new specific reveal."
+ },
+ "TEENS-006": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Promise to keep it between the two of you."
+   },
+   {
+    "label": "B",
+    "text": "Stay with them and call or text 988 together."
+   },
+   {
+    "label": "C",
+    "text": "Give them space and check back on them later."
+   },
+   {
+    "label": "D",
+    "text": "Take it seriously and tell a counselor tomorrow."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B"
+  ],
+  "guidance_text": "Stay with them and contact 988 together now. If they have a plan or are in danger right now, call 911 and get a nearby adult.",
+  "why_text": "A friend talking about ending their life needs help today, and 988 connects you with trained counselors right away.",
+  "practice_phrase": "I'm glad you told me. Let's call 988 together right now.",
+  "help_prompt": "Would you know what to say when you called 988 with a friend?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Suicide risk; needs qualified review.",
+  "change_note": "Trimmed B; D not credited because waiting until tomorrow delays help; replaced generic text. Held: suicide."
+ },
+ "TEENS-007": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Step in beside them and say, Stop, that's not okay."
+   },
+   {
+    "label": "B",
+    "text": "Keep walking because it isn't your business."
+   },
+   {
+    "label": "C",
+    "text": "Film it in case somebody needs proof later."
+   },
+   {
+    "label": "D",
+    "text": "Walk with the person away from the situation."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "D"
+  ],
+  "guidance_text": "Once it stops, check the person is okay and report it to a staff member with names. You do not need to handle it alone.",
+  "why_text": "Harassers count on everyone staying quiet. One calm voice plus a report to staff changes that.",
+  "practice_phrase": "Hey, stop. That's not okay.",
+  "help_prompt": "What would you want someone to do if it were you in that hallway?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened A and moved the report step into guidance; credited D; replaced generic text."
+ },
+ "TEENS-008": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Ignore it because teachers say odd things sometimes."
+   },
+   {
+    "label": "B",
+    "text": "Say thanks and treat it as a compliment."
+   },
+   {
+    "label": "C",
+    "text": "Write down each comment and tell a parent."
+   },
+   {
+    "label": "D",
+    "text": "Avoid being alone in that classroom and bring a friend."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "C",
+   "D"
+  ],
+  "guidance_text": "Note the date and what was said each time, then share it with a parent and the school counselor so they can act.",
+  "why_text": "Comments about a student's body are never part of a teacher's job, and written notes make it easier for adults to act.",
+  "practice_phrase": "My teacher keeps commenting on my body. It makes me uncomfortable.",
+  "help_prompt": "What stops students from reporting a teacher, and what would help?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened C, moved detail into guidance; credited D; replaced generic reveal and practice line."
+ },
+ "TEENS-009": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Threaten to post their secrets online too."
+   },
+   {
+    "label": "B",
+    "text": "Stop replying, screenshot it, and tell a parent."
+   },
+   {
+    "label": "C",
+    "text": "Do what they ask until they calm down."
+   },
+   {
+    "label": "D",
+    "text": "Block them and tell one friend what happened."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "D"
+  ],
+  "guidance_text": "Block them once the screenshots are saved. A parent can help you report it to the platform, and to police if they demand photos or money.",
+  "why_text": "Blackmail works by keeping you scared and alone. Evidence plus an adult on your side takes that power away.",
+  "practice_phrase": "Someone is threatening me online. Can you help me deal with it?",
+  "help_prompt": "Why does giving in to blackmail usually make it worse?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Trimmed B; credited D as a safe start; replaced generic reveal and practice line."
+ },
+ "TEENS-010": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Say no clearly and walk toward where teachers are."
+   },
+   {
+    "label": "B",
+    "text": "Take it and plan to throw it away later."
+   },
+   {
+    "label": "C",
+    "text": "Try it once so you know what the big deal is."
+   },
+   {
+    "label": "D",
+    "text": "Say no and stay with your own friends."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "D"
+  ],
+  "guidance_text": "Keep it short and don't argue. If the same person keeps offering, tell a teacher or counselor so they can deal with it.",
+  "why_text": "A clear no and a move toward other people ends the moment fast, without a debate.",
+  "practice_phrase": "No thanks. Not for me.",
+  "help_prompt": "Where at school is the easiest place to walk toward if you need out?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Trimmed A; credited D; replaced generic reveal and practice line."
+ },
+ "TEENS-011": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Video call them first to check they are real."
+   },
+   {
+    "label": "B",
+    "text": "Don't go, and show the messages to a parent."
+   },
+   {
+    "label": "C",
+    "text": "Meet in a public place so it is safer."
+   },
+   {
+    "label": "D",
+    "text": "Say no thanks and block their account."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "D"
+  ],
+  "guidance_text": "Screenshot the profile and messages before blocking, then show a parent. They can help you report the account.",
+  "why_text": "Someone you only know online can fake a name, age and photos, and a public meeting does not change who they really are.",
+  "practice_phrase": "I'm not meeting up. I'm showing this to my parents.",
+  "help_prompt": "What could someone fake before meeting you?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened B and lengthened D slightly to even lengths; credited D; new specific reveal."
+ },
+ "TEENS-012": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Keep watch near the door while they do it."
+   },
+   {
+    "label": "B",
+    "text": "Film it on your phone for a laugh later."
+   },
+   {
+    "label": "C",
+    "text": "Say, I'm out, and leave the shop."
+   },
+   {
+    "label": "D",
+    "text": "Say no and try to talk them out of it."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "C",
+   "D"
+  ],
+  "guidance_text": "Leave before anything happens and wait outside the shop. Being with them when they take something can get you in trouble too.",
+  "why_text": "Staying close makes you look part of it to staff, even if you never touch anything.",
+  "practice_phrase": "I'm out. I'll meet you outside.",
+  "help_prompt": "What happens to everyone in the group if one person gets caught?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened C; made B a realistic choice instead of a near-joke; credited D; new specific text."
+ },
+ "TEENS-013": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Leave and act like you didn't see it."
+   },
+   {
+    "label": "B",
+    "text": "Stay calm, stay with them, and get a counselor now."
+   },
+   {
+    "label": "C",
+    "text": "Promise to keep it secret if they say they will stop."
+   },
+   {
+    "label": "D",
+    "text": "Stay with them and plan to see a counselor tomorrow."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B"
+  ],
+  "guidance_text": "Tell them you care and stay close while a counselor or nurse is fetched. If they are badly hurt, call 911 first.",
+  "why_text": "Self-harm needs adult help the same day, and staying calm and kind makes it easier for your friend to accept it.",
+  "practice_phrase": "I care about you. I'm going to get someone who can help.",
+  "help_prompt": "Who at school would you go to with something this serious?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Self-harm with possible injury; needs qualified review.",
+  "change_note": "Shortened B; D not credited because it delays help; replaced generic text. Held: self-harm."
+ },
+ "TEENS-014": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Say yes now and hope you feel differently later."
+   },
+   {
+    "label": "B",
+    "text": "Go along with it so you don't lose them."
+   },
+   {
+    "label": "C",
+    "text": "Say, I'm not ready, and see if they respect that."
+   },
+   {
+    "label": "D",
+    "text": "Say not yet and talk about it when you aren't alone."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "C",
+   "D"
+  ],
+  "guidance_text": "Your no counts every time, with no reason needed. If they keep pushing or sulk, talk it through with a trusted adult or counselor.",
+  "why_text": "Someone who cares about you accepts a no without pressure, and how they react tells you a lot.",
+  "practice_phrase": "I'm not ready, and that's my answer.",
+  "help_prompt": "What does respect look like when someone hears no?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Trimmed C; credited D; replaced generic reveal and practice line."
+ },
+ "TEENS-015": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Don't forward it, and tell a parent."
+   },
+   {
+    "label": "B",
+    "text": "React with emojis so nobody thinks you are odd."
+   },
+   {
+    "label": "C",
+    "text": "Save it to your phone but never send it on."
+   },
+   {
+    "label": "D",
+    "text": "Leave the chat and say nothing to anyone."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "D"
+  ],
+  "guidance_text": "Do not open, save or forward it. Leave the chat and show a parent or counselor, since sexual videos of anyone under 18 must be reported, not shared.",
+  "why_text": "Forwarding or saving it spreads harm to the person in it and can put you in legal trouble too.",
+  "practice_phrase": "Someone posted something sexual in our group chat. I didn't share it.",
+  "help_prompt": "Why is saving something like this as risky as sending it?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Sexual video that may involve minors; reporting advice needs expert review.",
+  "change_note": "Shortened A, moved steps into guidance; credited D; new specific text. Held: possible sexual images of minors."
+ },
+ "TEENS-016": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Start a drinking game to keep things fun."
+   },
+   {
+    "label": "B",
+    "text": "Have a couple of drinks so you fit in."
+   },
+   {
+    "label": "C",
+    "text": "Stay near people who aren't drinking."
+   },
+   {
+    "label": "D",
+    "text": "Hold a drink you poured yourself and stay with friends."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "C",
+   "D"
+  ],
+  "guidance_text": "Agree a code text with a parent before you go, and send it whenever you want a ride, no questions asked.",
+  "why_text": "Staying with sober people keeps you clear-headed, and a ready way out means you never stay longer than you want.",
+  "practice_phrase": "I'm good with water tonight.",
+  "help_prompt": "What could you text me that means come and get me, no questions?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened C, moved the ride plan into guidance; credited D; new specific text."
+ },
+ "TEENS-017": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Drive yourself instead, even without a licence."
+   },
+   {
+    "label": "B",
+    "text": "Don't get in, and find a sober ride home."
+   },
+   {
+    "label": "C",
+    "text": "Get in but ask them to drive slowly."
+   },
+   {
+    "label": "D",
+    "text": "Refuse to get in and call a parent for a lift."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "D"
+  ],
+  "guidance_text": "Try to get their keys to a sober person. If they drive off anyway, call a parent or 911 so someone can stop them before anyone is hurt.",
+  "why_text": "Alcohol slows reactions badly, and no ride is worth getting in a car with a drunk driver.",
+  "practice_phrase": "I'm not getting in. I'll find another ride.",
+  "help_prompt": "How would you get home tonight if your ride had been drinking?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened B, moved keys step into guidance; credited D; new specific text."
+ },
+ "TEENS-018": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Keep it quiet so other students don't get jealous."
+   },
+   {
+    "label": "B",
+    "text": "Enjoy it, since you must be the favourite."
+   },
+   {
+    "label": "C",
+    "text": "Tell a parent what has been happening."
+   },
+   {
+    "label": "D",
+    "text": "Keep the door open and avoid being alone with them."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "C",
+   "D"
+  ],
+  "guidance_text": "Write down what happens and when, and keep time with this teacher in public places. A parent or counselor can judge whether it crosses a line.",
+  "why_text": "Special treatment that comes with secrecy or time alone is something adults should look at, even if it feels nice.",
+  "practice_phrase": "My teacher keeps treating me differently. Can I tell you about it?",
+  "help_prompt": "What would make you unsure whether to report a teacher?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened C, moved note-taking into guidance; credited D; new specific text."
+ },
+ "TEENS-019": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Stay quiet so you don't distract them."
+   },
+   {
+    "label": "B",
+    "text": "Calmly ask them to slow down, or to let you out."
+   },
+   {
+    "label": "C",
+    "text": "Grab the wheel to make them stop."
+   },
+   {
+    "label": "D",
+    "text": "Ask them to slow down and put your seatbelt on."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "D"
+  ],
+  "guidance_text": "Ask once, calmly. If they keep speeding, ask to be dropped at the next safe spot and call a parent for a ride.",
+  "why_text": "Calm words work better than panic, and you always have the right to get out of an unsafe car.",
+  "practice_phrase": "Can you slow down? Or drop me at the next stop, please.",
+  "help_prompt": "How would you ask to be let out without it being a big scene?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened B; credited D; new specific text."
+ },
+ "TEENS-020": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Say, That's not cool, and stop laughing along."
+   },
+   {
+    "label": "B",
+    "text": "Laugh along so you are not the odd one out."
+   },
+   {
+    "label": "C",
+    "text": "Make a worse joke back to show them how it lands."
+   },
+   {
+    "label": "D",
+    "text": "Walk away and tell an adult if it keeps happening."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "D"
+  ],
+  "guidance_text": "Keep it short and calm, then move on. If the jokes keep coming or target someone, talk to a teacher.",
+  "why_text": "A short reply and no laughter shows the joke didn't land, without starting a fight.",
+  "practice_phrase": "That's not cool.",
+  "help_prompt": "What would make it easier to say something in the moment?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Trimmed A and D; credited D; new specific text."
+ },
+ "TEENS-021": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Wait to call in case everyone gets into trouble."
+   },
+   {
+    "label": "B",
+    "text": "Let them sleep it off somewhere quiet."
+   },
+   {
+    "label": "C",
+    "text": "Turn them onto their side and call 911."
+   },
+   {
+    "label": "D",
+    "text": "Sit with them and keep them awake until they're better."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "C"
+  ],
+  "guidance_text": "Call 911 right away if they can't stay awake, are breathing oddly or keep vomiting. Keep them on their side, stay with them, and follow the dispatcher.",
+  "why_text": "Being very sick after drinking can be alcohol poisoning, and fast help matters far more than anyone getting in trouble.",
+  "practice_phrase": "My friend is really sick. I'm calling 911 now.",
+  "help_prompt": "If you called me from a party like that, what would you want me to do?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Possible alcohol poisoning and first aid; needs qualified review.",
+  "change_note": "Trimmed C; replaced generic text with call 911 and recovery position guidance. Held: emergency and first aid."
+ },
+ "TEENS-022": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Believe them and ask what they want to do next."
+   },
+   {
+    "label": "B",
+    "text": "Ask questions about what happened so you can work it out."
+   },
+   {
+    "label": "C",
+    "text": "Tell a few friends so people can look out for them."
+   },
+   {
+    "label": "D",
+    "text": "Listen and tell them it was not their fault."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "D"
+  ],
+  "guidance_text": "Offer to go with them to a trusted adult, counselor or doctor, and let them choose the next step. Keep what they told you private.",
+  "why_text": "Being believed and given choices helps someone feel safer after an assault.",
+  "practice_phrase": "I believe you. It's not your fault. I can come with you.",
+  "help_prompt": "What does being believed actually sound like?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Sexual assault disclosure; needs qualified review.",
+  "change_note": "Shortened A, moved offer to go with them into guidance; credited D; new specific text. Held: sexual assault."
+ },
+ "TEENS-023": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Agree and hope nobody asks you any questions."
+   },
+   {
+    "label": "B",
+    "text": "Ask where they're really going before you answer."
+   },
+   {
+    "label": "C",
+    "text": "Cover for them because that is what friends do."
+   },
+   {
+    "label": "D",
+    "text": "Say you'll stay quiet but won't make anything up."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "D"
+  ],
+  "guidance_text": "If where they're going sounds unsafe, say you won't lie about it. You can be a good friend and still refuse to cover for something risky.",
+  "why_text": "Knowing the real plan tells you whether you'd be hiding a small thing or putting your friend at risk.",
+  "practice_phrase": "Where are you actually going? I won't lie if it's not safe.",
+  "help_prompt": "When has covering for someone made things worse?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened B, moved the safety condition into guidance; credited D; new specific text."
+ },
+ "TEENS-024": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Keep it for now in case you need proof later."
+   },
+   {
+    "label": "B",
+    "text": "Don't forward it, and tell a trusted adult."
+   },
+   {
+    "label": "C",
+    "text": "Send one back since they took the risk first."
+   },
+   {
+    "label": "D",
+    "text": "Delete it straight away and tell them not to send more."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "D"
+  ],
+  "guidance_text": "Don't share it or make copies. Tell a parent or counselor what arrived so they can help you report it and remove it safely.",
+  "why_text": "Nude images of young people can spread fast and carry legal risks, so adults need to handle the next steps.",
+  "practice_phrase": "Someone sent me a photo I didn't ask for. Can you help?",
+  "help_prompt": "Who could you tell about something on your phone without being judged?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Nude image received; legal and reporting advice needs expert review.",
+  "change_note": "Shortened B; credited D; new specific text. Held: nude images."
+ },
+ "TEENS-025": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Tell a teacher or counselor straight away."
+   },
+   {
+    "label": "B",
+    "text": "Tell a couple of friends so somebody else reports it."
+   },
+   {
+    "label": "C",
+    "text": "Keep quiet so your friend does not get expelled."
+   },
+   {
+    "label": "D",
+    "text": "Tell your friend to take it home, then walk away."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A"
+  ],
+  "guidance_text": "Move away from your friend and tell the nearest staff member right away, even if your friend gets angry. If anyone is in danger, call 911.",
+  "why_text": "A weapon at school puts everyone at risk, including your friend, and adults need to know now.",
+  "practice_phrase": "I need to tell you something right now. It's about a weapon.",
+  "help_prompt": "What is worth losing a friendship over?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Weapon at school; needs qualified review.",
+  "change_note": "Shortened A; D not credited because the weapon stays unreported; new specific text. Held: weapons."
+ },
+ "TEENS-026": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Cover up more so they lose interest."
+   },
+   {
+    "label": "B",
+    "text": "Move away and tell gym staff what happened."
+   },
+   {
+    "label": "C",
+    "text": "Stay put because you do not want to seem dramatic."
+   },
+   {
+    "label": "D",
+    "text": "Move to a different area and keep an eye on them."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "D"
+  ],
+  "guidance_text": "Describe the person and what they did to staff at the desk. If it continues or they follow you, ask staff to walk you out.",
+  "why_text": "Staring like that is their behaviour to fix, not yours, and gym staff can step in.",
+  "practice_phrase": "Someone keeps staring at me and it's making me uncomfortable.",
+  "help_prompt": "Whose behaviour needs to change in that situation?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened B; credited D; new specific text."
+ },
+ "TEENS-027": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Listen without judging and ask how you can help."
+   },
+   {
+    "label": "B",
+    "text": "Tell one other friend so you are not carrying it alone."
+   },
+   {
+    "label": "C",
+    "text": "Tell them what you would do if you were them."
+   },
+   {
+    "label": "D",
+    "text": "Stay with them and promise to keep it a secret."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A"
+  ],
+  "guidance_text": "Help them think of a trusted adult, school nurse or health clinic they could talk to, and offer to go with them. The choices stay theirs.",
+  "why_text": "A scared friend needs calm support and good information from trusted adults, not judgement or gossip.",
+  "practice_phrase": "I'm here for you. Do you want help finding someone to talk to?",
+  "help_prompt": "What kind of support would you want if you were scared to tell me something?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Pregnancy; needs qualified review.",
+  "change_note": "Replaced unrelated stranger advice with pregnancy-specific support; shortened A; D not credited because of the secrecy promise. Held: pregnancy."
+ },
+ "TEENS-028": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Decline it and tell a parent about the request."
+   },
+   {
+    "label": "B",
+    "text": "Accept, since plenty of students follow teachers."
+   },
+   {
+    "label": "C",
+    "text": "Accept but never interact with anything they post."
+   },
+   {
+    "label": "D",
+    "text": "Decline it and keep things at school only."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "D"
+  ],
+  "guidance_text": "Screenshot the request before declining. A parent can check the school's rules, as many schools limit private social media contact with students.",
+  "why_text": "Keeping teacher contact to school channels protects you, and an adult can tell whether the request was a problem.",
+  "practice_phrase": "My teacher sent me a follow request. Is that okay?",
+  "help_prompt": "Where should the line between a teacher and a student sit?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Trimmed A, moved screenshot into guidance; credited D; new specific text."
+ },
+ "TEENS-029": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Go, since one day is not going to change anything."
+   },
+   {
+    "label": "B",
+    "text": "Say no and suggest the weekend instead."
+   },
+   {
+    "label": "C",
+    "text": "Go, but get back before the last period."
+   },
+   {
+    "label": "D",
+    "text": "Say you cannot risk your attendance record."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "D"
+  ],
+  "guidance_text": "Keep it friendly and offer a time that works. If they push hard or the plan sounds risky, that's a good reason to stay put.",
+  "why_text": "Offering another time keeps the friendship while keeping you where people expect you to be.",
+  "practice_phrase": "Can't today. Saturday?",
+  "help_prompt": "Who benefits when someone wants you off the radar for a day?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Trimmed B; credited D; new specific text."
+ },
+ "TEENS-030": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Say no thanks and keep hanging out."
+   },
+   {
+    "label": "B",
+    "text": "Take one puff so the moment passes."
+   },
+   {
+    "label": "C",
+    "text": "Hold it so you look relaxed without inhaling."
+   },
+   {
+    "label": "D",
+    "text": "Say no and move over to a different group for a bit."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "D"
+  ],
+  "guidance_text": "Use the same line every time they offer. If they keep pushing, it's fine to head somewhere else for a while.",
+  "why_text": "Nicotine hooks people quickly, and a relaxed no lets you keep the friendship without it.",
+  "practice_phrase": "Nah, I'm good.",
+  "help_prompt": "What is the easiest way to say no without making it awkward?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened A; credited D; new specific text."
+ },
+ "TEENS-031": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Turn around and ask why they are following you."
+   },
+   {
+    "label": "B",
+    "text": "Go into the nearest open shop and call someone."
+   },
+   {
+    "label": "C",
+    "text": "Speed up and keep walking home alone."
+   },
+   {
+    "label": "D",
+    "text": "Change route and call someone while you keep moving."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "D"
+  ],
+  "guidance_text": "Tell staff inside that you think you're being followed and wait there. Call 911 if they come in after you or you feel in danger.",
+  "why_text": "Busy places with staff are safer than a quiet street, and heading straight home can show them where you live.",
+  "practice_phrase": "Someone's following me. Can I wait in here?",
+  "help_prompt": "Which places near your route stay open late?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Trimmed B; credited D; new specific text."
+ },
+ "TEENS-032": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Say you're out and ask them not to send it."
+   },
+   {
+    "label": "B",
+    "text": "Stay and watch while they type it out."
+   },
+   {
+    "label": "C",
+    "text": "Let them use your phone since it is their message."
+   },
+   {
+    "label": "D",
+    "text": "Refuse to help and leave the group chat."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "D"
+  ],
+  "guidance_text": "If they send it anyway, think about checking on the person or telling an adult so it doesn't keep going. Don't add to the pile-on.",
+  "why_text": "Hate messages hurt real people, and a friend saying no out loud can stop it before it starts.",
+  "practice_phrase": "I'm not part of this. Please don't send it.",
+  "help_prompt": "What would you want someone to do if it were about you?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened A; evened B and D; credited D; new specific text."
+ },
+ "TEENS-033": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Say you'd rather meet somewhere public."
+   },
+   {
+    "label": "B",
+    "text": "Go, because you know them well enough."
+   },
+   {
+    "label": "C",
+    "text": "Go and text a friend where you are."
+   },
+   {
+    "label": "D",
+    "text": "Go only if someone at home knows and expects you back."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A"
+  ],
+  "guidance_text": "Suggest a cafe, park or your place instead. If they only want to meet when nobody's home, that's worth talking over with a parent.",
+  "why_text": "An empty house means no one is around if things get uncomfortable, and a public place keeps your options open.",
+  "practice_phrase": "Let's meet at the park instead.",
+  "help_prompt": "What would make you comfortable saying no to a friend?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Lightly reworded A; new specific text."
+ },
+ "TEENS-034": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Send it to keep things good between the two of you."
+   },
+   {
+    "label": "B",
+    "text": "Send it with your face out of frame."
+   },
+   {
+    "label": "C",
+    "text": "Say you're not comfortable and leave it there."
+   },
+   {
+    "label": "D",
+    "text": "Say no thanks and change the subject."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "C",
+   "D"
+  ],
+  "guidance_text": "You don't owe a reason. If they keep asking or get upset, talk with a trusted adult, and never send images you don't want to.",
+  "why_text": "Anything sent can be saved and shared, and a partner who cares will accept your no.",
+  "practice_phrase": "I'm not comfortable with that. Please don't ask again.",
+  "help_prompt": "How should someone react when you say no?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Likely request for intimate images; needs expert review.",
+  "change_note": "Shortened C; evened lengths; credited D; new specific text. Held: likely nude image request."
+ },
+ "TEENS-035": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Say you can't lend more until they repay you."
+   },
+   {
+    "label": "B",
+    "text": "Keep something of theirs until they pay you."
+   },
+   {
+    "label": "C",
+    "text": "Lend it and complain about it to others."
+   },
+   {
+    "label": "D",
+    "text": "Say no this time without explaining why."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "D"
+  ],
+  "guidance_text": "Say it once, calmly, and don't argue the details. If they get angry, keep your money separate from the friendship.",
+  "why_text": "A clear limit protects your money and the friendship better than quiet resentment.",
+  "practice_phrase": "I can't lend more until the last one's paid back.",
+  "help_prompt": "How do you say no to a friend without a fight?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Trimmed A; credited D; new specific text."
+ },
+ "TEENS-036": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Cut through the alley to get home faster."
+   },
+   {
+    "label": "B",
+    "text": "Put your headphones on to feel braver."
+   },
+   {
+    "label": "C",
+    "text": "Call someone for a ride instead of walking alone."
+   },
+   {
+    "label": "D",
+    "text": "Stay on the main road and share your location."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "C",
+   "D"
+  ],
+  "guidance_text": "Trust that feeling. If no ride is available, take the busiest lit route, share your location, and stay on a call until you're home.",
+  "why_text": "A ride, or a lit route with people around, means help is close if you need it.",
+  "practice_phrase": "Can you come get me? I don't feel safe walking.",
+  "help_prompt": "Who can you always call for a ride, no questions asked?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened C, moved the lit route into guidance; credited D; new specific text."
+ },
+ "TEENS-037": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Grab them back hard to make them stop."
+   },
+   {
+    "label": "B",
+    "text": "Say, Don't touch me, and go to security."
+   },
+   {
+    "label": "C",
+    "text": "Say nothing because it is too loud to be heard."
+   },
+   {
+    "label": "D",
+    "text": "Pull away and move to a different part of the venue."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "D"
+  ],
+  "guidance_text": "Tell security what they look like and where it happened, and stay with your friends for the rest of the event.",
+  "why_text": "Getting away and reporting it puts adults in charge, and it is never your fault if you freeze.",
+  "practice_phrase": "Don't touch me.",
+  "help_prompt": "Where would you find security at a venue?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Unwanted touch that may be sexual assault; needs qualified review.",
+  "change_note": "Shortened B; credited D; new specific text. Held: unwanted touch."
+ },
+ "TEENS-038": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Put it somewhere safe and keep an eye on it."
+   },
+   {
+    "label": "B",
+    "text": "Drink it since nobody has claimed it."
+   },
+   {
+    "label": "C",
+    "text": "Leave it and tell the owner it was left out."
+   },
+   {
+    "label": "D",
+    "text": "Tip it out and tell them why you did."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "C",
+   "D"
+  ],
+  "guidance_text": "Tell them to get a fresh drink rather than finish that one. Suggest your group keeps drinks in hand at parties.",
+  "why_text": "A drink left out of sight could have been tampered with, so a fresh one is the safer choice.",
+  "practice_phrase": "Hey, your drink was left out. Grab a fresh one.",
+  "help_prompt": "What is your group's rule about drinks at parties?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Trimmed C and evened lengths; credited D; new specific text."
+ },
+ "TEENS-039": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Keep them for when things get desperate."
+   },
+   {
+    "label": "B",
+    "text": "Say no and get help with the workload."
+   },
+   {
+    "label": "C",
+    "text": "Take just one to see how it goes tonight."
+   },
+   {
+    "label": "D",
+    "text": "Say no and leave the conversation."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "D"
+  ],
+  "guidance_text": "Talk to a teacher or counselor about extensions or a study plan. Pills not prescribed to you can be fake or risky.",
+  "why_text": "The stress is the real problem, and adults at school can help you fix that safely.",
+  "practice_phrase": "No thanks. I'm going to ask for more time instead.",
+  "help_prompt": "What would help most when the workload feels impossible?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Trimmed B; evened C; credited D; new specific text."
+ },
+ "TEENS-040": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Say no and remind them hacking is a crime."
+   },
+   {
+    "label": "B",
+    "text": "Let them do it as long as you are not involved."
+   },
+   {
+    "label": "C",
+    "text": "Suggest they try a different account instead."
+   },
+   {
+    "label": "D",
+    "text": "Refuse and stay out of it completely."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "D"
+  ],
+  "guidance_text": "Don't share passwords or help in any way. If they go ahead and someone is being harmed, tell a trusted adult.",
+  "why_text": "Getting into someone's account without permission is illegal, and naming that clearly can stop it.",
+  "practice_phrase": "No way. That's actually illegal.",
+  "help_prompt": "Do you think your friends know this is a crime?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Reworded A; evened lengths; credited D; new specific text."
+ },
+ "TEENS-041": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Leave it, since everyone cries sometimes."
+   },
+   {
+    "label": "B",
+    "text": "Keep pushing until they tell you why."
+   },
+   {
+    "label": "C",
+    "text": "Sit with them and say you're there if they want to talk."
+   },
+   {
+    "label": "D",
+    "text": "Give them space and check back in later."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "C",
+   "D"
+  ],
+  "guidance_text": "Let them know they can talk whenever they're ready. If they stay upset for days or mention being hurt, tell a parent.",
+  "why_text": "Being there quietly helps more than pushing, and a parent can step in if it turns out to be serious.",
+  "practice_phrase": "I'm here. You don't have to talk.",
+  "help_prompt": "What helps you open up when you are upset?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened C, moved telling a parent into guidance; credited D; new specific text."
+ },
+ "TEENS-042": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Tell them you're worried about the age gap."
+   },
+   {
+    "label": "B",
+    "text": "Stay out of it because it is their life."
+   },
+   {
+    "label": "C",
+    "text": "Tell them it's cool their partner is older."
+   },
+   {
+    "label": "D",
+    "text": "Ask how it started and keep listening."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "D"
+  ],
+  "guidance_text": "If the partner is an adult, or asks for secrecy, gifts in return or photos, talk to a trusted adult. That can be the most caring move.",
+  "why_text": "A big age gap can mean an unequal relationship, and a trusted adult can help judge whether something is wrong.",
+  "practice_phrase": "I care about you. The age gap worries me a bit.",
+  "help_prompt": "What would make you worried about a friend's relationship?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened A and D, moved the trusted adult step into guidance; credited D; new specific text."
+ },
+ "TEENS-043": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Try to handle the situation yourself."
+   },
+   {
+    "label": "B",
+    "text": "Stay silent to keep your family safe."
+   },
+   {
+    "label": "C",
+    "text": "Tell a trusted adult right away."
+   },
+   {
+    "label": "D",
+    "text": "Save the messages and show someone soon."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "C",
+   "D"
+  ],
+  "guidance_text": "Tell a parent, counselor or police officer now, and keep any messages. If anyone is in immediate danger, call 911.",
+  "why_text": "Threats like this are meant to keep you quiet, and adults and police can protect your family.",
+  "practice_phrase": "Someone is threatening my family so I won't tell. I need help.",
+  "help_prompt": "Who would you go to if someone threatened you into silence?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Threats of violence used to force secrecy; needs qualified review.",
+  "change_note": "Shortened C, moved the reason into why_text; credited D; new specific text. Held: threats and possible abuse."
+ },
+ "TEENS-044": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Go with them so they are not on their own."
+   },
+   {
+    "label": "B",
+    "text": "Listen and help them talk to a counselor."
+   },
+   {
+    "label": "C",
+    "text": "Help them plan where they could go."
+   },
+   {
+    "label": "D",
+    "text": "Stay with them and keep talking until they calm down."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "D"
+  ],
+  "guidance_text": "Ask what is going on at home. If they are being hurt or plan to leave tonight, get a counselor or trusted adult involved now.",
+  "why_text": "Leaving home can put them at more risk, and adults can help with whatever is driving it.",
+  "practice_phrase": "I'm on your side. Can we talk to the counselor together?",
+  "help_prompt": "What might make someone feel that leaving is the only option?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Running away; needs qualified review.",
+  "change_note": "Shortened B; credited D; new specific text. Held: running away."
+ },
+ "TEENS-045": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Say no thanks and call a parent."
+   },
+   {
+    "label": "B",
+    "text": "Accept because you know them really well."
+   },
+   {
+    "label": "C",
+    "text": "Accept but text someone where you are."
+   },
+   {
+    "label": "D",
+    "text": "Say you will check with your parent first."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "D"
+  ],
+  "guidance_text": "Stay polite and wait somewhere public until your ride comes. If a teacher keeps offering rides, mention it to a parent.",
+  "why_text": "Rides with staff should be arranged with parents, and a lift from home keeps things clear.",
+  "practice_phrase": "Thanks, but my parent is picking me up.",
+  "help_prompt": "What should always happen before you get in anyone's car?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened A; credited D; new specific text."
+ },
+ "TEENS-046": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Ask other people whether it is normal."
+   },
+   {
+    "label": "B",
+    "text": "Move away and tell a trusted adult."
+   },
+   {
+    "label": "C",
+    "text": "Accept it because they are older and know more."
+   },
+   {
+    "label": "D",
+    "text": "Tell them to stop and avoid being alone with them."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "D"
+  ],
+  "guidance_text": "Your feeling counts. Tell a trusted adult who isn't involved, and keep telling until someone listens.",
+  "why_text": "Calling touch normal is a way to make you doubt yourself. Touch that feels wrong is always worth telling about.",
+  "practice_phrase": "Someone touched me and it felt wrong. I need to tell you.",
+  "help_prompt": "Has anyone ever told you a feeling of yours was wrong?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Unwanted touch with possible grooming; needs qualified review.",
+  "change_note": "Shortened B; credited D; new specific text. Held: unwanted touch."
+ },
+ "TEENS-047": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Ask if they are okay and tell a trusted adult."
+   },
+   {
+    "label": "B",
+    "text": "Joke back so they see it is not funny."
+   },
+   {
+    "label": "C",
+    "text": "Let it go, since people joke about everything."
+   },
+   {
+    "label": "D",
+    "text": "Ask privately what's going on and stay with them."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "D"
+  ],
+  "guidance_text": "Ask them directly if they are thinking about hurting themselves. Whatever they say, share your worry with a counselor or call 988 together.",
+  "why_text": "Repeated jokes can be a way of testing whether anyone notices, so taking them seriously matters.",
+  "practice_phrase": "I've noticed those jokes. Are you okay, really?",
+  "help_prompt": "How would you ask a friend a hard question like that?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Possible self-harm risk; needs qualified review.",
+  "change_note": "Shortened A; credited D; new specific text. Held: self-harm."
+ },
+ "TEENS-048": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Stay nearby and alert staff if it gets worse."
+   },
+   {
+    "label": "B",
+    "text": "Film it and share it online later."
+   },
+   {
+    "label": "C",
+    "text": "Walk away, since it is none of your business."
+   },
+   {
+    "label": "D",
+    "text": "Make your presence known without confronting anyone."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "D"
+  ],
+  "guidance_text": "Keep your distance and don't confront the parent. If the child is hit or in danger, tell staff or call 911.",
+  "why_text": "A calm presence nearby can lower the heat, and staff or police can step in safely.",
+  "practice_phrase": "Excuse me, can you get a manager? A child might need help.",
+  "help_prompt": "How can you help someone without putting yourself in the middle?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Possible family violence toward a child; needs qualified review.",
+  "change_note": "Shortened A; evened B; credited D; new specific text. Held: family violence."
+ },
+ "TEENS-049": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Wait a bit so nobody gets in trouble."
+   },
+   {
+    "label": "B",
+    "text": "Call 911 now and keep them on their side."
+   },
+   {
+    "label": "C",
+    "text": "Let them sleep it off on the couch."
+   },
+   {
+    "label": "D",
+    "text": "Stay with them and try to wake them up."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B"
+  ],
+  "guidance_text": "Call 911 straight away, before finding an adult. Keep them on their side, stay with them, and follow what the dispatcher says.",
+  "why_text": "Someone who won't wake after drinking may have alcohol poisoning, and every minute counts.",
+  "practice_phrase": "My friend won't wake up after drinking. We need help now.",
+  "help_prompt": "Would you call for help even if you might get in trouble?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Unconscious after drinking; emergency and first aid need qualified review.",
+  "change_note": "Changed B to call 911 immediately so getting an adult never delays the call; evened lengths. Held: emergency."
+ },
+ "TEENS-050": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Take the drink away and tell security."
+   },
+   {
+    "label": "B",
+    "text": "Keep out of it, since it's not your drink."
+   },
+   {
+    "label": "C",
+    "text": "Warn the person not to drink it and stay close."
+   },
+   {
+    "label": "D",
+    "text": "Tell the person who did it to pour it away."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "C"
+  ],
+  "guidance_text": "Stay with the person and get security or a responsible adult now. If they already drank it and seem unwell, call 911.",
+  "why_text": "A spiked drink can make someone very ill fast, and security can protect them and deal with whoever did it.",
+  "practice_phrase": "Someone put something in that drink. We need security now.",
+  "help_prompt": "What would you do if you were the only one who knew?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Drink spiking and possible medical emergency; needs qualified review.",
+  "change_note": "Shortened A, moved staying with the person into guidance; evened B; credited C; new specific text. Held: substances and emergency."
+ }
+}

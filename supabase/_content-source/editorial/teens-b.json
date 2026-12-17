@@ -1,0 +1,1637 @@
+{
+ "TEENS-051": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Leave right away and block them on the app."
+   },
+   {
+    "label": "B",
+    "text": "Leave now and head somewhere busy."
+   },
+   {
+    "label": "C",
+    "text": "Carry on, age is just a number."
+   },
+   {
+    "label": "D",
+    "text": "Stay for a bit to be polite."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "A",
+   "B"
+  ],
+  "guidance_text": "Leave straight away, get to a busy public place, and tell a trusted adult what happened. Keep the chats and report the profile to the app.",
+  "why_text": "An adult who lies about their age to meet a teen is a serious warning sign, so getting away comes first.",
+  "practice_phrase": "Sorry, you're not who you said you were. I'm leaving.",
+  "help_prompt": "What would make you leave a meetup straight away?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened the keyed choice to a first move and evened lengths; replaced generic guidance; practice line is now something you would say."
+ },
+ "TEENS-052": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Join in, since it's just a bit of fun online."
+   },
+   {
+    "label": "B",
+    "text": "Tell them it's harmful and ask them to stop."
+   },
+   {
+    "label": "C",
+    "text": "Ask them privately why they're doing it."
+   },
+   {
+    "label": "D",
+    "text": "Keep out of it, since it's not your account."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "C"
+  ],
+  "guidance_text": "Talk to them privately, say plainly that fake profiles can fool and hurt people, and ask them to delete it. If someone is being targeted, report the profile.",
+  "why_text": "Fake identities can be used to trick or bully people, and a friend's honest push can stop it early.",
+  "practice_phrase": "That fake account could really hurt someone. Please take it down.",
+  "help_prompt": "Where is the line between a prank and harm online?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Evened choice lengths; replaced privacy guidance with catfishing advice; practice line was a question, now a sayable line."
+ },
+ "TEENS-053": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Don't give in, and screenshot the threats."
+   },
+   {
+    "label": "B",
+    "text": "Block them right away and report their account."
+   },
+   {
+    "label": "C",
+    "text": "Send them what they want so they back off."
+   },
+   {
+    "label": "D",
+    "text": "Get back together with them so it stops."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "B"
+  ],
+  "guidance_text": "Tell a trusted adult today and report it to the app and to NCMEC's CyberTipline. Don't send anything more or agree to their demands.",
+  "why_text": "Giving in usually leads to more demands, and saved threats help adults and platforms act fast.",
+  "practice_phrase": "I need help. My ex is threatening to share photos of me.",
+  "help_prompt": "If this happened, who would you want to tell first?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Threat to share intimate images of a minor (sextortion); needs qualified review.",
+  "change_note": "Shortened keyed choice to a first move, moved extra steps to guidance, added reporting route. Held: intimate image threat."
+ },
+ "TEENS-054": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Do it for the views and likes."
+   },
+   {
+    "label": "B",
+    "text": "Say no and leave the chat."
+   },
+   {
+    "label": "C",
+    "text": "Say you'll think about it."
+   },
+   {
+    "label": "D",
+    "text": "Do a safer version of it instead."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B"
+  ],
+  "guidance_text": "Say no, leave the chat, and report the dare to the platform. If you hear friends planning to try it, tell a trusted adult.",
+  "why_text": "Dangerous challenges have caused real injuries, and a clear no ends the pressure fastest.",
+  "practice_phrase": "Nope, I'm not doing that. I'm out.",
+  "help_prompt": "Why do dangerous challenges spread so fast?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Lengthened one tempting choice so the keyed one is not the longest; replaced generic guidance and practice line."
+ },
+ "TEENS-055": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Step away and say clearly it's not okay."
+   },
+   {
+    "label": "B",
+    "text": "Tell them firmly, \"Don't ever do that again.\""
+   },
+   {
+    "label": "C",
+    "text": "Let it go, since it was only a joke."
+   },
+   {
+    "label": "D",
+    "text": "Laugh it off so it doesn't get awkward."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "B"
+  ],
+  "guidance_text": "Get away from them and tell a trusted adult today, even if it was called a joke. If you notice pain, dizziness or trouble breathing afterward, get medical help.",
+  "why_text": "Pressure on the neck can be dangerous even when it seems playful, so it always deserves adult attention.",
+  "practice_phrase": "Hands off my neck. That's not a joke.",
+  "help_prompt": "What kind of touch is never a joke?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Physical assault involving the neck; medical follow-up advice needs qualified review.",
+  "change_note": "Shortened keyed choice and evened lengths; replaced generic guidance with situation steps. Held: assault with possible injury."
+ },
+ "TEENS-056": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Message them and ask them to delete it now."
+   },
+   {
+    "label": "B",
+    "text": "Ignore it and hope people forget it."
+   },
+   {
+    "label": "C",
+    "text": "Save proof and report it to the platform."
+   },
+   {
+    "label": "D",
+    "text": "Make a fake image of them back."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "A",
+   "C"
+  ],
+  "guidance_text": "Tell a trusted adult and the school, and report the image to the platform. If the fake image is sexual, it can also be reported to NCMEC's Take It Down.",
+  "why_text": "Saved proof and quick reports give platforms and adults what they need to get it removed.",
+  "practice_phrase": "That image is a fake of me. I need help getting it taken down.",
+  "help_prompt": "How would you support a friend this happened to?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice so it is not the longest; replaced generic guidance and practice line."
+ },
+ "TEENS-057": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Suggest you and your friend go somewhere else."
+   },
+   {
+    "label": "B",
+    "text": "Make an excuse and call home for a lift."
+   },
+   {
+    "label": "C",
+    "text": "Accept a lift home from them anyway."
+   },
+   {
+    "label": "D",
+    "text": "Stay and keep your head down."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "A",
+   "B"
+  ],
+  "guidance_text": "Use a simple excuse, like needing to be home, and call or text your parent to pick you up. Never get in a car with a driver who has been drinking.",
+  "why_text": "Calling home gets you out calmly without a scene, and keeps you out of a car with a drunk driver.",
+  "practice_phrase": "I just remembered I need to be home. I'm getting picked up.",
+  "help_prompt": "What excuse could you use if you needed to leave?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice, evened lengths; replaced generic guidance; practice line is now a usable excuse."
+ },
+ "TEENS-058": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Go along, they'll protect you."
+   },
+   {
+    "label": "B",
+    "text": "Avoid them and change your route."
+   },
+   {
+    "label": "C",
+    "text": "Say no clearly and walk away."
+   },
+   {
+    "label": "D",
+    "text": "Do a small part so they back off."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "B",
+   "C"
+  ],
+  "guidance_text": "Say no, leave, and tell a trusted adult what they wanted you to do. If they threaten you or won't let you go, call 911.",
+  "why_text": "A clear no and leaving stops you from being pulled in, and adults can deal with the group.",
+  "practice_phrase": "No. I'm not getting involved.",
+  "help_prompt": "Who would you call if a group was pressuring you?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice so it is not the longest; moved telling an adult into guidance."
+ },
+ "TEENS-059": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Urge your friend to come forward themselves."
+   },
+   {
+    "label": "B",
+    "text": "Tell a trusted adult what they told you."
+   },
+   {
+    "label": "C",
+    "text": "Promise to keep it quiet for them."
+   },
+   {
+    "label": "D",
+    "text": "Keep quiet but step away from them."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "A",
+   "B"
+  ],
+  "guidance_text": "Tell a trusted adult soon, even though your friend asked you not to. If the person who was hurt still needs help, that adult can act fast.",
+  "why_text": "Someone was seriously hurt, and that is too big for one teen to carry alone.",
+  "practice_phrase": "I can't keep this one. Someone got hurt and an adult needs to know.",
+  "help_prompt": "Which secrets are too big to keep?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice; replaced generic guidance; practice line was a question, now sayable."
+ },
+ "TEENS-060": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Stop replying and save the messages."
+   },
+   {
+    "label": "B",
+    "text": "Return what you can and then block them."
+   },
+   {
+    "label": "C",
+    "text": "Give what they ask, you owe them."
+   },
+   {
+    "label": "D",
+    "text": "Send something small to settle it."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "B"
+  ],
+  "guidance_text": "Show a trusted adult the messages today. Report the account to the platform, and to NCMEC's CyberTipline if they ask for photos or a meetup.",
+  "why_text": "Gifts followed by requests are a common way people pressure teens, and you owe them nothing.",
+  "practice_phrase": "Someone online keeps sending me stuff and now wants something back.",
+  "help_prompt": "Why might someone online give gifts to a teen?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice to a first move; replaced privacy guidance with situation steps and reporting route."
+ },
+ "TEENS-061": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Bring a friend with you to the house."
+   },
+   {
+    "label": "B",
+    "text": "Go alone, since the pay is too good."
+   },
+   {
+    "label": "C",
+    "text": "Ask to meet at their office instead."
+   },
+   {
+    "label": "D",
+    "text": "Go, but share your location first."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "C"
+  ],
+  "guidance_text": "Ask to meet at an office or public place, look the company up, and tell a trusted adult. If they refuse or insist on their home, walk away.",
+  "why_text": "Real employers are happy to meet somewhere public, so pushback is a clear sign to say no.",
+  "practice_phrase": "Could we meet at your office or a coffee shop instead?",
+  "help_prompt": "What makes a job offer seem too good to be true?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Cut the keyed choice from 80 chars to a single first move; extra checks moved to guidance."
+ },
+ "TEENS-062": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Tell their family or a trusted adult now."
+   },
+   {
+    "label": "B",
+    "text": "Post about it online to spread the word."
+   },
+   {
+    "label": "C",
+    "text": "Message them and your friends to check."
+   },
+   {
+    "label": "D",
+    "text": "Wait a few more days before doing anything."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "C"
+  ],
+  "guidance_text": "Tell their family or a trusted adult today and share anything you know, like who they last talked to. That adult can contact police.",
+  "why_text": "Adults can search and contact police in ways friends can't, and early information helps.",
+  "practice_phrase": "I haven't heard from my friend in days and I'm worried. Can you help?",
+  "help_prompt": "Who should know if a friend goes missing?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Missing or possibly runaway minor; needs qualified review.",
+  "change_note": "Evened choice lengths; replaced generic guidance; practice line is now sayable. Held: missing or runaway friend."
+ },
+ "TEENS-063": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Keep quiet out of embarrassment."
+   },
+   {
+    "label": "B",
+    "text": "Ask the person to delete them in front of you."
+   },
+   {
+    "label": "C",
+    "text": "Tell staff or a trusted adult right away."
+   },
+   {
+    "label": "D",
+    "text": "Confront them in front of others."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "C"
+  ],
+  "guidance_text": "Tell staff or a trusted adult right away so they can stop the images spreading and involve police. You did nothing wrong, and you don't have to handle it alone.",
+  "why_text": "Adults can act fast to stop sharing and hold the person responsible.",
+  "practice_phrase": "Someone took photos of me in the changing room. I need help now.",
+  "help_prompt": "Why is it never the victim's fault?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Covert images taken in a changing room; sexual exploitation needs qualified review.",
+  "change_note": "Shortened keyed choice; replaced generic guidance; practice line is now sayable. Held: intimate images taken without consent."
+ },
+ "TEENS-064": {
+  "options": [
+   {
+    "label": "A",
+    "text": "See it as proof they love you."
+   },
+   {
+    "label": "B",
+    "text": "Talk to a trusted adult about it."
+   },
+   {
+    "label": "C",
+    "text": "Tell your partner it has to stop."
+   },
+   {
+    "label": "D",
+    "text": "Go along with it to avoid arguments."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "C"
+  ],
+  "guidance_text": "Share some specific examples with a trusted adult. In the US you can also text LOVEIS to 22522 to talk it through with love is respect.",
+  "why_text": "Checking your phone and choosing who you see are signs of control, and outside support helps you see it clearly.",
+  "practice_phrase": "My partner controls what I wear and who I see. Is that okay?",
+  "help_prompt": "What does a healthy relationship look like to you?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice; replaced generic guidance with a support route; practice line now sayable."
+ },
+ "TEENS-065": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Keep it private like they want."
+   },
+   {
+    "label": "B",
+    "text": "Only text them about school or club stuff."
+   },
+   {
+    "label": "C",
+    "text": "Tell a parent they gave you their number."
+   },
+   {
+    "label": "D",
+    "text": "Text now and then, they're trusted."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "C"
+  ],
+  "guidance_text": "Let a parent know, and keep any contact in group chats or official club apps. An adult who means well will be fine with that.",
+  "why_text": "Private one to one contact with a teen is something adults should keep open, so telling a parent keeps it safe.",
+  "practice_phrase": "Thanks, but I'd rather we message through the club app.",
+  "help_prompt": "Why should adults keep contact with teens out in the open?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice so it is not the longest; replaced generic guidance and practice line."
+ },
+ "TEENS-066": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Keep their secret out of respect."
+   },
+   {
+    "label": "B",
+    "text": "Tell a different trusted adult about it."
+   },
+   {
+    "label": "C",
+    "text": "Tell them it makes you uncomfortable."
+   },
+   {
+    "label": "D",
+    "text": "Stay out of it, it's their private life."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "C"
+  ],
+  "guidance_text": "Tell a different trusted adult soon, or call the Childhelp hotline at 1-800-422-4453. You don't need proof. Adults can look into it.",
+  "why_text": "A young person can't truly consent to a relationship with an adult, so other adults need to know.",
+  "practice_phrase": "An adult told me something about a young person that really worries me.",
+  "help_prompt": "Why can't a young person truly agree to that relationship?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Possible sexual abuse of a minor by an adult; needs qualified review.",
+  "change_note": "Evened lengths and shortened keyed choice; added a hotline; practice line now sayable. Held: possible abuse."
+ },
+ "TEENS-067": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Tell them gently that it doesn't sound okay."
+   },
+   {
+    "label": "B",
+    "text": "Keep checking in with them every couple of days."
+   },
+   {
+    "label": "C",
+    "text": "Stay out of it, it's their relationship."
+   },
+   {
+    "label": "D",
+    "text": "Tell them all couples get a bit jealous."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "B"
+  ],
+  "guidance_text": "Listen without judging, name what you're seeing, and offer to go with them to a trusted adult. They can also text LOVEIS to 22522.",
+  "why_text": "Hearing a friend name the control can help someone see it, and offering company makes asking for help easier.",
+  "practice_phrase": "That sounds really controlling. Want me to come with you to talk to someone?",
+  "help_prompt": "What's the difference between caring and controlling?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice; replaced privacy guidance with friend support steps."
+ },
+ "TEENS-068": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Delete it without sharing and report it."
+   },
+   {
+    "label": "B",
+    "text": "Laugh along or send it on to others."
+   },
+   {
+    "label": "C",
+    "text": "Leave the group chat without saying anything."
+   },
+   {
+    "label": "D",
+    "text": "Ask in the chat who the picture is of."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "C"
+  ],
+  "guidance_text": "Tell a trusted adult and report it to the app. Don't save, screenshot or forward it, even as proof, because that can count as sharing.",
+  "why_text": "Not passing it on protects the person in the image, and reporting helps get it removed.",
+  "practice_phrase": "Not cool. Delete that. I'm reporting it.",
+  "help_prompt": "How would you feel if that was your image?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Intimate image shared without consent, possibly of a minor; needs qualified review.",
+  "change_note": "Shortened keyed choice; guidance now warns against saving copies. Held: intimate image sharing."
+ },
+ "TEENS-069": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Keep inviting them to things you both love."
+   },
+   {
+    "label": "B",
+    "text": "Tell them you've noticed and you care."
+   },
+   {
+    "label": "C",
+    "text": "Tell others to find out what's wrong."
+   },
+   {
+    "label": "D",
+    "text": "Give them space until they're better."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "A",
+   "B"
+  ],
+  "guidance_text": "Tell them privately you've noticed and you care, then listen. If it keeps going or they mention hurting themselves, tell a trusted adult right away.",
+  "why_text": "Feeling noticed can make it easier to open up, and a trusted adult can help find more support.",
+  "practice_phrase": "Hey, you seem really low lately. I'm here. Want to talk?",
+  "help_prompt": "How would you know if a friend needed more help than you can give?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice and moved adult step into guidance; replaced generic guidance."
+ },
+ "TEENS-070": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Say no and tell another trusted adult."
+   },
+   {
+    "label": "B",
+    "text": "Lie for them if anyone asks."
+   },
+   {
+    "label": "C",
+    "text": "Say, \"I'd rather not be involved in this.\""
+   },
+   {
+    "label": "D",
+    "text": "Agree now but don't really mean it."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "C"
+  ],
+  "guidance_text": "Tell them you won't lie for them, then tell a different trusted adult what was asked. If anyone asks you later, tell the truth.",
+  "why_text": "An adult asking you to lie puts you in the middle, and another adult can sort it out.",
+  "practice_phrase": "I'm not going to lie for you about that.",
+  "help_prompt": "Why shouldn't an adult ask a teen to keep their secrets?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Evened choice lengths; replaced friend-focused guidance; practice line now spoken to the adult."
+ },
+ "TEENS-071": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Ask your friend straight out what they are."
+   },
+   {
+    "label": "B",
+    "text": "Take them and throw them away."
+   },
+   {
+    "label": "C",
+    "text": "Bring it up with your friend privately."
+   },
+   {
+    "label": "D",
+    "text": "Put them back and say nothing."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "A",
+   "C"
+  ],
+  "guidance_text": "Find a calm private moment, say what you found, and listen. If you're worried about their safety, tell a trusted adult. If they ever seem very unwell, call 911.",
+  "why_text": "A private, caring talk keeps trust open, and an adult can help if the pills are risky.",
+  "practice_phrase": "I found something in your jacket and I'm worried. Can we talk?",
+  "help_prompt": "How would you bring up something worrying with a friend?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice to a first move; replaced unrelated stranger guidance with situation steps."
+ },
+ "TEENS-072": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Share the posts to find out what's going on."
+   },
+   {
+    "label": "B",
+    "text": "Tell their family or an adult right now."
+   },
+   {
+    "label": "C",
+    "text": "Keep messaging them until they reply."
+   },
+   {
+    "label": "D",
+    "text": "Wait until tomorrow in case they reply."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B"
+  ],
+  "guidance_text": "If you think they could be in danger right now, call 911 first. Then tell their family or a trusted adult. You can also call or text 988 for advice.",
+  "why_text": "Worrying posts followed by silence need adults to check on them quickly, not tomorrow.",
+  "practice_phrase": "I'm worried about my friend's posts. Can you check on them right now?",
+  "help_prompt": "Which signs online mean someone needs help right now?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Possible suicide risk; urgent help advice needs qualified review.",
+  "change_note": "Shortened keyed choice; guidance now puts 911 first if in danger and adds 988; removed a long dash. Held: possible self-harm risk."
+ },
+ "TEENS-073": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Tell a trusted adult or report it anonymously."
+   },
+   {
+    "label": "B",
+    "text": "Tell the group you won't be part of covering it up."
+   },
+   {
+    "label": "C",
+    "text": "Agree so you're not called a snitch."
+   },
+   {
+    "label": "D",
+    "text": "Stay quiet this time and hope it blows over."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A"
+  ],
+  "guidance_text": "Tell a trusted adult or use your school's anonymous reporting tool. If someone was badly hurt, call 911. Speaking up to keep people safe isn't snitching.",
+  "why_text": "Reporting quietly keeps you out of the group's firing line while still getting help for whoever was hurt.",
+  "practice_phrase": "Someone got hurt. I'm not covering for that.",
+  "help_prompt": "What's the difference between snitching and keeping people safe?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Evened choice lengths; replaced generic guidance; practice line now sayable."
+ },
+ "TEENS-074": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Pay what they ask to make it stop."
+   },
+   {
+    "label": "B",
+    "text": "Don't pay, and save the messages."
+   },
+   {
+    "label": "C",
+    "text": "Block them and report the account."
+   },
+   {
+    "label": "D",
+    "text": "Pay a small amount to buy time."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "C"
+  ],
+  "guidance_text": "Screenshot the messages, then tell a trusted adult and report the account. Hearing the embarrassing thing from you is far better for a parent than you paying.",
+  "why_text": "Paying usually leads to more demands, and saved messages help adults and platforms stop it.",
+  "practice_phrase": "Someone's threatening me for money. I need to tell you something.",
+  "help_prompt": "Why does paying a blackmailer rarely end it?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice; replaced generic guidance; practice line now sayable."
+ },
+ "TEENS-075": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Call your friend or their family to check."
+   },
+   {
+    "label": "B",
+    "text": "Reply asking for more details."
+   },
+   {
+    "label": "C",
+    "text": "Head straight to that address right away."
+   },
+   {
+    "label": "D",
+    "text": "Go, but take a friend with you."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A"
+  ],
+  "guidance_text": "Don't go. Call your friend or their family on numbers you already have, and show the message to a trusted adult.",
+  "why_text": "Urgent messages from unknown senders are a common trick, and a direct call shows the truth fast.",
+  "practice_phrase": "Hey, are you okay? I just got a weird message about you.",
+  "help_prompt": "How can you check if an urgent message is real?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice and evened lengths; replaced privacy guidance; practice line now sayable."
+ },
+ "TEENS-076": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Save the messages and tell an adult."
+   },
+   {
+    "label": "B",
+    "text": "Reply now and then to keep them calm."
+   },
+   {
+    "label": "C",
+    "text": "Block them on every app straight away."
+   },
+   {
+    "label": "D",
+    "text": "Meet up once to talk it all out."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "C"
+  ],
+  "guidance_text": "Tell a trusted adult, keep a record of dates, places and messages, and avoid being alone where they turn up. If you ever feel in danger, call 911.",
+  "why_text": "A record of what happened helps adults, schools and police act on repeated following.",
+  "practice_phrase": "My ex keeps turning up wherever I am. I need help.",
+  "help_prompt": "When does keeping in touch become harassment?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice and evened lengths; replaced generic guidance; practice line now sayable."
+ },
+ "TEENS-077": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Check their profile with friends at that school."
+   },
+   {
+    "label": "B",
+    "text": "Video call them first before agreeing to meet."
+   },
+   {
+    "label": "C",
+    "text": "Meet them alone, since they seem so perfect."
+   },
+   {
+    "label": "D",
+    "text": "Meet them at the quiet place they suggest."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "A",
+   "B"
+  ],
+  "guidance_text": "Video call first and check with friends at that school. If you meet, pick a busy public place, bring a friend, and tell a trusted adult where you'll be.",
+  "why_text": "A video call quickly shows whether the person matches their profile.",
+  "practice_phrase": "Let's video call first. If we meet, it'll be somewhere busy.",
+  "help_prompt": "What checks would you do before meeting someone from an app?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Cut the keyed choice from 80 chars to one first move; extra steps moved to guidance."
+ },
+ "TEENS-078": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Confront the partner about it yourself."
+   },
+   {
+    "label": "B",
+    "text": "Check in with them privately first."
+   },
+   {
+    "label": "C",
+    "text": "Tell a trusted adult what you've seen."
+   },
+   {
+    "label": "D",
+    "text": "Stay out of it, it's their relationship."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "B",
+   "C"
+  ],
+  "guidance_text": "Tell a trusted adult or school counselor what you've seen, and let your classmate know privately you're there for them. If someone is being hurt right now, call 911.",
+  "why_text": "Adults can step in safely in ways a classmate can't, without putting you at risk.",
+  "practice_phrase": "I've seen some things with my classmate's partner and I'm worried.",
+  "help_prompt": "How could you support someone without putting yourself at risk?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Classmate possibly being hurt by a partner; relationship abuse needs qualified review.",
+  "change_note": "Shortened keyed choice; replaced generic guidance; practice line now sayable. Held: possible abuse."
+ },
+ "TEENS-079": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Tell them it's dangerous and illegal."
+   },
+   {
+    "label": "B",
+    "text": "Refuse to get in the car with them."
+   },
+   {
+    "label": "C",
+    "text": "Get in the car so you're not left out."
+   },
+   {
+    "label": "D",
+    "text": "Let it go this once, everyone does it."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "A",
+   "B"
+  ],
+  "guidance_text": "Turn down any ride and say why. If they keep driving, tell a trusted adult so they can step in before someone gets hurt.",
+  "why_text": "An unlicensed driver hasn't shown they can drive safely, and saying no keeps you out of the car.",
+  "practice_phrase": "I'm good, I'll get a ride from home.",
+  "help_prompt": "How would you say no to a ride without losing face?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice so it is not the longest; replaced generic guidance and practice line."
+ },
+ "TEENS-080": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Tell them you care and you're worried."
+   },
+   {
+    "label": "B",
+    "text": "Ask them to stop selling photos right away."
+   },
+   {
+    "label": "C",
+    "text": "Say it's their choice and drop it."
+   },
+   {
+    "label": "D",
+    "text": "Keep their secret so you stay close."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "B"
+  ],
+  "guidance_text": "Tell them you care, and help them talk to a trusted adult. Images of under 18s can be removed through NCMEC's Take It Down. Asking for help won't get them in trouble.",
+  "why_text": "Caring first keeps your friend talking, which makes it easier to get them real help.",
+  "practice_phrase": "I'm not judging you. I'm worried. Can we talk to someone together?",
+  "help_prompt": "Why can selling photos online be dangerous for a teen?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Minor selling sexual images; sexual exploitation needs qualified review.",
+  "change_note": "Shortened keyed choice; replaced generic guidance with support and removal route. Held: sexual images of a minor."
+ },
+ "TEENS-081": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Shout for someone nearby to come and help."
+   },
+   {
+    "label": "B",
+    "text": "Record it so there's proof of what happened."
+   },
+   {
+    "label": "C",
+    "text": "Check if they respond, then call 911."
+   },
+   {
+    "label": "D",
+    "text": "Wait a moment to see if someone else steps in."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "A",
+   "C"
+  ],
+  "guidance_text": "Check if they respond, call 911 right away, and follow the dispatcher's instructions. Ask someone to look for an AED. Stay with them until help arrives.",
+  "why_text": "Calling 911 fast gets trained help on the way, and the dispatcher can guide you through what to do.",
+  "practice_phrase": "Are you okay? Someone call 911 and find an AED!",
+  "help_prompt": "What would you tell the 911 dispatcher first?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Person collapsed; first aid guidance needs qualified review.",
+  "change_note": "Removed unrelated unwanted-touch guidance; aligned with basic first aid (check response, call 911, follow dispatcher). Held per owner."
+ },
+ "TEENS-082": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Refuse, put your phone away, and leave."
+   },
+   {
+    "label": "B",
+    "text": "Film it, since holding a phone isn't a crime."
+   },
+   {
+    "label": "C",
+    "text": "Say no to filming but stay to watch."
+   },
+   {
+    "label": "D",
+    "text": "Film it but delete it straight after."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A"
+  ],
+  "guidance_text": "Say no and leave. If someone could get hurt, call 911 once you're somewhere safe.",
+  "why_text": "Filming can make you part of what happened, and leaving keeps you out of it.",
+  "practice_phrase": "Nah, I'm not filming that. I'm heading out.",
+  "help_prompt": "How could filming something put you in a tricky spot later?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Kept approved choices; replaced generic guidance and practice line."
+ },
+ "TEENS-083": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Tell them it upsets you and they need to stop."
+   },
+   {
+    "label": "B",
+    "text": "Ask them if they're okay and leave it there."
+   },
+   {
+    "label": "C",
+    "text": "Tell them gently you've noticed and you care."
+   },
+   {
+    "label": "D",
+    "text": "Wait until they bring it up themselves."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "C"
+  ],
+  "guidance_text": "Tell them gently you've noticed, then help them talk to a trusted adult or school counselor. If they're in danger now, call 911. 988 is there to call or text.",
+  "why_text": "A calm, caring approach makes it easier for your friend to accept help from adults.",
+  "practice_phrase": "I've noticed, and I care about you. Can we find someone to talk to together?",
+  "help_prompt": "What could you say that sounds caring, not shocked?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Self-harm concern; needs qualified review.",
+  "change_note": "Replaced unrelated stranger guidance with self-harm support steps; shortened keyed choice. Held per owner."
+ },
+ "TEENS-084": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Keep it secret because they asked you to."
+   },
+   {
+    "label": "B",
+    "text": "Stay with them and get help right now."
+   },
+   {
+    "label": "C",
+    "text": "Listen closely and promise to check in tomorrow."
+   },
+   {
+    "label": "D",
+    "text": "Tell them things will get better soon."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B"
+  ],
+  "guidance_text": "Stay with them and tell a trusted adult right away. Call or text 988 together. If they might act now or have a way to hurt themselves, call 911.",
+  "why_text": "Suicidal thoughts need help from adults and professionals today, not tomorrow.",
+  "practice_phrase": "Thank you for telling me. I'm staying with you and we're getting help.",
+  "help_prompt": "Why is this one secret you should never keep?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Suicidal thoughts disclosed; needs qualified review.",
+  "change_note": "Shortened keyed choice; guidance now gives 988 and 911. Held: suicide."
+ },
+ "TEENS-085": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Pass on what you heard to your friends."
+   },
+   {
+    "label": "B",
+    "text": "Change the subject and keep it to yourself."
+   },
+   {
+    "label": "C",
+    "text": "Tell another staff member what was shared."
+   },
+   {
+    "label": "D",
+    "text": "Ask the counsellor what else happened."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "B",
+   "C"
+  ],
+  "guidance_text": "Keep what you heard to yourself, and let another staff member or a parent know that a student's private details were shared so the school can handle it.",
+  "why_text": "Students need to trust that counselling stays private, and the school needs to know when it doesn't.",
+  "practice_phrase": "I don't think I should know that about them.",
+  "help_prompt": "How should people we trust handle private information?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice; replaced generic secret guidance; practice line now spoken to the counsellor."
+ },
+ "TEENS-086": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Try one small post to see if they're real."
+   },
+   {
+    "label": "B",
+    "text": "Say no and block the account straight away."
+   },
+   {
+    "label": "C",
+    "text": "Ask them exactly what content they mean first."
+   },
+   {
+    "label": "D",
+    "text": "Ask a friend if the offer seems legit."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B"
+  ],
+  "guidance_text": "Block and report the account, and tell a trusted adult. Real brands use official channels and never ask teens for private content.",
+  "why_text": "Asking for personal content in exchange for money is a common way people exploit teens.",
+  "practice_phrase": "No thanks. I don't do private content.",
+  "help_prompt": "What signs tell you an online offer isn't what it seems?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice; reason moved to guidance; removed a long dash in input style."
+ },
+ "TEENS-087": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Quietly warn the person in the images."
+   },
+   {
+    "label": "B",
+    "text": "Stay out of it because it's not your business."
+   },
+   {
+    "label": "C",
+    "text": "Report it to a trusted adult or the school."
+   },
+   {
+    "label": "D",
+    "text": "Look at it but don't pass it on to anyone."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "A",
+   "C"
+  ],
+  "guidance_text": "Tell a trusted adult or school staff so they can stop it and report it. Don't view, save or share the images. Under 18 images can be removed through NCMEC's Take It Down.",
+  "why_text": "Adults and schools can stop the sharing and protect the person in the images.",
+  "practice_phrase": "Someone is sharing private pictures of their ex. Can you help stop it?",
+  "help_prompt": "What makes sharing someone's private images so harmful?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Non-consensual sharing of explicit images, likely of a minor; needs qualified review.",
+  "change_note": "Shortened keyed choice; replaced generic guidance. Held: explicit image sharing."
+ },
+ "TEENS-088": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Stay safe and call 911 with the exact location."
+   },
+   {
+    "label": "B",
+    "text": "Film the scene in case it's useful later."
+   },
+   {
+    "label": "C",
+    "text": "Go outside carefully to see if anyone needs help."
+   },
+   {
+    "label": "D",
+    "text": "Run straight out to look at what happened."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A"
+  ],
+  "guidance_text": "From somewhere safe, call 911 with the exact address and what you see. Follow the dispatcher's instructions and keep people off the road.",
+  "why_text": "A fast 911 call with a clear location gets help there sooner, and staying off the road keeps you safe.",
+  "practice_phrase": "There's been a crash outside. Someone call 911 now!",
+  "help_prompt": "What details would help emergency services find the crash fast?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Car accident with possible injuries; emergency guidance needs qualified review.",
+  "change_note": "Replaced unrelated stranger guidance with crash steps and 911. Held per owner."
+ },
+ "TEENS-089": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Text a friend your location and keep walking."
+   },
+   {
+    "label": "B",
+    "text": "Go into a busy shop and ask for help."
+   },
+   {
+    "label": "C",
+    "text": "Turn around and tell them to back off."
+   },
+   {
+    "label": "D",
+    "text": "Speed up and take a quieter shortcut home."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "A",
+   "B"
+  ],
+  "guidance_text": "Get into a busy shop, tell staff you're being followed, and call 911 if they keep following or threaten you.",
+  "why_text": "Being around people and staff makes it much harder for someone to keep bothering you.",
+  "practice_phrase": "Someone is following me. Can I stay here while I call for help?",
+  "help_prompt": "Where are safe places you could go on your usual routes?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice; guidance made specific; practice line now sayable."
+ },
+ "TEENS-090": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Say no thanks and put it down."
+   },
+   {
+    "label": "B",
+    "text": "Accept it because they're an adult."
+   },
+   {
+    "label": "C",
+    "text": "Say no but keep it quiet to avoid drama."
+   },
+   {
+    "label": "D",
+    "text": "Take it but only have a sip."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "C"
+  ],
+  "guidance_text": "Say no and move away. Later, tell a parent or another trusted adult what happened, since an adult offering alcohol plus secrecy is a warning sign.",
+  "why_text": "An adult who offers alcohol and promises secrecy is not looking out for you.",
+  "practice_phrase": "No thanks, I'm good.",
+  "help_prompt": "Why might 'I won't tell your parents' be a warning sign?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice so it is not the longest; reason moved to guidance; practice line now sayable."
+ },
+ "TEENS-091": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Reply and ask what they mean."
+   },
+   {
+    "label": "B",
+    "text": "Make your account private and limit comments."
+   },
+   {
+    "label": "C",
+    "text": "Screenshot the comments and report them."
+   },
+   {
+    "label": "D",
+    "text": "Block them and try to forget about it."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "B",
+   "C",
+   "D"
+  ],
+  "guidance_text": "Screenshot and report the comments, then block the account. If it keeps happening or comes from someone you know, tell a trusted adult.",
+  "why_text": "Screenshots keep a record if it carries on, and reporting helps the platform act.",
+  "practice_phrase": "I'm reporting these comments and blocking you.",
+  "help_prompt": "What would you do if the comments came from someone you know?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice so it is not the longest; replaced privacy guidance and practice line."
+ },
+ "TEENS-092": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Leave them to it since they know their meds."
+   },
+   {
+    "label": "B",
+    "text": "Tell them mixing those is dangerous."
+   },
+   {
+    "label": "C",
+    "text": "Take the drink away and stay close to them."
+   },
+   {
+    "label": "D",
+    "text": "Tell them to drink slowly so it's fine."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B",
+   "C"
+  ],
+  "guidance_text": "Stay with them and tell a trusted adult. If they are very drowsy, confused, hard to wake or breathing oddly, call 911 right away. Don't leave them to sleep it off.",
+  "why_text": "Alcohol and some medicines together can affect breathing, so speaking up and watching them matters.",
+  "practice_phrase": "Hey, don't mix that with your meds. I'm staying with you.",
+  "help_prompt": "Why is mixing alcohol and medicine so risky?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Possible overdose risk from alcohol and medication; medical guidance needs qualified review.",
+  "change_note": "Shortened keyed choice; added clear 911 signs; practice line now sayable. Held: possible overdose."
+ },
+ "TEENS-093": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Talk it over with a parent before agreeing."
+   },
+   {
+    "label": "B",
+    "text": "Agree because they've always been kind to you."
+   },
+   {
+    "label": "C",
+    "text": "Say whatever helps them, since they're a friend."
+   },
+   {
+    "label": "D",
+    "text": "Agree now and work out what to say later."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A"
+  ],
+  "guidance_text": "Talk to a parent before saying yes. If you do agree, only say what you know is true. It's okay to say no.",
+  "why_text": "Speaking for someone in a legal case is a big step, and a parent can help you decide.",
+  "practice_phrase": "I need to talk to my parents before I decide.",
+  "help_prompt": "Why does honesty matter even when you like someone?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice; replaced generic guidance; practice line now sayable."
+ },
+ "TEENS-094": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Stay together so they don't get hurt."
+   },
+   {
+    "label": "B",
+    "text": "Tell a trusted adult what they've said."
+   },
+   {
+    "label": "C",
+    "text": "Break up gently and hope they'll be okay."
+   },
+   {
+    "label": "D",
+    "text": "Ask friends to keep an eye on them for you."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B"
+  ],
+  "guidance_text": "Tell a trusted adult. If they say they'll hurt themselves right now, call 911, or call or text 988. Keeping them safe is a job for adults, not you.",
+  "why_text": "Threats of self-harm used to keep you in a relationship are pressure, and adults need to help with both safety and the breakup.",
+  "practice_phrase": "I care about you, but I can't stay because of threats. Let's get you help.",
+  "help_prompt": "Whose job is it to keep someone safe when they say this?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Self-harm threats in a relationship; needs qualified review.",
+  "change_note": "Shortened keyed choice; guidance adds 911 and 988. Held: self-harm."
+ },
+ "TEENS-095": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Stay put and call your group or security."
+   },
+   {
+    "label": "B",
+    "text": "Head to the nearest info point on your own."
+   },
+   {
+    "label": "C",
+    "text": "Go with them since they seem kind."
+   },
+   {
+    "label": "D",
+    "text": "Let them walk with you while you search."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A",
+   "B"
+  ],
+  "guidance_text": "Thank them, but stay put somewhere visible and call or text your group. If you can't reach them, ask festival staff or security.",
+  "why_text": "Staying in one visible place makes you easier to find, and staff are there to help.",
+  "practice_phrase": "Thanks, but I'm good. I'm calling my friends.",
+  "help_prompt": "What meeting spot could your group pick before a big event?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice; replaced generic guidance; practice line now spoken to the stranger."
+ },
+ "TEENS-096": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Refuse to cover and tell a trusted adult."
+   },
+   {
+    "label": "B",
+    "text": "Cover for them since it's their choice."
+   },
+   {
+    "label": "C",
+    "text": "Warn your friend but promise to keep quiet."
+   },
+   {
+    "label": "D",
+    "text": "Go along so someone is with them."
+   }
+  ],
+  "correct_option": "A",
+  "safe_options": [
+   "A"
+  ],
+  "guidance_text": "Tell a trusted adult before the meetup so they can stop it. You can also report it to NCMEC's CyberTipline. Your friend may be upset, but this protects them.",
+  "why_text": "An adult arranging to meet a 14 year old in secret is a serious danger sign, and adults must step in.",
+  "practice_phrase": "I can't cover for this. A 25-year-old shouldn't be meeting you.",
+  "help_prompt": "Why would an adult want to meet a 14-year-old in secret?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Likely grooming of a 14 year old by an adult; needs qualified review.",
+  "change_note": "Keyed choice now includes telling an adult rather than only warning; evened lengths. Held: grooming."
+ },
+ "TEENS-097": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Shout at the attacker to stop from a distance."
+   },
+   {
+    "label": "B",
+    "text": "Get to safety and call 911 right away."
+   },
+   {
+    "label": "C",
+    "text": "Film it in case police need evidence."
+   },
+   {
+    "label": "D",
+    "text": "Run in and try to pull them apart."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "B"
+  ],
+  "guidance_text": "Move to a safe spot and call 911 with the exact location and a description. Get nearby adults or staff to help without putting yourself in danger.",
+  "why_text": "Police and paramedics can stop the attack and treat injuries, and you stay safe too.",
+  "practice_phrase": "Someone is being attacked. Call 911 now!",
+  "help_prompt": "How can you help without putting yourself in danger?",
+  "sensitive": true,
+  "review_status": "held",
+  "held_reason": "Violent assault with likely injuries; emergency guidance needs qualified review.",
+  "change_note": "Shortened keyed choice so it is not the longest; guidance gives 911 steps. Held: violent attack."
+ },
+ "TEENS-098": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Delete it because you trust them."
+   },
+   {
+    "label": "B",
+    "text": "Ask them why before deciding."
+   },
+   {
+    "label": "C",
+    "text": "Keep it and tell your parents."
+   },
+   {
+    "label": "D",
+    "text": "Delete it but keep a screenshot."
+   }
+  ],
+  "correct_option": "C",
+  "safe_options": [
+   "B",
+   "C"
+  ],
+  "guidance_text": "Don't delete it. Show a parent or another trusted adult what they asked you to remove. Adults who care about you don't ask you to hide things from your parents.",
+  "why_text": "Being asked to hide things from parents is a red flag, and keeping it lets adults check what's going on.",
+  "practice_phrase": "I'm not deleting anything. I'm going to show my parents.",
+  "help_prompt": "Why might an adult ask you to hide something from your parents?",
+  "sensitive": true,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice to a first move; reason moved to why; practice line now sayable."
+ },
+ "TEENS-099": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Tell them to stop and leave it there."
+   },
+   {
+    "label": "B",
+    "text": "Report it to a teacher or the tech team."
+   },
+   {
+    "label": "C",
+    "text": "Ask them what people say about you."
+   },
+   {
+    "label": "D",
+    "text": "Confront them in front of other people."
+   }
+  ],
+  "correct_option": "B",
+  "safe_options": [
+   "A",
+   "B"
+  ],
+  "guidance_text": "Tell a teacher or the school's IT team so they can secure the accounts. Don't read anything they offer to show you.",
+  "why_text": "The school can lock the accounts and protect everyone whose emails were read.",
+  "practice_phrase": "That's not okay. Those are people's private messages.",
+  "help_prompt": "Why does privacy matter, even with messages?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Shortened keyed choice; replaced generic secret guidance."
+ },
+ "TEENS-100": {
+  "options": [
+   {
+    "label": "A",
+    "text": "Listen and say you're always there for them."
+   },
+   {
+    "label": "B",
+    "text": "Back right off since it's their business."
+   },
+   {
+    "label": "C",
+    "text": "Tell them straight they're being foolish."
+   },
+   {
+    "label": "D",
+    "text": "Stay close and gently share your worries."
+   }
+  ],
+  "correct_option": "D",
+  "safe_options": [
+   "A",
+   "D"
+  ],
+  "guidance_text": "Keep showing up, and when they seem open, share one specific worry calmly. If you think they're being hurt, tell a trusted adult.",
+  "why_text": "Staying close keeps you someone they can turn to, and pushing hard can drive them away.",
+  "practice_phrase": "I'm not judging. I just care about you and I'm here.",
+  "help_prompt": "How can you support a friend without pushing them away?",
+  "sensitive": false,
+  "review_status": "reviewed",
+  "held_reason": "",
+  "change_note": "Cut the keyed choice from 85 chars to a first move; replaced generic guidance."
+ }
+}
