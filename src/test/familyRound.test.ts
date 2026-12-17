@@ -83,21 +83,3 @@ describe('pilot content', () => {
     expect(familyPilot[4].safe_options).toEqual(['A']);
   });
 });
-
-describe('game sounds on Reveal', () => {
-  const card = { correct_option: 'B', safe_options: ['B', 'C'], sensitive: false };
-  it('rings the bells for safe picks and sounds the horn for an unsafe one', async () => {
-    const { revealSound, WOW_ID } = await import('@/lib/familyRound');
-    expect(revealSound(card, ['B'])).toBe('bells');
-    expect(revealSound(card, ['B', 'C', WOW_ID])).toBe('bells');
-    expect(revealSound(card, ['A'])).toBe('horn');
-    expect(revealSound(card, ['A', 'B'])).toBe('horn');
-  });
-  it('plays the Wow Me fanfare for Wow Me alone, stays silent with no pick, and never sounds the horn on a sensitive situation', async () => {
-    const { revealSound, WOW_ID } = await import('@/lib/familyRound');
-    expect(revealSound(card, [WOW_ID])).toBe('wow');
-    expect(revealSound(card, [])).toBeNull();
-    expect(revealSound({ ...card, sensitive: true }, ['A'])).toBeNull();
-    expect(revealSound({ ...card, sensitive: true }, ['C'])).toBe('bells');
-  });
-});

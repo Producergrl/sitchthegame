@@ -98,8 +98,14 @@ describe('buildReplayPath', () => {
   });
 
   it('Play Again keeps the chosen deck and the 10+ age group', () => {
-    const result = roundTrip(buildReplayPath({ deckIds: ['emergencies'], age: '10+', mode: 'roleplay' }));
+    const result = roundTrip(buildReplayPath({ deckIds: ['emergencies'], age: '10+', mode: 'quiz' }));
     expect(result.isValid).toBe(true);
-    expect(result.params).toEqual({ deckIds: ['emergencies'], age: '10+', mode: 'roleplay' });
+    expect(result.params).toEqual({ deckIds: ['emergencies'], age: '10+', mode: 'quiz' });
+  });
+
+  it('offers only Discussion and Quiz, and opens an old roleplay link as Discussion', () => {
+    const result = parsePlayParams({ decks: '__compilation__', age: '7-9', mode: 'roleplay' });
+    expect(result.isValid).toBe(true);
+    expect(result.params.mode).toBe('discussion');
   });
 });

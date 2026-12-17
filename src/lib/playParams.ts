@@ -2,7 +2,7 @@ import { decks, COMPILATION_DECK_ID } from '@/data/seedData';
 import type { AgeBand, PlayStyle } from '@/types/game';
 
 const VALID_AGE_BANDS: AgeBand[] = ['4-6', '7-9', '10+', 'teens'];
-const VALID_MODES: PlayStyle[] = ['discussion', 'quiz', 'roleplay'];
+const VALID_MODES: PlayStyle[] = ['discussion', 'quiz'];
 
 export interface PlayParams {
   deckIds: string[];
@@ -43,7 +43,8 @@ export function parsePlayParams(raw: {
   const validAge = VALID_AGE_BANDS.includes(rawAge) ? rawAge : null;
 
   // Parse mode
-  const rawMode = raw.mode as PlayStyle;
+  // Roleplay was removed; old roleplay links open as Discussion.
+  const rawMode = (raw.mode === 'roleplay' ? 'discussion' : raw.mode) as PlayStyle;
   const validMode = VALID_MODES.includes(rawMode) ? rawMode : null;
 
   // Determine if we have enough valid params for auto-start

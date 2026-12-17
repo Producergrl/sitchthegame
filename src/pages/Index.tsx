@@ -44,7 +44,6 @@ const particles = Array.from({ length: 22 }, (_, i) => ({
 
 /* ── nav items ── */
 const navItems = [
-  { title: 'Mission Packs', desc: 'Explore all decks', to: '/decks', emoji: '📦' },
   { title: 'Profile', desc: 'Stickers & level', to: '/stickers', emoji: '⭐' },
   { title: 'Safety Hub', desc: 'Help & resources', to: '/resources', emoji: '💙' },
 ];
@@ -197,7 +196,6 @@ const Index = () => {
             </Link>
           </motion.div>
 
-          <Link to="/play?decks=family-pilot-7-9&age=7-9&mode=quiz&length=5" className="mt-5 inline-flex min-h-[56px] items-center rounded-xl border-2 border-[#F2B80C] bg-white px-5 py-3 font-black text-[#142851]">🎬 Try the five-situation family pilot</Link>
 
           {/* Secondary row — everything else, quiet and compact */}
           <motion.div
@@ -208,7 +206,6 @@ const Index = () => {
           >
             {(progress.missionsCompleted >= 5 ? [
               { label: 'How to Play', to: '/how-to-play' },
-              { label: 'Mission Packs', to: '/decks' },
               { label: `Profile · ${level.icon} ${progress.totalXP} XP`, to: '/stickers' },
               { label: 'Safety Hub', to: '/resources' },
             ] : [

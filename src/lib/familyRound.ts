@@ -84,13 +84,3 @@ export function rememberSeen(age: AgeBand, ids: string[], pool: Card[]) {
   if (allowed.length && allowed.every(id => seen.includes(id))) seen = [...seen.filter(id => !allowed.includes(id)), ...ids];
   safeSetItem(profileKey(`sitch_seen_${age}`), JSON.stringify(seen));
 }
-
-/** Which game sound Reveal plays: bells when every written pick is a safe one, the horn when any is not
- *  (never on sensitive situations), the Wow Me fanfare when only Wow Me was picked, silence when nothing was. */
-export function revealSound(card: Pick<Card, 'correct_option' | 'safe_options' | 'sensitive'>, choices: string[]): 'bells' | 'horn' | 'wow' | null {
-  const written = choices.filter(id => id !== WOW_ID);
-  if (!written.length) return choices.includes(WOW_ID) ? 'wow' : null;
-  const safe = card.safe_options ?? [card.correct_option];
-  if (written.every(id => safe.includes(id))) return 'bells';
-  return card.sensitive ? null : 'horn';
-}

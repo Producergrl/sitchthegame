@@ -2,12 +2,10 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route, Outlet } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Outlet, Navigate } from "react-router-dom";
 import ErrorBoundary from "@/components/ErrorBoundary";
 import UnlockGate from "@/components/UnlockGate";
 import Index from "./pages/Index";
-import BrowseDecks from "./pages/BrowseDecks";
-import DeckDetail from "./pages/DeckDetail";
 import SessionSetup from "./pages/SessionSetup";
 import PlaySessionRoute from "./components/PlaySessionRoute";
 import Resources from "./pages/Resources";
@@ -39,8 +37,8 @@ const App = () => (
             <Route path="/holiday" element={<Holiday />} />
             <Route element={<UnlockGate><Outlet /></UnlockGate>}>
               <Route path="/" element={<Index />} />
-              <Route path="/decks" element={<BrowseDecks />} />
-              <Route path="/decks/:deckId" element={<DeckDetail />} />
+              <Route path="/decks" element={<Navigate to="/session/setup" replace />} />
+              <Route path="/decks/:deckId" element={<Navigate to="/session/setup" replace />} />
               <Route path="/session/setup" element={<SessionSetup />} />
               <Route path="/play" element={<PlaySessionRoute />} />
               <Route path="/resources" element={<Resources />} />
