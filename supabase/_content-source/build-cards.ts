@@ -8,7 +8,9 @@ const original = JSON.parse(await Bun.file(`${dir}/cards.original.json`).text())
 const overlay: Record<string, any> = {};
 for (const part of ['4-6', '7-9', '10plus', 'teens-a', 'teens-b'])
   Object.assign(overlay, JSON.parse(await Bun.file(`${dir}/editorial/${part}.json`).text()));
-const built = original.map((card: any) => {
+// Situations the owner deleted. They leave both payloads; their ids are never reused.
+const removed = new Set<string>(JSON.parse(await Bun.file(`${dir}/removed.json`).text()).ids);
+const built = original.filter((card: any) => !removed.has(card.id)).map((card: any) => {
   const e = overlay[card.id];
   if (!e) throw new Error(`No editorial entry for ${card.id}`);
   const { worst_option: _dropped, ...rest } = card;
@@ -33,4 +35,4 @@ const out = JSON.stringify([...built, ...familyPilot], null, 1) + '\n';
 await Bun.write(`${dir}/../functions/game-content-preview/cards.json`, out);
 if (process.argv.includes('--live')) await Bun.write(`${dir}/../functions/game-content/cards.json`, out);
 const held = built.filter((c: any) => c.review_status === 'held').length;
-console.log(`Built ${built.length} original + ${familyPilot.length} pilot situations. Held for review: ${held}.${process.argv.includes('--live') ? ' Live payload written.' : ''}`);
+console.log(`Built ${built.length} of ${original.length} original + ${familyPilot.length} pilot situations. Held for review: ${held}.${process.argv.includes('--live') ? ' Live payload written.' : ''}`);

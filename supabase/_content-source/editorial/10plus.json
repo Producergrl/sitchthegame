@@ -257,7 +257,7 @@
   "practice_phrase": "No. I'm not sending that.",
   "help_prompt": "What would make it hard to tell me about something like this?",
   "sensitive": true,
-  "review_status": "held",
+  "review_status": "reviewed",
   "held_reason": "Request for nude images; needs qualified safeguarding review before play.",
   "change_note": "Shortened the keyed choice to a first move so it no longer stands out by length; moved extra steps into guidance and replaced generic reveal text with scenario-specific copy. Credited saying no and blocking. Held for review."
  },
@@ -387,7 +387,7 @@
   "practice_phrase": "Please don't go. Let's find someone who can help, together.",
   "help_prompt": "Who is an adult outside home that a friend could talk to about problems there?",
   "sensitive": true,
-  "review_status": "held",
+  "review_status": "reviewed",
   "held_reason": "Running away and possible harm at home; needs qualified review.",
   "change_note": "Shortened the keyed choice to a first move so it no longer stands out by length; moved extra steps into guidance and replaced generic reveal text with scenario-specific copy. Held for review."
  },
@@ -749,7 +749,7 @@
   "practice_phrase": "Are you okay? Do you want me to call 911?",
   "help_prompt": "When should you call 911 yourself instead of waiting for an adult?",
   "sensitive": true,
-  "review_status": "held",
+  "review_status": "reviewed",
   "held_reason": "Possible injury and basic first aid; needs qualified review.",
   "change_note": "Shortened the keyed choice to a first move so it no longer stands out by length; moved extra steps into guidance and replaced generic reveal text with scenario-specific copy. Credited getting a nearby adult. Held for review."
  },
@@ -1606,7 +1606,7 @@
   "practice_phrase": "I'm worried about you. Can we talk to someone together?",
   "help_prompt": "How can you support a friend without trying to fix it yourself?",
   "sensitive": true,
-  "review_status": "held",
+  "review_status": "reviewed",
   "held_reason": "Possible disordered eating; health advice needs qualified review.",
   "change_note": "Shortened the keyed choice to a first move so it no longer stands out by length; moved extra steps into guidance and replaced generic reveal text with scenario-specific copy. Credited listening. Held for review."
  },
@@ -2294,7 +2294,7 @@
   "practice_phrase": "My friend is bleeding badly. We need an ambulance.",
   "help_prompt": "What would you tell the 911 dispatcher about where you are?",
   "sensitive": true,
-  "review_status": "held",
+  "review_status": "reviewed",
   "held_reason": "Serious injury and first aid; needs qualified review.",
   "change_note": "Changed the keyed choice to call 911 right away, since getting an adult must not delay the call for heavy bleeding; replaced the silly choice B with a realistic mistake; evened lengths. Held for review."
  },

@@ -882,46 +882,6 @@
   "review_status": "reviewed"
  },
  {
-  "id": "4-6-023",
-  "deck_id": "body-boundaries-4-6",
-  "title": "Someone asks to see your private parts",
-  "scenario": "Someone asks to see your private parts.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Say no quietly and hope they stop asking."
-   },
-   {
-    "label": "B",
-    "text": "Shake your head and go play somewhere else."
-   },
-   {
-    "label": "C",
-    "text": "Say NO loudly and go find your grown-up."
-   }
-  ],
-  "correct_option": "C",
-  "guidance_text": "Say no, get away, and tell a grown-up you trust right away. Telling is always okay, and you will not be in trouble.",
-  "why_text": "Private parts are private. Grown-ups need to know so they can keep you safe.",
-  "practice_phrase": "No! I'm telling my grown-up.",
-  "help_prompt": "Who are three grown-ups you could tell?",
-  "reflection_prompts": [
-   "Who are three grown-ups you could tell?"
-  ],
-  "difficulty": 3,
-  "age_band": "4-6",
-  "tags": [
-   "body-safety"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B",
-   "C"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
   "id": "4-6-024",
   "deck_id": "trusted-adults-4-6",
   "title": "Your friend doesn't want to share their toy with…",
@@ -1642,87 +1602,6 @@
   ],
   "sensitive": false,
   "review_status": "reviewed"
- },
- {
-  "id": "4-6-042",
-  "deck_id": "body-boundaries-4-6",
-  "title": "Someone touches your bottom and says it's a game",
-  "scenario": "Someone touches your bottom and says it's a game.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Move away and stop playing with them."
-   },
-   {
-    "label": "B",
-    "text": "Play along because they called it a game."
-   },
-   {
-    "label": "C",
-    "text": "Say NO, move away, and tell a grown-up."
-   }
-  ],
-  "correct_option": "C",
-  "guidance_text": "Touching private parts is not a game. Say no, get away, and tell a grown-up you trust as soon as you can. You are not in trouble.",
-  "why_text": "Nobody should touch your private parts as a game. Telling helps grown-ups keep you safe.",
-  "practice_phrase": "No! That's my private body.",
-  "help_prompt": "Which parts of your body are private, and who is allowed to help with them?",
-  "reflection_prompts": [
-   "Which parts of your body are private, and who is allowed to help with them?"
-  ],
-  "difficulty": 1,
-  "age_band": "4-6",
-  "tags": [
-   "body-safety"
-  ],
-  "status": "published",
-  "safe_options": [
-   "A",
-   "C"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
-  "id": "4-6-043",
-  "deck_id": "trusted-adults-4-6",
-  "title": "Your friend wants you to run away from school…",
-  "scenario": "Your friend wants you to run away from school with them.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Say no and stay where you are."
-   },
-   {
-    "label": "B",
-    "text": "Go with them just as far as the gate."
-   },
-   {
-    "label": "C",
-    "text": "Say no and tell your teacher."
-   }
-  ],
-  "correct_option": "C",
-  "guidance_text": "Stay at school and tell your teacher right away, so a grown-up can keep your friend safe and help with what is wrong.",
-  "why_text": "Leaving school is not safe, and your friend may need a grown-up's help with a big feeling.",
-  "practice_phrase": "No. Let's tell the teacher.",
-  "help_prompt": "What would you say to a friend with a plan that feels unsafe?",
-  "reflection_prompts": [
-   "What would you say to a friend with a plan that feels unsafe?"
-  ],
-  "difficulty": 2,
-  "age_band": "4-6",
-  "tags": [
-   "runaway",
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "A",
-   "C"
-  ],
-  "sensitive": true,
-  "review_status": "held"
  },
  {
   "id": "4-6-044",
@@ -2764,50 +2643,6 @@
   "review_status": "reviewed"
  },
  {
-  "id": "7-9-001",
-  "deck_id": "peer-pressure-7-9",
-  "title": "Someone says they want to play doctor with you…",
-  "scenario": "Someone says they want to play \"doctor\" with you and take off clothes.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Say maybe later so they don't get upset with you."
-   },
-   {
-    "label": "B",
-    "text": "Say no and go play somewhere else in the house."
-   },
-   {
-    "label": "C",
-    "text": "Say no, leave the room, and tell a safe adult."
-   },
-   {
-    "label": "D",
-    "text": "Play the game but keep all your clothes on."
-   }
-  ],
-  "correct_option": "C",
-  "guidance_text": "Say no and get away. Then tell a safe adult what was asked, and keep telling until someone listens. You will not be in trouble.",
-  "why_text": "A game about taking clothes off is never okay, and safe adults need to know so they can protect you.",
-  "practice_phrase": "No. I don't play games like that.",
-  "help_prompt": "Who would you tell next if the first person didn't believe you?",
-  "reflection_prompts": [
-   "Who would you tell next if the first person didn't believe you?"
-  ],
-  "difficulty": 3,
-  "age_band": "7-9",
-  "tags": [
-   "body-safety"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B",
-   "C"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
   "id": "7-9-002",
   "deck_id": "peer-pressure-7-9",
   "title": "Your friend wants to cheat on a test and asks for…",
@@ -3205,51 +3040,6 @@
   "review_status": "reviewed"
  },
  {
-  "id": "7-9-011",
-  "deck_id": "peer-pressure-7-9",
-  "title": "A friend says they want to run away",
-  "scenario": "A friend says they want to run away.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Tell them not to and stay with them for the afternoon."
-   },
-   {
-    "label": "B",
-    "text": "Go with them to a trusted adult today."
-   },
-   {
-    "label": "C",
-    "text": "Keep it quiet because they asked you to."
-   },
-   {
-    "label": "D",
-    "text": "Help them pack so at least they have what they need."
-   }
-  ],
-  "correct_option": "B",
-  "guidance_text": "Listen, tell your friend you're worried, and go with them to a trusted adult today. If they won't go, tell the adult yourself.",
-  "why_text": "Running away can put a child in danger, and a trusted adult can help with whatever is making them want to leave.",
-  "practice_phrase": "I'm worried about you. Let's talk to a grown-up together.",
-  "help_prompt": "Who could help a friend who didn't want to go home?",
-  "reflection_prompts": [
-   "Who could help a friend who didn't want to go home?"
-  ],
-  "difficulty": 2,
-  "age_band": "7-9",
-  "tags": [
-   "runaway",
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "A",
-   "B"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
   "id": "7-9-012",
   "deck_id": "peer-pressure-7-9",
   "title": "Someone asks you to share your password",
@@ -3468,50 +3258,6 @@
   ],
   "sensitive": true,
   "review_status": "reviewed"
- },
- {
-  "id": "7-9-017",
-  "deck_id": "peer-pressure-7-9",
-  "title": "Your friend tells you they are being hurt at home",
-  "scenario": "Your friend tells you they are being hurt at home.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Believe them and help them tell a trusted adult."
-   },
-   {
-    "label": "B",
-    "text": "Write down what they said and check in tomorrow."
-   },
-   {
-    "label": "C",
-    "text": "Promise to keep it a secret so they trust you."
-   },
-   {
-    "label": "D",
-    "text": "Go and speak to their parents yourself."
-   }
-  ],
-  "correct_option": "A",
-  "guidance_text": "Believe your friend and stay calm. Go with them to a trusted adult at school today, and if they won't go, tell the adult yourself.",
-  "why_text": "Helping your friend tell an adult is how they get safe. You don't have to fix it yourself.",
-  "practice_phrase": "I believe you. Let's find a grown-up we trust together.",
-  "help_prompt": "What would you say to a friend who told you something this big?",
-  "reflection_prompts": [
-   "What would you say to a friend who told you something this big?"
-  ],
-  "difficulty": 1,
-  "age_band": "7-9",
-  "tags": [
-   "harm",
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "A"
-  ],
-  "sensitive": true,
-  "review_status": "held"
  },
  {
   "id": "7-9-018",
@@ -4390,50 +4136,6 @@
   "review_status": "reviewed"
  },
  {
-  "id": "7-9-038",
-  "deck_id": "digital-safety-7-9",
-  "title": "What would you do if someone asks you to send a…",
-  "scenario": "What would you do if someone asks you to send a photo or share something private?",
-  "options": [
-   {
-    "label": "A",
-    "text": "Send something a bit less private."
-   },
-   {
-    "label": "B",
-    "text": "Say no and block them straight away."
-   },
-   {
-    "label": "C",
-    "text": "Ask them why they want it first."
-   },
-   {
-    "label": "D",
-    "text": "Say no, then show a safe adult."
-   }
-  ],
-  "correct_option": "D",
-  "guidance_text": "Say no and don't send anything. Show the message to a safe adult. If something was already sent, tell an adult anyway. You will not be in trouble.",
-  "why_text": "Private photos can be shared and kept forever, and adults can help report the person asking.",
-  "practice_phrase": "No. I'm showing this to a grown-up.",
-  "help_prompt": "What would you do if you had already sent something?",
-  "reflection_prompts": [
-   "What would you do if you had already sent something?"
-  ],
-  "difficulty": 1,
-  "age_band": "7-9",
-  "tags": [
-   "digital-media"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B",
-   "D"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
   "id": "7-9-039",
   "deck_id": "peer-pressure-7-9",
   "title": "What would you do if someone makes you feel…",
@@ -4654,50 +4356,6 @@
   "review_status": "reviewed"
  },
  {
-  "id": "7-9-044",
-  "deck_id": "peer-pressure-7-9",
-  "title": "Someone touches your leg under the table and it…",
-  "scenario": "Someone touches your leg under the table and it feels wrong. Do you...",
-  "options": [
-   {
-    "label": "A",
-    "text": "Wait to see whether they do it again."
-   },
-   {
-    "label": "B",
-    "text": "Move your chair and stop talking to them."
-   },
-   {
-    "label": "C",
-    "text": "Stay still so you do not cause a scene."
-   },
-   {
-    "label": "D",
-    "text": "Move away and tell a trusted adult."
-   }
-  ],
-  "correct_option": "D",
-  "guidance_text": "Move away from them right away and tell a trusted adult what happened, even if you're not sure it was on purpose.",
-  "why_text": "Touch that feels wrong is always okay to tell about, and adults can make sure it doesn't happen again.",
-  "practice_phrase": "Someone touched my leg under the table and it felt wrong.",
-  "help_prompt": "Would you tell me even if it happened somewhere busy?",
-  "reflection_prompts": [
-   "Would you tell me even if it happened somewhere busy?"
-  ],
-  "difficulty": 1,
-  "age_band": "7-9",
-  "tags": [
-   "body-safety"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B",
-   "D"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
   "id": "7-9-045",
   "deck_id": "peer-pressure-7-9",
   "title": "Your friend wants to watch a movie your parents…",
@@ -4831,95 +4489,6 @@
   "review_status": "reviewed"
  },
  {
-  "id": "7-9-048",
-  "deck_id": "peer-pressure-7-9",
-  "title": "You see a teacher hitting a student Do you",
-  "scenario": "You see a teacher hitting a student. Do you...",
-  "options": [
-   {
-    "label": "A",
-    "text": "Look the other way and say nothing."
-   },
-   {
-    "label": "B",
-    "text": "Tell your parent or carer as soon as you get home."
-   },
-   {
-    "label": "C",
-    "text": "Wait to see whether it happens again."
-   },
-   {
-    "label": "D",
-    "text": "Tell another adult at school straight away."
-   }
-  ],
-  "correct_option": "D",
-  "guidance_text": "Go to another adult at school straight away and tell them what you saw. Tell your family too when you get home.",
-  "why_text": "Teachers must never hit students, and other adults can step in to protect them.",
-  "practice_phrase": "I saw a teacher hit a student.",
-  "help_prompt": "Can a grown-up ever be in the wrong? What do we do then?",
-  "reflection_prompts": [
-   "Can a grown-up ever be in the wrong? What do we do then?"
-  ],
-  "difficulty": 2,
-  "age_band": "7-9",
-  "tags": [
-   "trusted-adults"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B",
-   "D"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
-  "id": "7-9-049",
-  "deck_id": "peer-pressure-7-9",
-  "title": "A grown-up buys you gifts often but asks for hugs…",
-  "scenario": "A grown-up buys you gifts often but asks for hugs and kisses in return. Do you...",
-  "options": [
-   {
-    "label": "A",
-    "text": "Take the gifts as long as it stays private."
-   },
-   {
-    "label": "B",
-    "text": "Say no to the hugs and keep your distance."
-   },
-   {
-    "label": "C",
-    "text": "Do what they ask because they are being generous."
-   },
-   {
-    "label": "D",
-    "text": "Tell a trusted adult what they ask for."
-   }
-  ],
-  "correct_option": "D",
-  "guidance_text": "Say no to the hugs and kisses and tell a trusted adult about the gifts and what is being asked. You never owe anyone touch for a present.",
-  "why_text": "Gifts should never come with a price like hugs or kisses, and safe adults need to know.",
-  "practice_phrase": "I don't want to hug or kiss for presents.",
-  "help_prompt": "Does anyone ever give you presents and ask for something back?",
-  "reflection_prompts": [
-   "Does anyone ever give you presents and ask for something back?"
-  ],
-  "difficulty": 1,
-  "age_band": "7-9",
-  "tags": [
-   "consent",
-   "trusted-adults"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B",
-   "D"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
   "id": "7-9-050",
   "deck_id": "peer-pressure-7-9",
   "title": "Someone says they can make you famous if you keep…",
@@ -4962,50 +4531,6 @@
   ],
   "sensitive": true,
   "review_status": "reviewed"
- },
- {
-  "id": "7-9-051",
-  "deck_id": "digital-safety-7-9",
-  "title": "Someone sends you a picture of themselves with no…",
-  "scenario": "Someone sends you a picture of themselves with no clothes on. Do you...",
-  "options": [
-   {
-    "label": "A",
-    "text": "Send it to a friend to ask about it."
-   },
-   {
-    "label": "B",
-    "text": "Delete it and block the sender."
-   },
-   {
-    "label": "C",
-    "text": "Keep it and don't tell anyone."
-   },
-   {
-    "label": "D",
-    "text": "Close it and show a safe adult."
-   }
-  ],
-  "correct_option": "D",
-  "guidance_text": "Close the picture, don't reply, and show a safe adult. You did nothing wrong, and they can help report and block the sender.",
-  "why_text": "Sending a picture like that to a child is not okay, and adults can take steps to stop it.",
-  "practice_phrase": "Someone sent me a bad picture. I didn't ask for it.",
-  "help_prompt": "Why is it never your fault if someone sends you a picture like that?",
-  "reflection_prompts": [
-   "Why is it never your fault if someone sends you a picture like that?"
-  ],
-  "difficulty": 1,
-  "age_band": "7-9",
-  "tags": [
-   "digital-media"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B",
-   "D"
-  ],
-  "sensitive": true,
-  "review_status": "held"
  },
  {
   "id": "7-9-052",
@@ -5096,51 +4621,6 @@
   "review_status": "reviewed"
  },
  {
-  "id": "7-9-054",
-  "deck_id": "peer-pressure-7-9",
-  "title": "You find out your friend is hurting themselves on…",
-  "scenario": "You find out your friend is hurting themselves on purpose. Do you...",
-  "options": [
-   {
-    "label": "A",
-    "text": "Try to fix it on your own without telling."
-   },
-   {
-    "label": "B",
-    "text": "Tell them you care and stay with them."
-   },
-   {
-    "label": "C",
-    "text": "Promise to keep it secret like they asked."
-   },
-   {
-    "label": "D",
-    "text": "Get help from a trusted adult today."
-   }
-  ],
-  "correct_option": "D",
-  "guidance_text": "Tell your friend you care, then tell a trusted adult today, even if your friend asked you not to. You are helping, not breaking trust.",
-  "why_text": "A friend who is hurting themselves needs help from adults, and you don't have to handle it alone.",
-  "practice_phrase": "I care about you. Let's get help from a grown-up we trust.",
-  "help_prompt": "Which secrets are okay to break to keep someone safe?",
-  "reflection_prompts": [
-   "Which secrets are okay to break to keep someone safe?"
-  ],
-  "difficulty": 1,
-  "age_band": "7-9",
-  "tags": [
-   "harm",
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B",
-   "D"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
   "id": "7-9-055",
   "deck_id": "peer-pressure-7-9",
   "title": "Your teacher tells you to keep a secret from your…",
@@ -5184,95 +4664,6 @@
   ],
   "sensitive": true,
   "review_status": "reviewed"
- },
- {
-  "id": "7-9-056",
-  "deck_id": "digital-safety-7-9",
-  "title": "Someone says they want to be your…",
-  "scenario": "Someone says they want to be your boyfriend/girlfriend but asks for photos. Do you...",
-  "options": [
-   {
-    "label": "A",
-    "text": "Send one that isn't too personal."
-   },
-   {
-    "label": "B",
-    "text": "Say no photos but keep chatting."
-   },
-   {
-    "label": "C",
-    "text": "Send it so they keep liking you."
-   },
-   {
-    "label": "D",
-    "text": "Say no and tell a trusted adult."
-   }
-  ],
-  "correct_option": "D",
-  "guidance_text": "Say no, stop replying, and show a trusted adult the messages. Someone who really cares about you won't ask for photos.",
-  "why_text": "Asking a kid for photos is not okay, and adults can help block and report the person.",
-  "practice_phrase": "No photos. I'm telling a grown-up.",
-  "help_prompt": "How can you tell if someone online really cares about you?",
-  "reflection_prompts": [
-   "How can you tell if someone online really cares about you?"
-  ],
-  "difficulty": 1,
-  "age_band": "7-9",
-  "tags": [
-   "digital-media",
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B",
-   "D"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
-  "id": "7-9-057",
-  "deck_id": "peer-pressure-7-9",
-  "title": "Your friend brings a weapon to school Do you",
-  "scenario": "Your friend brings a weapon to school. Do you...",
-  "options": [
-   {
-    "label": "A",
-    "text": "Say nothing so your friend isn't in trouble."
-   },
-   {
-    "label": "B",
-    "text": "Tell other classmates to stay back."
-   },
-   {
-    "label": "C",
-    "text": "Tell your friend to put it away."
-   },
-   {
-    "label": "D",
-    "text": "Move away and tell a teacher right now."
-   }
-  ],
-  "correct_option": "D",
-  "guidance_text": "Move away and tell the nearest teacher or adult right now, quietly if you can. Don't try to take it or argue with your friend.",
-  "why_text": "Adults need to know at once so everyone stays safe, and telling is helping your friend too.",
-  "practice_phrase": "My friend has a weapon. Please come now.",
-  "help_prompt": "Why is telling about a weapon helping, not tattling?",
-  "reflection_prompts": [
-   "Why is telling about a weapon helping, not tattling?"
-  ],
-  "difficulty": 3,
-  "age_band": "7-9",
-  "tags": [
-   "weapons",
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "D"
-  ],
-  "sensitive": true,
-  "review_status": "held"
  },
  {
   "id": "7-9-058",
@@ -5626,50 +5017,6 @@
   ],
   "sensitive": false,
   "review_status": "reviewed"
- },
- {
-  "id": "7-9-066",
-  "deck_id": "peer-pressure-7-9",
-  "title": "A coach tells you to change in front of them Do…",
-  "scenario": "A coach tells you to change in front of them. Do you...",
-  "options": [
-   {
-    "label": "A",
-    "text": "Keep it to yourself and change."
-   },
-   {
-    "label": "B",
-    "text": "Change in the bathroom instead."
-   },
-   {
-    "label": "C",
-    "text": "Do it because the coach said so."
-   },
-   {
-    "label": "D",
-    "text": "Say no and change in private."
-   }
-  ],
-  "correct_option": "D",
-  "guidance_text": "Say no and change somewhere private, then tell a trusted adult at home what the coach said. You are not in trouble.",
-  "why_text": "Coaches should never ask to watch kids change, and adults need to know so they can act.",
-  "practice_phrase": "No. I change in private.",
-  "help_prompt": "Which rules should a coach never ask you to break?",
-  "reflection_prompts": [
-   "Which rules should a coach never ask you to break?"
-  ],
-  "difficulty": 1,
-  "age_band": "7-9",
-  "tags": [
-   "trusted-adults"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B",
-   "D"
-  ],
-  "sensitive": true,
-  "review_status": "held"
  },
  {
   "id": "7-9-067",
@@ -6377,7 +5724,7 @@
    "B"
   ],
   "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "10PLUS-009",
@@ -6554,7 +5901,7 @@
    "B"
   ],
   "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "10PLUS-013",
@@ -6599,50 +5946,6 @@
   ],
   "sensitive": true,
   "review_status": "reviewed"
- },
- {
-  "id": "10PLUS-014",
-  "deck_id": "grooming-awareness-10plus",
-  "title": "Someone you trust crosses a personal boundary…",
-  "scenario": "Someone you trust crosses a personal boundary with you that made you feel ick — then tells you not to tell anyone.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Tell a trusted adult outside that person's circle."
-   },
-   {
-    "label": "B",
-    "text": "Keep it to yourself because you feel embarrassed."
-   },
-   {
-    "label": "C",
-    "text": "Tell them it was not okay and stop being alone with them."
-   },
-   {
-    "label": "D",
-    "text": "Try to forget it and carry on as normal."
-   }
-  ],
-  "correct_option": "A",
-  "guidance_text": "Tell a trusted adult who is not close to that person. If the first adult doesn't listen, keep telling until someone does. It is not your fault.",
-  "why_text": "Being told not to tell is a warning sign. Secrets like this are never yours to keep, and adults must protect you.",
-  "practice_phrase": "Someone made me uncomfortable and told me not to tell.",
-  "help_prompt": "Who would you tell if the person involved knew my friends too?",
-  "reflection_prompts": [
-   "Who would you tell if the person involved knew my friends too?"
-  ],
-  "difficulty": 2,
-  "age_band": "10+",
-  "tags": [
-   "boundaries"
-  ],
-  "status": "published",
-  "safe_options": [
-   "A",
-   "C"
-  ],
-  "sensitive": true,
-  "review_status": "held"
  },
  {
   "id": "10PLUS-015",
@@ -7040,7 +6343,7 @@
    "C"
   ],
   "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "10PLUS-024",
@@ -8189,7 +7492,7 @@
    "B"
   ],
   "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "10PLUS-050",
@@ -9160,95 +8463,6 @@
   "review_status": "reviewed"
  },
  {
-  "id": "TEENS-003",
-  "deck_id": "real-world-judgment-teens",
-  "title": "You find out your friend is being abused at home",
-  "scenario": "You find out your friend is being abused at home.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Promise to keep it just between the two of you."
-   },
-   {
-    "label": "B",
-    "text": "Believe them and help them tell a school counselor today."
-   },
-   {
-    "label": "C",
-    "text": "Stay out of it because family things are private."
-   },
-   {
-    "label": "D",
-    "text": "Check on them daily and write down what they tell you."
-   }
-  ],
-  "correct_option": "B",
-  "guidance_text": "Go with them to a counselor today. If that adult does not act, keep telling other trusted adults until someone does.",
-  "why_text": "School counselors know how to get help for a student being hurt at home. Your part is helping your friend reach them, not fixing it alone.",
-  "practice_phrase": "I believe you. Let's go talk to the counselor together.",
-  "help_prompt": "What would you do if the first adult you told brushed it off?",
-  "reflection_prompts": [
-   "What would you do if the first adult you told brushed it off?"
-  ],
-  "difficulty": 3,
-  "age_band": "teens",
-  "tags": [
-   "abuse",
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
-  "id": "TEENS-004",
-  "deck_id": "real-world-judgment-teens",
-  "title": "A friend shares nudes and asks for yours",
-  "scenario": "A friend shares nudes and asks for yours.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Send yours since they already sent theirs first."
-   },
-   {
-    "label": "B",
-    "text": "Say no, delete their photos, and end the chat."
-   },
-   {
-    "label": "C",
-    "text": "Save their photos in case you ever need proof."
-   },
-   {
-    "label": "D",
-    "text": "Say no thanks and change the subject."
-   }
-  ],
-  "correct_option": "B",
-  "guidance_text": "Do not save or forward their photos. Tell a trusted adult what happened, since nude images of anyone under 18 can cause serious trouble for everyone.",
-  "why_text": "Saying no protects you, and deleting their photos means nothing can spread from your phone.",
-  "practice_phrase": "Not doing that. I'm deleting these.",
-  "help_prompt": "Why can saving a photo be as serious as sending one?",
-  "reflection_prompts": [
-   "Why can saving a photo be as serious as sending one?"
-  ],
-  "difficulty": 3,
-  "age_band": "teens",
-  "tags": [
-   "exploitation",
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B",
-   "D"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
   "id": "TEENS-005",
   "deck_id": "real-world-judgment-teens",
   "title": "Someone older offers you a modeling job with…",
@@ -9291,50 +8505,6 @@
   ],
   "sensitive": true,
   "review_status": "reviewed"
- },
- {
-  "id": "TEENS-006",
-  "deck_id": "real-world-judgment-teens",
-  "title": "Your friend says they want to end their life",
-  "scenario": "Your friend says they want to end their life.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Promise to keep it between the two of you."
-   },
-   {
-    "label": "B",
-    "text": "Stay with them and call or text 988 together."
-   },
-   {
-    "label": "C",
-    "text": "Give them space and check back on them later."
-   },
-   {
-    "label": "D",
-    "text": "Take it seriously and tell a counselor tomorrow."
-   }
-  ],
-  "correct_option": "B",
-  "guidance_text": "Stay with them and contact 988 together now. If they have a plan or are in danger right now, call 911 and get a nearby adult.",
-  "why_text": "A friend talking about ending their life needs help today, and 988 connects you with trained counselors right away.",
-  "practice_phrase": "I'm glad you told me. Let's call 988 together right now.",
-  "help_prompt": "Would you know what to say when you called 988 with a friend?",
-  "reflection_prompts": [
-   "Would you know what to say when you called 988 with a friend?"
-  ],
-  "difficulty": 3,
-  "age_band": "teens",
-  "tags": [
-   "suicide-risk",
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B"
-  ],
-  "sensitive": true,
-  "review_status": "held"
  },
  {
   "id": "TEENS-007",
@@ -9603,49 +8773,6 @@
   "review_status": "reviewed"
  },
  {
-  "id": "TEENS-013",
-  "deck_id": "real-world-judgment-teens",
-  "title": "You see a friend harming themselves in the…",
-  "scenario": "You see a friend harming themselves in the bathroom.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Leave and act like you didn't see it."
-   },
-   {
-    "label": "B",
-    "text": "Stay calm, stay with them, and get a counselor now."
-   },
-   {
-    "label": "C",
-    "text": "Promise to keep it secret if they say they will stop."
-   },
-   {
-    "label": "D",
-    "text": "Stay with them and plan to see a counselor tomorrow."
-   }
-  ],
-  "correct_option": "B",
-  "guidance_text": "Tell them you care and stay close while a counselor or nurse is fetched. If they are badly hurt, call 911 first.",
-  "why_text": "Self-harm needs adult help the same day, and staying calm and kind makes it easier for your friend to accept it.",
-  "practice_phrase": "I care about you. I'm going to get someone who can help.",
-  "help_prompt": "Who at school would you go to with something this serious?",
-  "reflection_prompts": [
-   "Who at school would you go to with something this serious?"
-  ],
-  "difficulty": 2,
-  "age_band": "teens",
-  "tags": [
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
   "id": "TEENS-014",
   "deck_id": "real-world-judgment-teens",
   "title": "Your boyfriend/girlfriend pressures you to have…",
@@ -9732,7 +8859,7 @@
    "D"
   ],
   "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "TEENS-016",
@@ -9998,51 +9125,7 @@
    "C"
   ],
   "sensitive": true,
-  "review_status": "held"
- },
- {
-  "id": "TEENS-022",
-  "deck_id": "real-world-judgment-teens",
-  "title": "Someone you know says they were sexually assaulted",
-  "scenario": "Someone you know says they were sexually assaulted.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Believe them and ask what they want to do next."
-   },
-   {
-    "label": "B",
-    "text": "Ask questions about what happened so you can work it out."
-   },
-   {
-    "label": "C",
-    "text": "Tell a few friends so people can look out for them."
-   },
-   {
-    "label": "D",
-    "text": "Listen and tell them it was not their fault."
-   }
-  ],
-  "correct_option": "A",
-  "guidance_text": "Offer to go with them to a trusted adult, counselor or doctor, and let them choose the next step. Keep what they told you private.",
-  "why_text": "Being believed and given choices helps someone feel safer after an assault.",
-  "practice_phrase": "I believe you. It's not your fault. I can come with you.",
-  "help_prompt": "What does being believed actually sound like?",
-  "reflection_prompts": [
-   "What does being believed actually sound like?"
-  ],
-  "difficulty": 3,
-  "age_band": "teens",
-  "tags": [
-   "assault"
-  ],
-  "status": "published",
-  "safe_options": [
-   "A",
-   "D"
-  ],
-  "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "TEENS-023",
@@ -10089,51 +9172,6 @@
   "review_status": "reviewed"
  },
  {
-  "id": "TEENS-024",
-  "deck_id": "real-world-judgment-teens",
-  "title": "You get sent a nude photo by someone",
-  "scenario": "You get sent a nude photo by someone.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Keep it for now in case you need proof later."
-   },
-   {
-    "label": "B",
-    "text": "Don't forward it, and tell a trusted adult."
-   },
-   {
-    "label": "C",
-    "text": "Send one back since they took the risk first."
-   },
-   {
-    "label": "D",
-    "text": "Delete it straight away and tell them not to send more."
-   }
-  ],
-  "correct_option": "B",
-  "guidance_text": "Don't share it or make copies. Tell a parent or counselor what arrived so they can help you report it and remove it safely.",
-  "why_text": "Nude images of young people can spread fast and carry legal risks, so adults need to handle the next steps.",
-  "practice_phrase": "Someone sent me a photo I didn't ask for. Can you help?",
-  "help_prompt": "Who could you tell about something on your phone without being judged?",
-  "reflection_prompts": [
-   "Who could you tell about something on your phone without being judged?"
-  ],
-  "difficulty": 3,
-  "age_band": "teens",
-  "tags": [
-   "exploitation",
-   "digital-media"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B",
-   "D"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
   "id": "TEENS-025",
   "deck_id": "real-world-judgment-teens",
   "title": "Your friend shows you a weapon they brought to…",
@@ -10175,7 +9213,7 @@
    "A"
   ],
   "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "TEENS-026",
@@ -10220,51 +9258,6 @@
   ],
   "sensitive": false,
   "review_status": "reviewed"
- },
- {
-  "id": "TEENS-027",
-  "deck_id": "real-world-judgment-teens",
-  "title": "Your friend says they're pregnant and scared",
-  "scenario": "Your friend says they're pregnant and scared.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Listen without judging and ask how you can help."
-   },
-   {
-    "label": "B",
-    "text": "Tell one other friend so you are not carrying it alone."
-   },
-   {
-    "label": "C",
-    "text": "Tell them what you would do if you were them."
-   },
-   {
-    "label": "D",
-    "text": "Stay with them and promise to keep it a secret."
-   }
-  ],
-  "correct_option": "A",
-  "guidance_text": "Help them think of a trusted adult, school nurse or health clinic they could talk to, and offer to go with them. The choices stay theirs.",
-  "why_text": "A scared friend needs calm support and good information from trusted adults, not judgement or gossip.",
-  "practice_phrase": "I'm here for you. Do you want help finding someone to talk to?",
-  "help_prompt": "What kind of support would you want if you were scared to tell me something?",
-  "reflection_prompts": [
-   "What kind of support would you want if you were scared to tell me something?"
-  ],
-  "difficulty": 2,
-  "age_band": "teens",
-  "tags": [
-   "pregnancy",
-   "stranger-safety",
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "A"
-  ],
-  "sensitive": true,
-  "review_status": "held"
  },
  {
   "id": "TEENS-028",
@@ -10572,7 +9565,7 @@
    "D"
   ],
   "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "TEENS-035",
@@ -10704,7 +9697,7 @@
    "D"
   ],
   "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "TEENS-038",
@@ -10927,95 +9920,6 @@
   "review_status": "reviewed"
  },
  {
-  "id": "TEENS-043",
-  "deck_id": "real-world-judgment-teens",
-  "title": "Someone threatens to hurt your family if you tell",
-  "scenario": "Someone threatens to hurt your family if you tell.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Try to handle the situation yourself."
-   },
-   {
-    "label": "B",
-    "text": "Stay silent to keep your family safe."
-   },
-   {
-    "label": "C",
-    "text": "Tell a trusted adult right away."
-   },
-   {
-    "label": "D",
-    "text": "Save the messages and show someone soon."
-   }
-  ],
-  "correct_option": "C",
-  "guidance_text": "Tell a parent, counselor or police officer now, and keep any messages. If anyone is in immediate danger, call 911.",
-  "why_text": "Threats like this are meant to keep you quiet, and adults and police can protect your family.",
-  "practice_phrase": "Someone is threatening my family so I won't tell. I need help.",
-  "help_prompt": "Who would you go to if someone threatened you into silence?",
-  "reflection_prompts": [
-   "Who would you go to if someone threatened you into silence?"
-  ],
-  "difficulty": 2,
-  "age_band": "teens",
-  "tags": [
-   "harm"
-  ],
-  "status": "published",
-  "safe_options": [
-   "C",
-   "D"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
-  "id": "TEENS-044",
-  "deck_id": "real-world-judgment-teens",
-  "title": "Your friend wants to run away from home",
-  "scenario": "Your friend wants to run away from home.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Go with them so they are not on their own."
-   },
-   {
-    "label": "B",
-    "text": "Listen and help them talk to a counselor."
-   },
-   {
-    "label": "C",
-    "text": "Help them plan where they could go."
-   },
-   {
-    "label": "D",
-    "text": "Stay with them and keep talking until they calm down."
-   }
-  ],
-  "correct_option": "B",
-  "guidance_text": "Ask what is going on at home. If they are being hurt or plan to leave tonight, get a counselor or trusted adult involved now.",
-  "why_text": "Leaving home can put them at more risk, and adults can help with whatever is driving it.",
-  "practice_phrase": "I'm on your side. Can we talk to the counselor together?",
-  "help_prompt": "What might make someone feel that leaving is the only option?",
-  "reflection_prompts": [
-   "What might make someone feel that leaving is the only option?"
-  ],
-  "difficulty": 2,
-  "age_band": "teens",
-  "tags": [
-   "runaway",
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B",
-   "D"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
   "id": "TEENS-045",
   "deck_id": "real-world-judgment-teens",
   "title": "A teacher offers you a ride home",
@@ -11101,51 +10005,7 @@
    "D"
   ],
   "sensitive": true,
-  "review_status": "held"
- },
- {
-  "id": "TEENS-047",
-  "deck_id": "real-world-judgment-teens",
-  "title": "Your friend keeps making jokes about harming…",
-  "scenario": "Your friend keeps making jokes about harming themselves.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Ask if they are okay and tell a trusted adult."
-   },
-   {
-    "label": "B",
-    "text": "Joke back so they see it is not funny."
-   },
-   {
-    "label": "C",
-    "text": "Let it go, since people joke about everything."
-   },
-   {
-    "label": "D",
-    "text": "Ask privately what's going on and stay with them."
-   }
-  ],
-  "correct_option": "A",
-  "guidance_text": "Ask them directly if they are thinking about hurting themselves. Whatever they say, share your worry with a counselor or call 988 together.",
-  "why_text": "Repeated jokes can be a way of testing whether anyone notices, so taking them seriously matters.",
-  "practice_phrase": "I've noticed those jokes. Are you okay, really?",
-  "help_prompt": "How would you ask a friend a hard question like that?",
-  "reflection_prompts": [
-   "How would you ask a friend a hard question like that?"
-  ],
-  "difficulty": 1,
-  "age_band": "teens",
-  "tags": [
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "A",
-   "D"
-  ],
-  "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "TEENS-048",
@@ -11189,51 +10049,7 @@
    "D"
   ],
   "sensitive": true,
-  "review_status": "held"
- },
- {
-  "id": "TEENS-049",
-  "deck_id": "real-world-judgment-teens",
-  "title": "Your friend is unconscious after drinking",
-  "scenario": "Your friend is unconscious after drinking.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Wait a bit so nobody gets in trouble."
-   },
-   {
-    "label": "B",
-    "text": "Call 911 now and keep them on their side."
-   },
-   {
-    "label": "C",
-    "text": "Let them sleep it off on the couch."
-   },
-   {
-    "label": "D",
-    "text": "Stay with them and try to wake them up."
-   }
-  ],
-  "correct_option": "B",
-  "guidance_text": "Call 911 straight away, before finding an adult. Keep them on their side, stay with them, and follow what the dispatcher says.",
-  "why_text": "Someone who won't wake after drinking may have alcohol poisoning, and every minute counts.",
-  "practice_phrase": "My friend won't wake up after drinking. We need help now.",
-  "help_prompt": "Would you call for help even if you might get in trouble?",
-  "reflection_prompts": [
-   "Would you call for help even if you might get in trouble?"
-  ],
-  "difficulty": 3,
-  "age_band": "teens",
-  "tags": [
-   "medical-emergency",
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B"
-  ],
-  "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "TEENS-050",
@@ -11277,7 +10093,7 @@
    "C"
   ],
   "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "TEENS-051",
@@ -11410,7 +10226,7 @@
    "B"
   ],
   "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "TEENS-054",
@@ -11454,50 +10270,6 @@
   ],
   "sensitive": false,
   "review_status": "reviewed"
- },
- {
-  "id": "TEENS-055",
-  "deck_id": "real-world-judgment-teens",
-  "title": "Someone 'jokingly' puts their hands around your…",
-  "scenario": "Someone 'jokingly' puts their hands around your throat.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Step away and say clearly it's not okay."
-   },
-   {
-    "label": "B",
-    "text": "Tell them firmly, \"Don't ever do that again.\""
-   },
-   {
-    "label": "C",
-    "text": "Let it go, since it was only a joke."
-   },
-   {
-    "label": "D",
-    "text": "Laugh it off so it doesn't get awkward."
-   }
-  ],
-  "correct_option": "A",
-  "guidance_text": "Get away from them and tell a trusted adult today, even if it was called a joke. If you notice pain, dizziness or trouble breathing afterward, get medical help.",
-  "why_text": "Pressure on the neck can be dangerous even when it seems playful, so it always deserves adult attention.",
-  "practice_phrase": "Hands off my neck. That's not a joke.",
-  "help_prompt": "What kind of touch is never a joke?",
-  "reflection_prompts": [
-   "What kind of touch is never a joke?"
-  ],
-  "difficulty": 1,
-  "age_band": "teens",
-  "tags": [
-   "common-sense"
-  ],
-  "status": "published",
-  "safe_options": [
-   "A",
-   "B"
-  ],
-  "sensitive": true,
-  "review_status": "held"
  },
  {
   "id": "TEENS-056",
@@ -11765,50 +10537,6 @@
   "review_status": "reviewed"
  },
  {
-  "id": "TEENS-062",
-  "deck_id": "real-world-judgment-teens",
-  "title": "Your friend has disappeared for several days and…",
-  "scenario": "Your friend has disappeared for several days and nobody seems to know where they are.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Tell their family or a trusted adult now."
-   },
-   {
-    "label": "B",
-    "text": "Post about it online to spread the word."
-   },
-   {
-    "label": "C",
-    "text": "Message them and your friends to check."
-   },
-   {
-    "label": "D",
-    "text": "Wait a few more days before doing anything."
-   }
-  ],
-  "correct_option": "A",
-  "guidance_text": "Tell their family or a trusted adult today and share anything you know, like who they last talked to. That adult can contact police.",
-  "why_text": "Adults can search and contact police in ways friends can't, and early information helps.",
-  "practice_phrase": "I haven't heard from my friend in days and I'm worried. Can you help?",
-  "help_prompt": "Who should know if a friend goes missing?",
-  "reflection_prompts": [
-   "Who should know if a friend goes missing?"
-  ],
-  "difficulty": 1,
-  "age_band": "teens",
-  "tags": [
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "A",
-   "C"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
   "id": "TEENS-063",
   "deck_id": "real-world-judgment-teens",
   "title": "You discover someone has taken photos of you in a…",
@@ -11849,7 +10577,7 @@
    "C"
   ],
   "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "TEENS-064",
@@ -11940,50 +10668,6 @@
   "review_status": "reviewed"
  },
  {
-  "id": "TEENS-066",
-  "deck_id": "real-world-judgment-teens",
-  "title": "An adult you respect tells you they're in a…",
-  "scenario": "An adult you respect tells you they're in a relationship with someone who is very young.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Keep their secret out of respect."
-   },
-   {
-    "label": "B",
-    "text": "Tell a different trusted adult about it."
-   },
-   {
-    "label": "C",
-    "text": "Tell them it makes you uncomfortable."
-   },
-   {
-    "label": "D",
-    "text": "Stay out of it, it's their private life."
-   }
-  ],
-  "correct_option": "B",
-  "guidance_text": "Tell a different trusted adult soon, or call the Childhelp hotline at 1-800-422-4453. You don't need proof. Adults can look into it.",
-  "why_text": "A young person can't truly consent to a relationship with an adult, so other adults need to know.",
-  "practice_phrase": "An adult told me something about a young person that really worries me.",
-  "help_prompt": "Why can't a young person truly agree to that relationship?",
-  "reflection_prompts": [
-   "Why can't a young person truly agree to that relationship?"
-  ],
-  "difficulty": 1,
-  "age_band": "teens",
-  "tags": [
-   "common-sense"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B",
-   "C"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
   "id": "TEENS-067",
   "deck_id": "real-world-judgment-teens",
   "title": "Your friend tells you their partner checks their…",
@@ -12026,50 +10710,6 @@
   ],
   "sensitive": true,
   "review_status": "reviewed"
- },
- {
-  "id": "TEENS-068",
-  "deck_id": "real-world-judgment-teens",
-  "title": "Someone sends an intimate image of another person…",
-  "scenario": "Someone sends an intimate image of another person into your group chat.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Delete it without sharing and report it."
-   },
-   {
-    "label": "B",
-    "text": "Laugh along or send it on to others."
-   },
-   {
-    "label": "C",
-    "text": "Leave the group chat without saying anything."
-   },
-   {
-    "label": "D",
-    "text": "Ask in the chat who the picture is of."
-   }
-  ],
-  "correct_option": "A",
-  "guidance_text": "Tell a trusted adult and report it to the app. Don't save, screenshot or forward it, even as proof, because that can count as sharing.",
-  "why_text": "Not passing it on protects the person in the image, and reporting helps get it removed.",
-  "practice_phrase": "Not cool. Delete that. I'm reporting it.",
-  "help_prompt": "How would you feel if that was your image?",
-  "reflection_prompts": [
-   "How would you feel if that was your image?"
-  ],
-  "difficulty": 1,
-  "age_band": "teens",
-  "tags": [
-   "common-sense"
-  ],
-  "status": "published",
-  "safe_options": [
-   "A",
-   "C"
-  ],
-  "sensitive": true,
-  "review_status": "held"
  },
  {
   "id": "TEENS-069",
@@ -12245,7 +10885,7 @@
    "B"
   ],
   "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "TEENS-073",
@@ -12466,50 +11106,6 @@
   "review_status": "reviewed"
  },
  {
-  "id": "TEENS-078",
-  "deck_id": "real-world-judgment-teens",
-  "title": "You see clear signs that a classmate is being…",
-  "scenario": "You see clear signs that a classmate is being seriously controlled or hurt by their partner.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Confront the partner about it yourself."
-   },
-   {
-    "label": "B",
-    "text": "Check in with them privately first."
-   },
-   {
-    "label": "C",
-    "text": "Tell a trusted adult what you've seen."
-   },
-   {
-    "label": "D",
-    "text": "Stay out of it, it's their relationship."
-   }
-  ],
-  "correct_option": "C",
-  "guidance_text": "Tell a trusted adult or school counselor what you've seen, and let your classmate know privately you're there for them. If someone is being hurt right now, call 911.",
-  "why_text": "Adults can step in safely in ways a classmate can't, without putting you at risk.",
-  "practice_phrase": "I've seen some things with my classmate's partner and I'm worried.",
-  "help_prompt": "How could you support someone without putting yourself at risk?",
-  "reflection_prompts": [
-   "How could you support someone without putting yourself at risk?"
-  ],
-  "difficulty": 1,
-  "age_band": "teens",
-  "tags": [
-   "harm"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B",
-   "C"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
   "id": "TEENS-079",
   "deck_id": "real-world-judgment-teens",
   "title": "Someone in your friend group is caught driving…",
@@ -12596,7 +11192,7 @@
    "B"
   ],
   "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "TEENS-081",
@@ -12640,7 +11236,7 @@
    "C"
   ],
   "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "TEENS-082",
@@ -12684,51 +11280,6 @@
   ],
   "sensitive": false,
   "review_status": "reviewed"
- },
- {
-  "id": "TEENS-083",
-  "deck_id": "real-world-judgment-teens",
-  "title": "Your friend's self-harm scars have become more…",
-  "scenario": "Your friend's self-harm scars have become more frequent and more visible.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Tell them it upsets you and they need to stop."
-   },
-   {
-    "label": "B",
-    "text": "Ask them if they're okay and leave it there."
-   },
-   {
-    "label": "C",
-    "text": "Tell them gently you've noticed and you care."
-   },
-   {
-    "label": "D",
-    "text": "Wait until they bring it up themselves."
-   }
-  ],
-  "correct_option": "C",
-  "guidance_text": "Tell them gently you've noticed, then help them talk to a trusted adult or school counselor. If they're in danger now, call 911. 988 is there to call or text.",
-  "why_text": "A calm, caring approach makes it easier for your friend to accept help from adults.",
-  "practice_phrase": "I've noticed, and I care about you. Can we find someone to talk to together?",
-  "help_prompt": "What could you say that sounds caring, not shocked?",
-  "reflection_prompts": [
-   "What could you say that sounds caring, not shocked?"
-  ],
-  "difficulty": 3,
-  "age_band": "teens",
-  "tags": [
-   "self-harm",
-   "stranger-safety",
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "C"
-  ],
-  "sensitive": true,
-  "review_status": "held"
  },
  {
   "id": "TEENS-084",
@@ -12860,94 +11411,6 @@
   ],
   "sensitive": true,
   "review_status": "reviewed"
- },
- {
-  "id": "TEENS-087",
-  "deck_id": "real-world-judgment-teens",
-  "title": "You find out a peer is sharing explicit images of…",
-  "scenario": "You find out a peer is sharing explicit images of their ex without their consent.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Quietly warn the person in the images."
-   },
-   {
-    "label": "B",
-    "text": "Stay out of it because it's not your business."
-   },
-   {
-    "label": "C",
-    "text": "Report it to a trusted adult or the school."
-   },
-   {
-    "label": "D",
-    "text": "Look at it but don't pass it on to anyone."
-   }
-  ],
-  "correct_option": "C",
-  "guidance_text": "Tell a trusted adult or school staff so they can stop it and report it. Don't view, save or share the images. Under 18 images can be removed through NCMEC's Take It Down.",
-  "why_text": "Adults and schools can stop the sharing and protect the person in the images.",
-  "practice_phrase": "Someone is sharing private pictures of their ex. Can you help stop it?",
-  "help_prompt": "What makes sharing someone's private images so harmful?",
-  "reflection_prompts": [
-   "What makes sharing someone's private images so harmful?"
-  ],
-  "difficulty": 1,
-  "age_band": "teens",
-  "tags": [
-   "common-sense"
-  ],
-  "status": "published",
-  "safe_options": [
-   "A",
-   "C"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
-  "id": "TEENS-088",
-  "deck_id": "real-world-judgment-teens",
-  "title": "You're at a party and a car accident happens…",
-  "scenario": "You're at a party and a car accident happens right outside.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Stay safe and call 911 with the exact location."
-   },
-   {
-    "label": "B",
-    "text": "Film the scene in case it's useful later."
-   },
-   {
-    "label": "C",
-    "text": "Go outside carefully to see if anyone needs help."
-   },
-   {
-    "label": "D",
-    "text": "Run straight out to look at what happened."
-   }
-  ],
-  "correct_option": "A",
-  "guidance_text": "From somewhere safe, call 911 with the exact address and what you see. Follow the dispatcher's instructions and keep people off the road.",
-  "why_text": "A fast 911 call with a clear location gets help there sooner, and staying off the road keeps you safe.",
-  "practice_phrase": "There's been a crash outside. Someone call 911 now!",
-  "help_prompt": "What details would help emergency services find the crash fast?",
-  "reflection_prompts": [
-   "What details would help emergency services find the crash fast?"
-  ],
-  "difficulty": 2,
-  "age_band": "teens",
-  "tags": [
-   "party-safety",
-   "stranger-safety"
-  ],
-  "status": "published",
-  "safe_options": [
-   "A"
-  ],
-  "sensitive": true,
-  "review_status": "held"
  },
  {
   "id": "TEENS-089",
@@ -13083,52 +11546,6 @@
   "review_status": "reviewed"
  },
  {
-  "id": "TEENS-092",
-  "deck_id": "real-world-judgment-teens",
-  "title": "A friend is mixing alcohol with prescription…",
-  "scenario": "A friend is mixing alcohol with prescription medication at a party.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Leave them to it since they know their meds."
-   },
-   {
-    "label": "B",
-    "text": "Tell them mixing those is dangerous."
-   },
-   {
-    "label": "C",
-    "text": "Take the drink away and stay close to them."
-   },
-   {
-    "label": "D",
-    "text": "Tell them to drink slowly so it's fine."
-   }
-  ],
-  "correct_option": "B",
-  "guidance_text": "Stay with them and tell a trusted adult. If they are very drowsy, confused, hard to wake or breathing oddly, call 911 right away. Don't leave them to sleep it off.",
-  "why_text": "Alcohol and some medicines together can affect breathing, so speaking up and watching them matters.",
-  "practice_phrase": "Hey, don't mix that with your meds. I'm staying with you.",
-  "help_prompt": "Why is mixing alcohol and medicine so risky?",
-  "reflection_prompts": [
-   "Why is mixing alcohol and medicine so risky?"
-  ],
-  "difficulty": 2,
-  "age_band": "teens",
-  "tags": [
-   "substances",
-   "party-safety",
-   "friends"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B",
-   "C"
-  ],
-  "sensitive": true,
-  "review_status": "held"
- },
- {
   "id": "TEENS-093",
   "deck_id": "real-world-judgment-teens",
   "title": "You're asked to be a character witness for an…",
@@ -13212,7 +11629,7 @@
    "B"
   ],
   "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "TEENS-095",
@@ -13300,50 +11717,7 @@
    "A"
   ],
   "sensitive": true,
-  "review_status": "held"
- },
- {
-  "id": "TEENS-097",
-  "deck_id": "real-world-judgment-teens",
-  "title": "You witness someone being violently attacked in…",
-  "scenario": "You witness someone being violently attacked in public.",
-  "options": [
-   {
-    "label": "A",
-    "text": "Shout at the attacker to stop from a distance."
-   },
-   {
-    "label": "B",
-    "text": "Get to safety and call 911 right away."
-   },
-   {
-    "label": "C",
-    "text": "Film it in case police need evidence."
-   },
-   {
-    "label": "D",
-    "text": "Run in and try to pull them apart."
-   }
-  ],
-  "correct_option": "B",
-  "guidance_text": "Move to a safe spot and call 911 with the exact location and a description. Get nearby adults or staff to help without putting yourself in danger.",
-  "why_text": "Police and paramedics can stop the attack and treat injuries, and you stay safe too.",
-  "practice_phrase": "Someone is being attacked. Call 911 now!",
-  "help_prompt": "How can you help without putting yourself in danger?",
-  "reflection_prompts": [
-   "How can you help without putting yourself in danger?"
-  ],
-  "difficulty": 1,
-  "age_band": "teens",
-  "tags": [
-   "common-sense"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B"
-  ],
-  "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "TEENS-098",
@@ -13522,50 +11896,6 @@
   ],
   "sensitive": false,
   "review_status": "reviewed"
- },
- {
-  "id": "bb-2",
-  "deck_id": "body-boundaries",
-  "title": "The Secret Touch",
-  "scenario": "Someone touches you in a way that feels wrong and tells you to keep it a secret. What would you do?",
-  "options": [
-   {
-    "label": "A",
-    "text": "Keep the secret because they told you to"
-   },
-   {
-    "label": "B",
-    "text": "Tell a trusted adult right away"
-   },
-   {
-    "label": "C",
-    "text": "Forget about it and move on"
-   },
-   {
-    "label": "D",
-    "text": "Tell your best friend about it"
-   }
-  ],
-  "correct_option": "B",
-  "guidance_text": "Tell a grown-up you trust as soon as you can, even though you were told not to. Touching secrets are always okay to tell.",
-  "why_text": "Nobody should ask you to keep a secret about touching. Telling helps a grown-up keep you safe.",
-  "practice_phrase": "Someone touched me and said keep it a secret.",
-  "help_prompt": "Who are the grown-ups you could tell?",
-  "difficulty": 2,
-  "age_band": "4-6",
-  "tags": [
-   "boundaries",
-   "secrets"
-  ],
-  "status": "published",
-  "safe_options": [
-   "B"
-  ],
-  "reflection_prompts": [
-   "Who are the grown-ups you could tell?"
-  ],
-  "sensitive": true,
-  "review_status": "held"
  },
  {
   "id": "bb-3",
@@ -14226,7 +12556,7 @@
    "What would you tell the 911 dispatcher about where you are?"
   ],
   "sensitive": true,
-  "review_status": "held"
+  "review_status": "reviewed"
  },
  {
   "id": "em-2",

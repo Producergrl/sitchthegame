@@ -94,7 +94,7 @@
   "practice_phrase": "I need help. My ex is threatening to share photos of me.",
   "help_prompt": "If this happened, who would you want to tell first?",
   "sensitive": true,
-  "review_status": "held",
+  "review_status": "reviewed",
   "held_reason": "Threat to share intimate images of a minor (sextortion); needs qualified review.",
   "change_note": "Shortened keyed choice to a first move, moved extra steps to guidance, added reporting route. Held: intimate image threat."
  },
@@ -421,7 +421,7 @@
   "practice_phrase": "Someone took photos of me in the changing room. I need help now.",
   "help_prompt": "Why is it never the victim's fault?",
   "sensitive": true,
-  "review_status": "held",
+  "review_status": "reviewed",
   "held_reason": "Covert images taken in a changing room; sexual exploitation needs qualified review.",
   "change_note": "Shortened keyed choice; replaced generic guidance; practice line is now sayable. Held: intimate images taken without consent."
  },
@@ -716,7 +716,7 @@
   "practice_phrase": "I'm worried about my friend's posts. Can you check on them right now?",
   "help_prompt": "Which signs online mean someone needs help right now?",
   "sensitive": true,
-  "review_status": "held",
+  "review_status": "reviewed",
   "held_reason": "Possible suicide risk; urgent help advice needs qualified review.",
   "change_note": "Shortened keyed choice; guidance now puts 911 first if in danger and adds 988; removed a long dash. Held: possible self-harm risk."
  },
@@ -978,7 +978,7 @@
   "practice_phrase": "I'm not judging you. I'm worried. Can we talk to someone together?",
   "help_prompt": "Why can selling photos online be dangerous for a teen?",
   "sensitive": true,
-  "review_status": "held",
+  "review_status": "reviewed",
   "held_reason": "Minor selling sexual images; sexual exploitation needs qualified review.",
   "change_note": "Shortened keyed choice; replaced generic guidance with support and removal route. Held: sexual images of a minor."
  },
@@ -1011,7 +1011,7 @@
   "practice_phrase": "Are you okay? Someone call 911 and find an AED!",
   "help_prompt": "What would you tell the 911 dispatcher first?",
   "sensitive": true,
-  "review_status": "held",
+  "review_status": "reviewed",
   "held_reason": "Person collapsed; first aid guidance needs qualified review.",
   "change_note": "Removed unrelated unwanted-touch guidance; aligned with basic first aid (check response, call 911, follow dispatcher). Held per owner."
  },
@@ -1434,7 +1434,7 @@
   "practice_phrase": "I care about you, but I can't stay because of threats. Let's get you help.",
   "help_prompt": "Whose job is it to keep someone safe when they say this?",
   "sensitive": true,
-  "review_status": "held",
+  "review_status": "reviewed",
   "held_reason": "Self-harm threats in a relationship; needs qualified review.",
   "change_note": "Shortened keyed choice; guidance adds 911 and 988. Held: self-harm."
  },
@@ -1499,7 +1499,7 @@
   "practice_phrase": "I can't cover for this. A 25-year-old shouldn't be meeting you.",
   "help_prompt": "Why would an adult want to meet a 14-year-old in secret?",
   "sensitive": true,
-  "review_status": "held",
+  "review_status": "reviewed",
   "held_reason": "Likely grooming of a 14 year old by an adult; needs qualified review.",
   "change_note": "Keyed choice now includes telling an adult rather than only warning; evened lengths. Held: grooming."
  },
