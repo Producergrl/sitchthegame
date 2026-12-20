@@ -39,20 +39,20 @@ const StickerCollection = () => {
         path="/stickers"
       />
       {/* Header */}
-      <div className="hero-gradient px-4 py-6 text-primary-foreground">
+      <div className="hero-gradient px-4 py-6 text-foreground">
         <div className="mx-auto flex max-w-2xl items-center justify-between">
           <div className="flex items-center gap-3">
             <Link to="/" aria-label="Back to home">
-              <Button variant="ghost" size="icon" aria-label="Back to home" className="text-primary-foreground hover:bg-white/10 active:animate-btn-press">
+              <Button variant="ghost" size="icon" aria-label="Back to home" className="text-foreground hover:bg-foreground/10 active:animate-btn-press">
                 <ArrowLeft className="h-5 w-5" />
               </Button>
             </Link>
             <div>
               <h1 className="text-2xl font-black">Profile</h1>
-              <p className="text-sm text-white/70">{earned.length} / {STICKERS.length} collected</p>
+              <p className="text-sm text-foreground/70">{earned.length} / {STICKERS.length} collected</p>
             </div>
           </div>
-          <ThemeToggle className="text-primary-foreground hover:bg-white/10" />
+          <ThemeToggle className="text-foreground hover:bg-foreground/10" />
         </div>
       </div>
 
