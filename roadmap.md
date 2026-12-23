@@ -13,3 +13,4 @@ Checkpoint before this update: commit 82bc160.
 ## Waiting on the owner
 - Repeated themes: 53 suggested deletions listed in Files (sitch-repeated-themes.md). Delete only the ones she approves.
 - A working code or real purchase key, to check a buyer's unlock end to end.
+- First ad campaign: plan saved in Files (ads/briefs/sitch_first_campaign.md). Waiting on her rough budget, then research offer and channel choice. Nothing created or spent.
